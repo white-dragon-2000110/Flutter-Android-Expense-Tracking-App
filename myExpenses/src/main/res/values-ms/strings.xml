@@ -1,0 +1,897 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  This file is part of My Expenses.
+  My Expenses is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+  
+  My Expenses is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+  
+  You should have received a copy of the GNU General Public License
+  along with My Expenses.  If not, see <http://www.gnu.org/licenses/>.
+ --><resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="account">Akaun</string>
+    <!-- Label in form for payment method, where user checks for which account types the method is applicable -->
+    <string name="account_types">Jenis akaun</string>
+    <string name="account_type_asset">Akaun aset</string>
+    <string name="account_type_bank">Akaun bank</string>
+    <string name="account_type_cash">Akaun tunai</string>
+    <string name="account_type_ccard">Kad kredit</string>
+    <string name="account_type_liability">Akaun liabiliti</string>
+    <string name="already_defined">%1$s sudah ditakrif</string>
+    <string name="amount">Amaun</string>
+    <string name="app_name">Perbelanjaan Saya</string>
+    <string name="backup_success">Pengkalan data dan keutamaan berjaya ditulis ke \"%1$s\".</string>
+    <string name="category">Kategori</string>
+    <string name="contrib_feature_ad_free_label" tools:ignore="UnusedResources">Tanpa iklan</string>
+    <string name="contrib_feature_accounts_unlimited_label" tools:ignore="UnusedResources">Bilangan akaun tidak terhad</string>
+    <string name="contrib_feature_attach_picture_label" tools:ignore="UnusedResources">Lampir imej ke dalam transaksi</string>
+    <string name="contrib_feature_distribution_label" tools:ignore="UnusedResources">Carta pai (Agihan per katagori)</string>
+    <string name="contrib_feature_plans_unlimited_label" tools:ignore="UnusedResources">Bilang plan tidak terhad</string>
+    <string name="contrib_feature_print_label" tools:ignore="UnusedResources">Eksport senarai transaksi menjadi PDF</string>
+    <string name="contrib_feature_csv_import_label" tools:ignore="UnusedResources">Import CSV</string>
+    <string name="contrib_feature_split_template_label" tools:ignore="UnusedResources">Bilang templat berasingan tidak terhad</string>
+    <string name="contrib_feature_pro_support_label" tools:ignore="UnusedResources"><b>Sokongan emel</b> dengan maklumbalas dijamin selepas 2 hari bekerja</string>
+    <string name="contrib_feature_roadmap_voting_label" tools:ignore="UnusedResources">Hak mengundi dalam <b>peta jalan pembangunan</b></string>
+    <string name="contrib_feature_history_label" tools:ignore="UnusedResources">Carta sejarah</string>
+    <string name="licence_status_free">Percuma</string>
+    <string name="contrib_key">Kunci Sumbang</string>
+    <string name="extended_key">Kunci Lanjutan</string>
+    <!-- Placeholder: 1 will be replace with either My Expenses Contrib Key or My Expenses Extended Key -->
+    <string name="contrib_key_requires">Perlukan %1$s.</string>
+    <string name="currency">Matawang</string>
+    <string name="current_balance">Baki semasa</string>
+    <string name="date">Tarikh</string>
+    <string name="date_format">Format tarikh</string>
+    <string name="date_format_illegal">Format tarikh tidak sah</string>
+    <string name="number_format_illegal">Format nombor tidak sah</string>
+    <string name="decimal_separator">Pemisah perpuluhan</string>
+    <string name="default_account_name">Buku Belanjawan</string>
+    <string name="description">Keterangan</string>
+    <string name="dialog_balance_delete">Padam transaksi tersesuai</string>
+    <string name="dialog_confirm_discard_changes">Singkir perubahan?</string>
+    <string name="dialog_command_disabled_balance">Tiada transaksi selesai yang disesuaikan.</string>
+    <string name="dialog_command_disabled_insert_transfer">Transaksi pemindahan memerlukan akaun kedua.</string>
+    <string name="dialog_contrib_reminder_remove_limitation">Buang sekatan ini dan capai lagi banyak fitur dengan menatar <i>{app_name}</i>.</string>
+    <string name="dialog_contrib_text_1"><i>{app_name}</i> merupakan sumber terbuka.</string>
+    <string name="dialog_contrib_text_2">Berilah sumbangan dalam bentuk derma dengan menatar <i>{app_name}</i> dan peroleh capaian tanpa had fitur-fitur berikut:</string>
+    <string name="dialog_contrib_usage_limit_accounts" tools:ignore="PluralsCandidate">Status lesen semasa anda (%2$s) membolehkan anda cipta sehingga %1$d akaun.</string>
+    <string name="dialog_contrib_usage_limit_plans" tools:ignore="PluralsCandidate">Status lesen semasa anda (%2$s) membolehkan anda cipta sehingga %1$d plan.</string>
+    <string name="dialog_contrib_usage_limit_split_templates">Status lesen semasa anda (%1$s) membolehkan anda cipta 1 templat pengasingan.</string>
+    <string name="dialog_export_delete">Padam transaksi dieksport</string>
+    <string name="dialog_export_not_yet_exported">Hanya eksport transaksi yang belum dieksport</string>
+    <string name="dialog_password_activate_protection">Aktifkan perlindungan kata laluan</string>
+    <string name="dialog_password_change_password">Ubah kata laluan</string>
+    <string name="dialog_password_new_password">Kata laluan baharu</string>
+    <string name="dialog_password_new_password_confirmation">Kata laluan baharu (pengesahan)</string>
+    <string name="dialog_remind_later">Kemudian</string>
+    <string name="dialog_remind_rate_how_many_stars">Berapa banyak bintang yang anda mahu berikan kepada {app_name}?</string>
+    <string name="dialog_remind_rate_1">Sila ambil sedikit masa untuk beri penarafan dan ulasan {app_name}.</string>
+    <string name="dialog_remind_rate_2">Ulasan anda membolehkan kami tambah penambahbaikan dan peningkatan secara berterusan.</string>
+    <string name="dialog_remind_rate_1_suggest_improvement">Sila ambil sedikit masa untuk menghantar kepada kami cadangan penambahbaikan.</string>
+    <string name="dialog_remind_rate_yes">Beri penarafan sekarang</string>
+    <string name="dialog_security_answer">Jawapan</string>
+    <string name="dialog_security_question">Soalan</string>
+    <!-- %1$s is replace with account label -->
+    <string name="dialog_title_balance_account">Baki %1$s</string>
+    <string name="dialog_title_contrib_feature">Fitur premium</string>
+    <plurals name="dialog_title_warning_delete_account">
+        <item quantity="other">Padam akaun %1$d?</item>
+    </plurals>
+    <string name="dialog_title_warning_delete_category">Padam kategori?</string>
+    <string name="dialog_title_warning_delete_template">Padam templat?</string>
+    <string name="dialog_title_warning_delete_transaction">Padam transaksi?</string>
+    <string name="expense">Perbelanjaan</string>
+    <!-- 1$s is replaced with path to file, 2$s with error message -->
+    <string name="export_sdcard_failure">Eksport perbelanjaan ke \"%1$s\" mengalami kegagalan: %2$s</string>
+    <!-- 1$s is replaced with path to file -->
+    <string name="export_sdcard_success">Perbelanjaan dieksport ke fail \"%1$s\"</string>
+    <string name="feedback">Maklumbalas</string>
+    <string name="ftp_uri_malformed">URI %1$s cacat</string>
+    <string name="grisbi_import_categories_loading">Memuatkan kategori dari %1$s</string>
+    <string name="grisbi_import_parties_loading">Memuatkan pihak daripada %1$s</string>
+    <string name="grouping_day">Hari</string>
+    <string name="grouping_last_week">Minggu terakhir</string>
+    <string name="grouping_month">Bulan</string>
+    <string name="grouping_none">Tiada kumpulan</string>
+    <string name="grouping_this_week">Minggu ini</string>
+    <string name="grouping_week">Minggu</string>
+    <string name="grouping_year">Tahun</string>
+    <string name="help_button_rate">Beri penarafan atau ulasan</string>
+    <string name="help_heading_credits">Penghargaan</string>
+    <string name="help_heading_whats_new">Apa yang terbaharu</string>
+    <string name="import_select_transactions">Transaksi</string>
+    <string name="income">Pendapatan</string>
+    <string name="label">Label</string>
+    <string name="licence_validation_failure">Tidak boleh sahkan kunci lesen.</string>
+    <string name="licence_validation_success">Kunci lesen berjaya disahkan:</string>
+    <string name="licence_validation_premium">Fitur premium tidak terbuka.</string>
+    <string name="menu_aggregates">Jumlah</string>
+    <!-- Shown in a notification; allows to apply a template (instantiate a new transaction from it) -->
+    <string name="menu_apply_template">Laksana</string>
+    <string name="menu_back">Undur</string>
+    <string name="menu_backup">Sandar</string>
+    <!-- Balance: compare cleared balance in app with balance on statement received from bank -->
+    <string name="menu_balance">Akaun baki</string>
+    <!-- Cancelling a plan instance means setting a flag so that this instance will not trigger the creation of a new transaction -->
+    <string name="menu_cancel_plan_instance">Batal</string>
+    <string name="menu_clone_transaction">Klon</string>
+    <string name="menu_contrib">Beri Sumbangan</string>
+    <string name="menu_create_account">Akaun baharu</string>
+    <string name="menu_create_instance_edit">Laksana dan sunting</string>
+    <string name="menu_create_instance_save">Laksana dan simpan</string>
+    <string name="menu_create_main_cat">Kategori utama baharu</string>
+    <string name="menu_create_method">Kaedah pembayaran baharu</string>
+    <string name="menu_create_party">Pihak baharu</string>
+    <string name="menu_create_split">Pengasingan baharu</string>
+    <string name="menu_create_split_part_category">Bahagian pengasingan kategori baharu</string>
+    <string name="menu_create_split_part_transfer">Bahagian pengasingan pemindahan baharu</string>
+    <string name="menu_create_sub_cat">Sub kategori baharu</string>
+    <string name="menu_create_template">Templat baharu</string>
+    <string name="menu_create_template_from_transaction">Simpan sebagai templat</string>
+    <string name="menu_create_template_for_transaction">Templat transaksi baharu</string>
+    <string name="menu_create_template_for_transfer">Templat pemindahan baharu</string>
+    <string name="menu_create_transaction">Transaksi Baharu</string>
+    <string name="menu_create_transfer">Pemindahan Baharu</string>
+    <string name="menu_delete">Padam</string>
+    <string name="menu_distribution">Agihan</string>
+    <string name="menu_edit">Sunting</string>
+    <string name="menu_edit_account">Sunting Akaun</string>
+    <string name="menu_edit_cat">Sunting kategori</string>
+    <string name="menu_edit_method">Sunting kaedah pembayaran</string>
+    <string name="menu_edit_party">Sunting pihak</string>
+    <string name="menu_edit_plan_instance">Sunting kemunculan plan tunggal</string>
+    <string name="menu_edit_split">Sunting pengasingan</string>
+    <string name="menu_edit_split_part_category">Sunting bahagian pengasingan kategori</string>
+    <string name="menu_edit_split_part_transfer">Sunting bahagian pengasingan pemindahan</string>
+    <string name="menu_edit_template">Sunting Templat</string>
+    <string name="menu_edit_transaction">Sunting Transaksi</string>
+    <string name="menu_edit_transfer">Sunting Pemindahan</string>
+    <string name="menu_exclude_from_totals">Asingkan dari jumlah</string>
+    <string name="menu_forward">Maju</string>
+    <string name="menu_grouping">Pengumpulan</string>
+    <string name="menu_help">Bantuan</string>
+    <!-- This command inverts the direction of a transfer -->
+    <string name="menu_invert_transfer">Songsang</string>
+    <string name="menu_manage_plans">Templat dan plan</string>
+    <string name="menu_reset">Eksport dan tetap semula</string>
+    <string name="menu_reset_all">Eksport dan tetap semula semua</string>
+    <!-- Resetting a plan instance means deleting a transaction that has been created for this instances, or removing the cancel flag -->
+    <string name="menu_reset_plan_instance">Tetap semula</string>
+    <string name="menu_save">Simpan</string>
+    <string name="menu_save_and_new">Simpan dan baharu</string>
+    <string name="menu_share">Beritahu rakan</string>
+    <string name="button_label_close">Tutup</string>
+    <string name="menu_split_transaction">Ubah untuk diasingkan</string>
+    <string name="method">Kaedah pembayaran</string>
+    <string name="no_app_handling_email_available">Tiada emel pengendalian apl tersedia.</string>
+    <string name="no_app_handling_ftp_available">Tiada apl pengendalian ftp tersedia. Pasang <i>Hantar Dengan FTP</i>?</string>
+    <string name="no_app_handling_mime_type_available">Tiada apl pengendalian fail %s tersedia.</string>
+    <string name="no_categories">Tiada kategori.</string>
+    <string name="no_expenses">Tiada Perbelanjaan Lagi!</string>
+    <string name="no_exportable_expenses">Tiada transaksi yang belum lagi dieksport.</string>
+    <string name="no_filemanager_installed">Tiada pengurus fail dipasang</string>
+    <string name="no_calendar_app_installed">Tiada apl ditemui untuk menyunting peristiwa kalendar.</string>
+    <string name="no_mapped_transactions">Tiada transaksi dipetakan pada kategori ketika tempoh ini.</string>
+    <string name="no_methods">Tiada kaedah pembayaran.</string>
+    <string name="no_parties">Tiada pihak.</string>
+    <string name="no_split_parts">Tiada bahagian pengasingan.</string>
+    <string name="no_templates">Tiada templat.</string>
+    <plurals name="not_deletable_mapped_transactions">
+        <item quantity="other">%1$d objek telah dipetakan ke transaksi dan tidak boleh dipadam.</item>
+    </plurals>
+    <plurals name="not_deletable_mapped_templates">
+        <item quantity="other">%1$d objek telah dipetakan ke templat dan tidak boleh dipadam.</item>
+    </plurals>
+    <string name="numbered">bernombor</string>
+    <string name="opening_balance">Baki mula</string>
+    <string name="parse_error_file_not_found">Tidak dapat cari fail %1$s</string>
+    <string name="parse_error_grisbi_version_not_supported">Veris Fail Grisbi Tidak Disokong: %1$s</string>
+    <string name="parse_error_other_exception">Satu ralat berlaku: %1$s</string>
+    <string name="parse_error_parse_exception">Tidak dapat hurai fail</string>
+    <string name="password_disabled_reenable">Perlindungan kata laluan telah dilumpuhkan. Anda boleh benarkan semula ia di dalam tetapan.</string>
+    <string name="password_lost">Kata laluan hilang</string>
+    <string name="password_not_valid">Kata laluan tidak sah. Cuba lagi!</string>
+    <string name="password_prompt">Masukkan kata laluan anda</string>
+    <string name="password_security_answer_not_valid">Jawapan salah. Cuba lagi!</string>
+    <string name="payee">Penerima bayaran</string>
+    <string name="payer">Pembayar</string>
+    <string name="payer_or_payee">Penerima/Pembayar</string>
+    <!-- Plan for future and recurring transactions -->
+    <string name="plan">Plan</string>
+    <!-- Label on the switch, where user decides if a plan should be executed automatically, or manually (i.e. user gets notification where he can cancel the execution or edit the instance -->
+    <string name="plan_automatic">automatik</string>
+    <!-- this is the label for the calendar where plans for future and recurrent transactions are stored -->
+    <string name="plan_calendar_name">Perancang {app_name}</string>
+    <string name="planner_notification_channel_name">Perancang</string>
+    <string name="plan_event_deleted">Plan berkaitan dengan templat ini telah dipadam dari kalendar.</string>
+    <!-- This message is shown, after a user decides to not apply a manual plan -->
+    <string name="plan_execution_canceled">Pelakuan plan dibatalkan</string>
+    <string name="planner_create_calendar_failure">Tidak boleh cipta kalendar perancang setempat</string>
+    <string name="planner_create_calendar_success">Kalendar perancang setempat berjaya dicipta</string>
+    <!-- payment methods -->
+    <string name="pm_cheque">Cek</string>
+    <string name="pm_creditcard">Kad kredit</string>
+    <string name="pm_deposit">Deposit</string>
+    <string name="pm_directdebit">Debit langsung</string>
+    <string name="pm_type_credit">Kredit</string>
+    <string name="pm_type_debit">Debit</string>
+    <string name="pm_type_neutral">Neutral</string>
+    <string name="pref_app_dir_title">Folder untuk sandar dan eksport</string>
+    <string name="pref_auto_fill_summary">Isikan data dari transaksi terakhir untuk penerima/pembayar yang sama</string>
+    <string name="pref_backup_summary">Cipta sandar pangkalan data dan keutamaan.</string>
+    <string name="pref_sort_order_usages">Kiraan penggunaan</string>
+    <string name="pref_category_title_export">Eksport</string>
+    <string name="pref_category_title_import">Import</string>
+    <string name="pref_category_title_manage">Urus</string>
+    <string name="pref_category_title_more_information">Lagi maklumat</string>
+    <string name="pref_category_title_ui">Antaramuka pengguna</string>
+    <string name="pref_contrib_purchase_title_upgrade">Kunci tatar</string>
+    <string name="pref_custom_currency_title">Suaikan matawang</string>
+    <string name="pref_enter_licence_title">Masukkan kunci</string>
+    <string name="pref_export_format_title">Format data</string>
+    <string name="pref_import_from_grisbi_summary">Import kategori dan pihak dari fail XML Grisbi</string>
+    <string name="pref_import_from_grisbi_title">Import dari Grisbi</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_summary">Import transaksi, kategori dan pihak dari fail %s</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_title">Import %s</string>
+    <string name="pref_manage_accounts_title">Akaun</string>
+    <string name="pref_manage_categories_summary">Tambah, sunting, padam kategori.</string>
+    <string name="pref_manage_categories_title">Kategori</string>
+    <string name="pref_manage_methods_summary">Cipta dan sunting kaedah pembayaran dan kaitkan ia dengan jenis akaun.</string>
+    <string name="pref_manage_methods_title">Kaedah pembayaran</string>
+    <string name="pref_manage_parties_summary">Tambah, edit, padam pihak (pembayar dan penerima).</string>
+    <string name="pref_manage_parties_title">Pihak</string>
+    <string name="pref_manage_sync_backends_title">Penyegerakan bahagian belakang</string>
+    <!-- %s will be replaced with list of backends -->
+    <string name="pref_manage_sync_backends_summary">Tambah bahagian belakang untuk penyegerakan akaun (%s).</string>
+    <string name="pref_more_info_dialog_title">Lesen &amp; Penghargaan</string>
+    <string name="pref_password_not_equal">Kata laluan tidak sepadan</string>
+    <string name="pref_perform_share_title">Kongsi eksport dan sandar</string>
+    <!-- This entry is added to the list of available calendars, if no local calendar has been set up yet -->
+    <string name="pref_planning_calendar_create_local">Cipta kalendar perancangan setempat baharu</string>
+    <string name="pref_planning_calendar_summary">Pilih kalendar yang mana plan untuk transaksi akan datang dan berulang disimpan</string>
+    <string name="pref_protection_delay_seconds_summary">Saat melahu sebelum apl akan dikunci oleh kata laluan.</string>
+    <string name="pref_protection_delay_seconds_title">Lengahan sehingga dilindungi</string>
+    <string name="pref_protection_enable_data_entry_from_widget_title">Masukan data dari widjet dan pintasan</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_on">Dibenarkan tanpa kata laluan.</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_off">Kata laluan diperlukan.</string>
+    <string name="pref_qif_export_file_encoding_title">Pengekodan aksara</string>
+    <string name="pref_restore_summary">Pilih satu sandar untuk menyimpan pangkalan data dan keutamaan.</string>
+    <string name="pref_restore_title">Pulih</string>
+    <string name="pref_security_question_summary">Membolehkan anda buka apl, jika anda terlupa kata laluan anda.</string>
+    <string name="pref_security_question_title">Soalan keselamatan</string>
+    <string name="pref_send_feedback_title">Hantar maklumbalas</string>
+    <string name="pref_share_target_summary">Biarkan kosong jika anda mahu pilih diantara apl berkenaan (Emel, Dropbox, Google Docs, …) atau sediakan URL dalam salah satu skema yang disokong</string>
+    <string name="pref_share_target_title">Muat Naik URL</string>
+    <string name="pref_shortcut_added">Pintasan telah ditambah ke Skrin Rumah</string>
+    <string name="pref_shortcut_not_added">Tiada Skrin Rumah tersedia yang menerima pintasan.</string>
+    <string name="pref_shortcut_summary">Tambah pintasan ke Skrin Rumah.</string>
+    <string name="pref_ui_home_screen_shortcuts">Pintasan Skrin Rumah</string>
+    <!-- Title of the preference for selecting the UI language -->
+    <string name="pref_ui_language_title">Bahasa</string>
+    <string name="pref_ui_theme_dark">Gelap</string>
+    <string name="pref_ui_theme_light">Cerah</string>
+    <string name="pref_ui_theme_title">Tema</string>
+    <string name="pref_visit_website_summary">Log Perubahan dan FAQ</string>
+    <string name="pref_visit_website_title">Lawati Laman Sesawang</string>
+    <string name="progress_dialog_deleting">Memadam objek</string>
+    <string name="progress_dialog_printing">Menjana %s</string>
+    <string name="qif_parse_result">Dihurai: %1$s akaun; %2$s kategori dan %3$s pihak</string>
+    <string name="qif_parse_failure_found_multiple_accounts">Akaun berbilang ditemui dalam fail %s.</string>
+    <string name="qif_parse_failure_found_multiple_accounts_cannot_merge">Tidak dapat gabung ia ke dalam akaun sedia ada.</string>
+    <string name="reference_number">Nombor Rujukan</string>
+    <string name="restore_db_failure">Pemulihan pangkalan data gagal.</string>
+    <string name="restore_db_success">Pangkalan data telah dipulihkan dari sandar.</string>
+    <string name="restore_preferences_failure">Pemulihan keutamaan gagal</string>
+    <string name="restore_backup_file_not_found">Tiada fail %1$s ditemui dalam arkib \"%2$s\"</string>
+    <string name="restore_preferences_success">Keutamaan telah dipulihkan dari sandar.</string>
+    <string name="restore_calendar_success" tools:ignore="PluralsCandidate">%d plan telah dipulihkan dari sandar</string>
+    <string name="save_transaction_and_new_success">Berjaya disimpan</string>
+    <string name="save_transaction_error">Tidak dapat simpan transaksi baharu dari templat.</string>
+    <plurals name="save_transaction_from_template_success">
+        <item quantity="other">%1$d transaksi baharu berjaya disimpan dari templat.</item>
+    </plurals>
+    <string name="save_transaction_template_deleted">Templat telah dipadam</string>
+    <string name="select">Pilih</string>
+    <string name="select_category">Pilih kategori</string>
+    <string name="share_scheme_not_supported">Skema %1$s tidak disokong</string>
+    <string name="share_sending">Hantar fail eksport</string>
+    <string name="split_parts_heading">Bahagian pengasingan</string>
+    <string name="split_transaction">Transaksi pengasingan</string>
+    <string name="status">Status</string>
+    <string name="status_cleared">selesai</string>
+    <string name="status_reconciled">disesuaikan</string>
+    <string name="status_unreconciled">belum disesuaikan</string>
+    <string name="status_void">tidak sah</string>
+    <string name="subcategory">Subkategori</string>
+    <string name="sum_expenses">Perbelanjaan</string>
+    <string name="sum_income">Pendapatan</string>
+    <string name="sum_transfer">Pemindahan</string>
+    <!-- platform is replaced with Android or Blackberry -->
+    <string name="tell_a_friend_message">Lihat {app_name}, Pengurus Kewangan Persendirian untuk {platform}, di {website}</string>
+    <string name="thank_you">Terima kasih atas sokongan anda!</string>
+    <string name="time">Masa</string>
+    <string name="title">Tajuk</string>
+    <string name="total_cleared">Jumlah selesai</string>
+    <string name="total_reconciled">Jumlah disesuai semula</string>
+    <string name="transaction">Transaksi</string>
+    <string name="transfer">Pemindahan</string>
+    <string name="transfer_from_account">Daripada</string>
+    <string name="transfer_to_account">Kepada</string>
+    <!-- Type refers to the type of an account, eg. Cash account, bank account -->
+    <string name="type">Jenis</string>
+    <string name="unsplit_amount">Jangan asingkan amaun</string>
+    <string name="unsplit_amount_greater_than_zero">Masih terdapat beberapa amaun yang belum diasingkan.</string>
+    <string name="warning_backup">Pangkalan data dan keutamaan akan disimpan ke \"%1$s\".</string>
+    <string name="continue_confirmation">Anda mahu teruskan?</string>
+    <string name="warning_delete_account">Akaun \"%1$s\" akan dipadam dengan semua transaksi di dalamnya.</string>
+    <plurals name="warning_delete_main_category">
+        <item quantity="other">%1$d kategori terpilih mempunyai subkategori, yang juga akan dipadamkan.</item>
+    </plurals>
+    <string name="warning_delete_category_with_budget">Sekurang-kurangnya satu kategori terpilih, mesti ada peruntukan bajet, yang juga akan dipadamkan.</string>
+    <plurals name="warning_delete_template">
+        <item quantity="other">%1$d templat terpilih akan dipadam.</item>
+    </plurals>
+    <plurals name="warning_delete_transaction">
+        <item quantity="other">%1$d transaksi terpilih akan dipadam.</item>
+    </plurals>
+    <string name="move_category_success">Satu kategori berjaya dialihkan. </string>
+    <string name="move_category_failure">Satu kategori tidak dialihkan, kerana label yang sama sudah wujud pada sasaran.</string>
+    <string name="warning_delete_reconciled">Memadam transaksi tersesuai akan menyebabkan rekod anda berlainan dengan penyata bank.</string>
+    <string name="warning_balance_account">Sila bandingkan jumlah selesai dengan baki akhir dalam penyata bank anda. Jika anda teruskan, transaksi selesai akan ditanda sebagai telah disesuai semula.</string>
+    <string name="warning_password_protected">Apl dilindungi kata laluan.</string>
+    <string name="warning_widget_disabled">Anda perlu benarkan widjet ini di dalam tetapan apl.</string>
+    <string name="warning_instantiate_template_from_widget_password_protected">Penyegeraan pantas templat dari widjet ini hanya berfungsi jika anda benarkan masukan data dari widjet tanpa kata laluan dalam tetapan apl.</string>
+    <string name="warning_password_contrib">Menetapkan soalan keselamatan membolehkan anda buka apl, jika anda lupa kata laluan anda.</string>
+    <string name="warning_reset_account">Jika anda teruskan, semua transaksi akaun ini dipadam dari pangkalan data dan tidak dapat dipulihkan.</string>
+    <!-- the placeholder %1$s will hold a currency code in parenthesis, if the user calls the reset command from an aggregate account list -->
+    <string name="warning_reset_account_all">Jika anda teruskan, untuk semua akaun %1$s, transaksi akan dipadam dari pangkalan data dan tidak dapat dipulihkan.</string>
+    <string name="warning_reset_account_matched">Jika anda teruskan, transaksi yang sepada dengan penapis semasa akan dipadam dari pangkalan data dan tidak dapat dipulihkan.</string>
+    <string name="warning_restore">Pangkalan data dan keutamaan akan dipulih dari fail \"%1$s\". Data semasa akan dipadam.</string>
+    <string name="warning_splitpartcategory_context">Pemindahan adalah sebahagian pengasingan hanya boleh disunting dalam konteks pengasingan.</string>
+    <string name="validation_error_number_out_of_range" tools:ignore="PluralsCandidate">Sila tetapkan nombor diantara %1$d hingga %2$d</string>
+    <string name="warning_change_fraction_digits_1">Amaun dalam pangkalan data perlu dikemaskini untuk dipadanakn dengan bilangan baharu digit pecahan.</string>
+    <string name="warning_change_fraction_digits_2_multiplied" tools:ignore="PluralsCandidate">Jika amaun tidak dikemaskinikan, ia akan dipapar sebagai gandaan %d selepas perubahan.</string>
+    <string name="warning_change_fraction_digits_2_divided" tools:ignore="PluralsCandidate">Jika amaun tidak dikemaskinikan, ia akan dipapar sebagai per %d selepas perubahan.</string>
+    <string name="warning_change_fraction_digits_3">Jika amaun dikemakinikan, anda akan kehilangan maklumat berkenaan bahagian pecahannya.</string>
+    <string name="warning_change_fraction_digits_checkbox_label">Kemaskini amaun dalam pangkalan data</string>
+    <string name="import_categories_success">%1$d kategori berjaya diimport.</string>
+    <string name="import_parties_success">%1$d pihak berjaya diimport.</string>
+    <string name="import_accounts_success">%1$d akaun berjaya diimport.</string>
+    <string name="import_transactions_success" tools:ignore="PluralsCandidate">%1$d transaksi berjaya diimport ke dalam akaun %2$s</string>
+    <string name="import_accounts_none">Tiada akaun diimport</string>
+    <string name="import_categories_none">Tiada kategori diimport</string>
+    <string name="import_parties_none">Tiada pihak diimport</string>
+    <string name="import_transactions_none">Tiada transaksi dimport ke dalam akaun %1$s</string>
+    <string name="import_source_select_error">Sila sediakan fail jenis %1$s</string>
+    <string name="menu_categories_setup_default">Persediaan kategori lalai</string>
+    <string name="widget_title_accounts">Akaun saya</string>
+    <string name="widget_title_templates">Templat saya</string>
+    <string name="app_dir_not_accessible">Folder terpilih semasa untuk sandar dan eksport (%1$s) tidak boleh dicapai. Sila pilih yang lain.</string>
+    <string name="app_dir_not_compatible_with_nougat">URI terkonfigur semasa untuk sandar dan eksport (%1$s) tidak disokong di bawah Android Nougat. Sila pilih folder yang lain.</string>
+    <string name="search_amount">Gelintar amaun</string>
+    <string name="search_category">Gelintar kategori</string>
+    <string name="search_comment">Gelintar nota</string>
+    <string name="search_date">Gelintar tarikh</string>
+    <string name="search_status">Gelintar status</string>
+    <string name="search_payee">Cari penerima/pembayar</string>
+    <string name="search_method">Gelintar kaedah</string>
+    <string name="and">dan</string>
+    <string name="between_and">diantara %1$s hingga %2$s</string>
+    <string name="before">sebelum %s</string>
+    <string name="after">selepas %s</string>
+    <string name="comparison_operator_equal">sama dengan</string>
+    <string name="comparison_operator_greater_than">lebih besar dari</string>
+    <string name="comparison_operator_lesser_than">lebih kurang dari</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions between two specified dates. -->
+    <string name="comparison_operator_between">diantara</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions before a specified date.  -->
+    <string name="comparison_operator_date_before">sebelum</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions after a specified date. -->
+    <string name="comparison_operator_date_after">selepas</string>
+    <string name="premium_failed_or_canceled" tools:ignore="UnusedResources">Pembelian gagal atau dibatalkan.</string>
+    <string name="hint_auto_fill">Patutkah data diisi secara automatik dari transaksi terakhir untuk penerima/pembayar yang sama? Anda sentiasa boleh menukar tingkah laku ini daripada tetapan.</string>
+    <string name="change_fraction_digits_result" tools:ignore="PluralsCandidate">%1$d akaun dengan matawang %2$s telah dikemaskini.</string>
+    <string name="import_source_file">Fail</string>
+    <!-- Stale refers to pictures left over from deleted transactions  -->
+    <string name="pref_manage_stale_images_title">Imej kaku</string>
+    <string name="pref_manage_stale_images_summary">Urus gambar berbaki dari transaksi yang telah dipadam</string>
+    <string name="transaction_deleted">Transaksi telah dipadamkan</string>
+    <string name="dialog_export_applied_to_filter">Hanya transaksi yang sepadan dengan penapis semasa akan diambilkira.</string>
+    <string name="export_handle_deleted_create_helper">Cipta transaksi pembantu</string>
+    <string name="export_handle_deleted_update_balance">Kemaskini baki mula</string>
+    <string name="file_name">Nama fail</string>
+    <string name="folder_name">Nama folder</string>
+    <string name="mark_void_instead_of_delete">Jangan padam transaksi, tanda sebagai tidak sah.</string>
+    <string name="menu_undelete_transaction">Nyahpadam</string>
+    <string name="slash_forbidden_in_filename">Aksara / tidak dibenarkan dalam nama fail</string>
+    <string name="io_error_unable_to_create_file">Tidak boleh cipta fail %1$s dalam folder %2$s</string>
+    <string name="export_to_format">Eksport ke %s</string>
+    <string name="pref_csv_import_delimiter">Pembatas</string>
+    <string name="menu_parse">Hurai</string>
+    <string name="csv_import_field_mapped_more_than_once">%s telah dipetakan lebih dari sekali.</string>
+    <string name="csv_import_records_discarded" tools:ignore="PluralsCandidate">%d rekod telah disingkirkan.</string>
+    <string name="csv_import_subcategory_requires_category">Jika anda petakan subkategori, anda juga petakan kategori.</string>
+    <string name="cvs_import_set_first_line_as_header">Patutkah baris pertama dianggap sebagai tajuk?</string>
+    <string name="csv_import_no_mapping_found_for_amount">Sila petakan salah satu lajur sama ada amaun, pendapatan atau perbelanjaan.</string>
+    <string name="menu_show_transactions">Tunjuk transaksi</string>
+    <string name="pref_custom_decimal_format_title">Format nombor</string>
+    <string name="pref_custom_decimal_format_summary">Jika anda tidak puas hati dengan format lalai untuk lokal anda, suaikannya mengikut keperluan anda. Biarkan kosong untuk pulihkan format lalai.</string>
+    <string name="pref_auto_backup_title">Benarkan auto-sandar</string>
+    <string name="pref_auto_backup_summary">Sandar pangkalan data harian pada masa yang ditetapkan (hanya jika data telah berubah).</string>
+    <string name="pref_auto_backup_time_title">Auto-sandar masa</string>
+    <string name="calendar_permission_required"><i>{app_name}</i> memerlukan keizinan untuk mencapai kalendar anda, supaya dapat mencipta pelan untuk transaksi akan datang dan yang berulangan.</string>
+    <string name="button_request_calendar_access" tools:ignore="UnusedResources">Beri capaian</string>
+    <string name="menu_move">Alih</string>
+    <string name="dialog_title_select_target">Pilih sasaran</string>
+    <string name="transform_subcategory_to_main">Ubah ke kategori utama</string>
+    <string name="preferences_week_start_day_title">Minggu bermula pada</string>
+    <string name="preferences_month_start_date_title">Bulah bermula pada</string>
+    <!-- this is the title of the section in the preferences, where user can set start day for weekly and monthly groups -->
+    <string name="pref_grouping_periods">Tempoh pengumpulan</string>
+    <string name="exchange_rate">Kadar pertukaran</string>
+    <string name="date_format_hour">Jam</string>
+    <string name="date_format_minute">Minit</string>
+    <string name="pref_sort_order_last_used">Terakhir digunakan</string>
+    <string name="pref_sort_order_custom">Suai</string>
+    <string name="content_description_calculator">Kalkulator</string>
+    <!-- describes the state of a plan instance that has not yet been applied, i.e. no transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_open">buka</string>
+    <!-- describes the state of a plan instance that has been cancelled, i.e. it has been flagged it to be skipped. Used as content description for icon in list. -->
+    <string name="plan_instance_state_cancelled">dibatalkan</string>
+    <!-- describes the state of a plan instance that has been applied, i.e. a transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_applied">dilaksanakan</string>
+    <string name="progress_dialog_updating_split_parts">Mengemaskini bahagian pengasingan</string>
+    <string name="warning_cannot_move_split_transaction">Transaksi pengasingan ini tidak dapat dialih ke akaun %1$s kerana terdapat bahagian pemindahan yang merujuk pada akaun ini.</string>
+    <string name="content_description_calculator_delete_button">Padam digit terakhir</string>
+    <string name="paypal_callback_info">Transaksi anda telah selesai, dan satu resip pembelian anda telah diemelkan kepada anda. Anda boleh daftar masuk ke akaun anda di www.paypal.com untuk melihat perincian transaksi ini.</string>
+    <string name="search_transfer">Gelintar pemindahan</string>
+    <!-- Sort plans (recurring transactions) by the next instance  -->
+    <string name="pref_sort_order_next_instance">Tika berikutnya</string>
+    <string name="crash_dialog_title">{app_name} telah mengalami kerosakan</string>
+    <string name="crash_dialog_text">Satu ralat tidak dijangka berlaku yang memaksa aplikasi dihentikan. Sila bantu kami membaikinya dengan menghantar ralat data tersebut, apa yang anda perlu buat adalah dengan mengklik butang OK.</string>
+    <string name="crash_dialog_comment_prompt">Anda boleh tambah ulasan berkenaan masalah yang berlaku di bawah:</string>
+    <string name="synchronization">Penyegerakan</string>
+    <string name="synchronization_none">Tiada penyegerakan</string>
+    <string name="hint_url">URL</string>
+    <string name="description_webdav_url">Sila masukkan URL ke folder khas dalam pelayan WebDAV anda. {app_name} akan menyimpan datanya di dalam folder ini, ia tidak akan menyentuh apa-apa diluarnya.</string>
+    <string name="description_webdav_trust_certificate">Laman sesawang menggunakan sijil, yang mana tidak dipercayai oleh Android.</string>
+    <string name="label_trust_certificate">Percayai sijil ini</string>
+    <string name="no_sync_backends">Tiada bahagian belakang penyegerakan</string>
+    <string name="menu_create_sync_backend">Bahagian belakang penyegerakan baharu</string>
+    <string name="validate_error_not_empty">Tidak boleh kosong</string>
+    <string name="validate_error_webdav_invalid_certificate">Sijil tidak dipercayai. Ia kelihatan tidak sah.</string>
+    <string name="validate_error_webdav_not_compliant">URL tidak menuju ke sumber WebDAV.</string>
+    <string name="validate_error_webdav_404">URL tidak wujud dalam pelayan.</string>
+    <string name="url_not_valid">URL tidak sah</string>
+    <string name="menu_sync_unlink">Henti menyegerak</string>
+    <string name="menu_sync_link">Mula menyegerak</string>
+    <string name="menu_sync_download">Muat turun dan segerak</string>
+    <string name="pref_sync_frequency_summary">Berapa kerapkah data disegerakkan (dalam jam).</string>
+    <string name="dialog_confirm_sync_unlink">Jika anda menyahpaut akaun ini dari %s, status penyegerakan akan hilang. Memautnya kemudian, perlukan penyegerakan penuh dilakukaun sekali lagi.</string>
+    <string name="dialog_sync_link">Satu akaun dengan uuid %s telah wujud dalam kedua-dua pangkalan data setempat dan juga bahagian belakang jauh. Bila anda memaut kedua-duanya, anda perlu tentukan sama ada mahu muat naik data setempat ke bahagian belakang jauh ataupun muat turun data jauh ke pangkalan data setempat.</string>
+    <string name="dialog_command_sync_link_remote">Muat turun dari jauh</string>
+    <string name="dialog_command_sync_link_local">Muat naik dari setempat</string>
+    <string name="dialog_synced_to_other">Satu akaun dengan uuid %s telah wujud dalam pangkalan data setempat dan dipaut dengan bahagian belakang jauh yang lain.</string>
+    <string name="dialog_confirm_sync_remove_backend">Bahagian belakang jauh %s akan dibuang. Ia tidak mempengaruhi data yang disimpan secara setempat atau jauh, tetapi status penyegerakan akan hilang.</string>
+    <string name="dialog_confirm_sync_link_local">Data jauh untuk akaun ini akan dipadamkan. Pastikan tiada peranti dipaut padanya.</string>
+    <string name="dialog_confirm_sync_link_remote">Data setempat untuk akaun ini akan dipadamkan.</string>
+    <string name="warning_trial_limit_reached">Tempoh percubaan untuk menguji fitur %s telah tamat.</string>
+    <string name="warning_synchronization_folder_usage">Folder ini digunakan untuk menyegerakkan data diantara pemasangan {app_name} pada peranti berlainan. Sila jangan ubahsuai mana-mana kandungannya secara manual.</string>
+    <string name="warning_synchronization_select_parent" tools:ignore="UnusedResources">Folder yang anda telah pilih akaunnya berkait dengan bahagian belakang sedia ada. Anda perlu pilih folder induknya untuk dapat guna semula bahagian belakang ini.</string>
+    <string name="link_account_failure_2">Satu akaun dengan uuid yang sama telah wujud pada bahagian belakang jauh.</string>
+    <string name="link_account_failure_3">Konflik boleh dileraikan secara manual melalui menu konteks masukan.</string>
+    <string name="progress_dialog_checking_sync_backend">Mengesahkan bahagian belakang</string>
+    <string name="template">Templat</string>
+    <string name="contrib_feature_synchronization_label" tools:ignore="UnusedResources">Penyegerakan awan</string>
+    <string name="all_contrib_key_features">Semua fitur Kunci Contrib</string>
+    <string name="all_extended_key_features">Semua fitur Kunci Lanjutan</string>
+    <string name="pref_backup_cloud_summary">Selain dari storan setempat dalam peranti, fail sandar juga boleh disalin ke dalam bahagian belakang jauh.</string>
+    <string name="auto_backup_cloud_success">Fail sandar %1$s berjaya disimpan dalam bahagian belakang %2$s.</string>
+    <string name="number_of_fraction_digits">Bilangan digit pecahan</string>
+    <string name="warning_auto_backup_deactivated">Auto-sandar telah dinyahaktifkan. Anda boleh hidupkannya kembali melalui tetapan selepas masalah selesai. (iaitu memilih folder lain untuk penyandaran).</string>
+    <string name="pref_tracking_summary">Benarkan kami mengutip data awanama berkenaan pola penggunaan yang mana ia dapat membantu kami merancang penambahbaikan.</string>
+    <string name="pref_tracking_title">Koleksi data penggunaan</string>
+    <string name="sync_database_error">Ralat pangkalan data berlaku ketika penyegerakkan.</string>
+    <string name="sync_io_error_cannot_connect">Tidak dapat sambung ke bahagian belakang penyegerakkan.</string>
+    <string name="sync_error_will_try_again_later">Cuba lagi kemudian.</string>
+    <string name="sync_io_exception_reset_account_data">Ralat ketika menetap semula akaun jauh.</string>
+    <string name="sync_success_reset_account_data">Data jauh bagi akaun %s telah dipadamkan.</string>
+    <string name="sync_io_exception_setup_remote_account">Ralat ketika menetapkan akaun jauh.</string>
+    <string name="sync_io_exception_syncing">Ralat ketika menyegerak perubahan dengan pelayan.</string>
+    <string name="sync_io_exception_unlocking">Ralat ketika membuang kunci dari bahagian belakang jauh.</string>
+    <string name="sync_io_exception_locking">Bahagian belakang jauh dikunci atau tidak dapat dikuncikan.</string>
+    <string name="synchronization_start">Memulakan penyegerakan untuk akaun %s.</string>
+    <string name="synchronization_end_success">%1$d perubahan jauh telah ditulis ke dalam pangkalan data. %2$d perubahan setempat telah ditulis ke bahagian belakang jauh.</string>
+    <string name="synchronization_end_success_none">Tiada perubahan disegerakkan.</string>
+    <string name="pref_webdav_timeout_title">Had Tamat Masa WebDAV (dalam saat)</string>
+    <string name="sync_state_restored">Keadaan segerak telah dipulihkan untuk akaun %d.</string>
+    <string name="sync_state_could_not_be_restored">Keadaan segerak tidak dapat dipulihkan untuk akaun %d.</string>
+    <string name="onboarding_ui_title">{app_name} disuaikan dengan keutamaan anda</string>
+    <string name="onboarding_data_title">Mari kita tetapkan akaun pertama anda</string>
+    <string name="onboarding_restore_from_cloud">Pulihkan melalui penyegerakan awan</string>
+    <string name="onboarding_restore_from_local">Pulih fail sandar setempat</string>
+    <string name="contributed_by">%sDisumbang oleh </string>
+    <string name="pref_sync_notification_summary">Makluman berkenaan kemajuan penyegerakan</string>
+    <string name="pref_debug_logging_summary">Tuli maklumat penyahpepijatan ke dalam log sistem</string>
+    <string name="plan_custom_recurrence_info">Sila simpan templat terlebih dahulu. Plan akan dibuka dalam apl kalendar, yang mana anda boleh tetapkan pengulangan suai.</string>
+    <string name="menu_create_template_for_split">Templat pengasingan baharu</string>
+    <string name="progress_validating_licence">Mengesahkan lesen</string>
+    <string name="licence_validation_error_expired">Lesen telah tampat tempoh</string>
+    <string name="licence_validation_error_device_limit_exceeded">Had peranti dicapai. Sila buang lesen daripada peranti lain.</string>
+    <string name="button_validate">Sahkan</string>
+    <string name="licence_key">Kunci Lesen</string>
+    <string name="licence_removal_information">Jika anda tidak lagi memerlukan kefungsian premium dalam peranti ini, anda boleh buang kunci lesen. Ia membebaskan kunci pengaktifan untuk satu lagi peranti lain. Kunci boleh mengaktifkan sehingga %d peranti.</string>
+    <string name="progress_removing_licence">Membuang lesen</string>
+    <string name="licence_removal_success">Kunci lesen berjaya dibebaskan daripada peranti ini.</string>
+    <string name="professional_key">Kunci profesional</string>
+    <string name="n_months">%d bulan</string>
+    <string name="eu_vat_info">Bagi penduduk Kesatuan Eropah harga dipaparkan tidak melibatkan VAT.</string>
+    <string name="valid_until">Sehingga %s</string>
+    <!-- %1$s date, %2$s price  -->
+    <string name="extend_until">Dilanjutkan sehingga %1$s untuk %2$s</string>
+    <string name="extended_upgrade_goodie_github">%d bulan tambahan diberi sebaik sahaja pengguna sudah memiliki Lesen Lanjutannya sendiri</string>
+    <string name="switch_to_yearly" tools:ignore="UnusedResources">Bertukar ke langganan tahunan</string>
+    <string name="switch_to_monthly" tools:ignore="UnusedResources">Bertukar ke langganan bulanan</string>
+    <string name="extend_validity">Lanjutkan pengesahan</string>
+    <string name="progress_dialog_fetching_data_from_sync_backend">Mendapatkan data dari bahagian belakang jauh. Ia mengambil sedikit masa.</string>
+    <string name="donate_button_invoice">Invois</string>
+    <string name="auto_fill_account_from_aggregate_only">Hanya bermula dari akaun beragregat.</string>
+    <string name="sync_auth_exception">Pengesahihan gagal.</string>
+    <string name="sync_login_again">Sila daftar masuk sekali lagi.</string>
+    <plurals name="delete_success">
+        <item quantity="other">%d objek berjaya dipadamkan.</item>
+    </plurals>
+    <string name="feature_deprecated">Lapuk</string>
+    <string name="pref_protection_device_lock_screen_title">Skrin kunci peranti</string>
+    <string name="pref_warning_only_one_protection">Sebelum anda guna perlindungan oleh %1$s, anda mesti matikan perlindungan oleh %2$s.</string>
+    <string name="warning_device_lock_screen_not_set_up_1">Selamatkan skrin kunci peranti belum dipasangkan.</string>
+    <string name="warning_device_lock_screen_not_set_up_2">Pergi ke %s untuk tetapkan skrin kunci.</string>
+    <string name="menu_history_show_balance">Tunjuk baki</string>
+    <string name="menu_history_transfers">Sertakan pemindahan</string>
+    <string name="menu_history">Sejarah</string>
+    <!-- A label indicating the color for the sum of expenses -->
+    <string name="history_chart_out_label">Perbelanjaan</string>
+    <!-- A label indicating the color for the sum of income -->
+    <string name="history_chart_in_label">Pendapatan</string>
+    <string name="menu_history_totals">Tunjuk jumlah</string>
+    <string name="pref_home_currency_title">Matawang negara sendiri</string>
+    <string name="grand_total">Jumlah keseluruhan</string>
+    <string name="menu_original_amount">Amaun asal</string>
+    <string name="menu_equivalent_amount">Amaun setara</string>
+    <string name="warning_split_transactions">Transaksi terpilih akan dikumpulkan menjadi satu transaksi pengasingan. Maklumat tarikhnya akan hilang iaitu diganti secara purata.</string>
+    <string name="warning_ungroup_split_transactions">Transaksi pengasingan terpilih akan dinyahkumpulkan, iaitu bahagian asing mereka akan menjadi transaksi biasa.</string>
+    <!-- This is the label for the action that breaks up a split transaction into its parts. -->
+    <string name="menu_ungroup_split_transaction">Nyahkumpul asing</string>
+    <string name="ungroup_split_transaction_success">Transaksi pengasingan 1 berjaya dinyakumpulkan.</string>
+    <string name="split_transaction_one_success">Transaksi berjaya diubah untuk diasingkan.</string>
+    <string name="split_transaction_group_success">Transaki %1$d berjaya dikumpulkan menjadi satu transaksi pengasingan.</string>
+    <string name="split_transaction_not_possible">Hanya transaksi yang mempunyai akaun, penerima dan status yang sama boleh dikumpulkan ke dalam satu transaksi berpecah.</string>
+    <string name="pref_transaction_time_summary">Benarkan penetapan waktu transaksi.</string>
+    <string name="pref_value_date_summary">Benarkan penetapan tarikh nilai selain dari tarikh tempahan. Waktu transaksi akan disembunyikan. Tetapan ini tidak dilaksanakan pada akaun tunai.</string>
+    <!-- the date on which the transaction took place, aka transaction date, as opposed to value date -->
+    <string name="booking_date">Tarikh tempahan</string>
+    <!-- the date when the entry to an account is considered effective in accounting (https://en.wikipedia.org/wiki/Value_date) as opposed to booking date -->
+    <string name="value_date">Tarikh nilai</string>
+    <string name="licence_expires_n_days">Kunci profesional anda akan tamat tempoh dalam %d hari.</string>
+    <string name="licence_expires_tomorrow">Kunci profesional anda akan tamat tempoh esok hari.</string>
+    <string name="licence_expires_today">Kunci profesional anda akan tamat tempoh hari ini.</string>
+    <string name="licence_expired_yesterday">Kunci profesional anda akan tamat tempoh semalam.</string>
+    <string name="licence_has_expired_n_days">Kunci profesional anda akan tamat tempoh %d hari yang lalu.</string>
+    <string name="gdpr_consent_button_no">Beli untuk versi tanpa-iklan</string>
+    <string name="sort_order">Tertib isih</string>
+    <string name="navigation_drawer_accounts_title">Urus akaun</string>
+    <string name="pref_sync_wifi_only_summary">Hanya segerak jika guna Wi-Fi</string>
+    <string name="pref_sync_changes_immediately_summary">Tulis perubahan setempat serta-merta pada bahagian belakang</string>
+    <string name="synchronization_postponed">Penyegerakan ditunda.</string>
+    <!-- title of an entry on the Settings screen that shows information on how to contribute to the My Expenses Translations Project -->
+    <string name="pref_translation_title">Terjemahan</string>
+    <!-- Short label for the amount input where user can set either saving goal or credit limit -->
+    <string name="goal_or_limit">Matlamat / Had</string>
+    <string name="saving_goal">Matlamat simpanan</string>
+    <string name="credit_limit">Had kredit</string>
+    <string name="clear_all_filters">Kosongkan semua penapis</string>
+    <string name="menu_budget">Pembelanjawan</string>
+    <string name="dialog_title_edit_budget">Sunting bajet</string>
+    <string name="budget_table_header_budgeted">Dibajetkan</string>
+    <string name="budget_table_header_allocated">Diperuntukkan</string>
+    <string name="budget_table_header_spent">Belanja</string>
+    <string name="budget_allocated_amount">Amaun diperuntukkan</string>
+    <string name="budget_exceeded_error_1_2">Semua bajet anda telah diperuntuk ke kategori lain.</string>
+    <string name="budget_exceeded_error_2">Tingkatkan amaun dibajetkan, atau buang duit daripada kategori lain.</string>
+    <!-- Description for button that allows to clear the selected method -->
+    <string name="content_description_clear_method">Kosongkan kaedah</string>
+    <!-- Description for button that allows to clear the selected category -->
+    <string name="content_description_clear_category">Kosongkan kategori</string>
+    <string name="currency_code">Kod</string>
+    <string name="dialog_title_new_currency">Matawang baharu</string>
+    <string name="currency_code_already_definded">Kod matawang sudah ditakrif.</string>
+    <string name="currency_still_used">Matawang yang digunakan, tidak boleh dipadam.</string>
+    <string name="unmapped">Tanpa dipetakan</string>
+    <string name="pref_security_export_passphrase_title">Frasa laluan untuk sandar</string>
+    <string name="pref_security_export_passphrase_summary">Sandar akan disulitkan dengan frasa laluan ini</string>
+    <string name="backup_is_encrypted">Fail sandar disulitkan. Untuk menyahsulitkannya, anda perlu tentukan frasa laluannya.</string>
+    <string name="backup_wrong_password">Fail sandar nampaknya telah disulitkan dengan frasa laluan yang lain.</string>
+    <string name="passphrase_for_synchronization">Masukkan satu frasa laluan, jika anda mahu data penyegerakan dalam bahagian belakang ini disulitkan.</string>
+    <string name="sync_backend_is_encrypted">Bahagian belakang jauh disulitkan. Anda perlu nyatakan satu frasa laluan.</string>
+    <string name="sync_backend_wrong_passphrase">Bahagian belakang jauh nampaknya telah disulitkan dengan frasa laluan yang lain.</string>
+    <string name="warning_backup_protected">Arkib akan dilindungi dengan frasa laluan anda.</string>
+    <string name="input_label_passphrase">Frasa Laluan</string>
+    <string name="button_label_no_encryption">Tanpa penyulitan</string>
+    <!-- this resource is used to join a series of alternatives between which user can choose, like "A or B or C" -->
+    <string name="joining_or">atau</string>
+    <!-- Action of closing an account. A closed account does not allow any modifications on its data. -->
+    <string name="menu_close">Tutup</string>
+    <!-- Action of re-opening an account that had previously been closed. A closed account does not allow any modifications on its data. -->
+    <string name="menu_reopen">Buka Semula</string>
+    <!-- Menu entry for opening a list of all hidden accounts. -->
+    <string name="menu_hidden_accounts">Akaun tersembunyi</string>
+    <!-- Content description for icon that indicates that an account has been closed. A closed account does not allow any modifications on its data. -->
+    <string name="content_description_closed">Ditutup</string>
+    <string name="warning_synced_account_cannot_be_closed">Satu akaun yang terpaut dengan bahagian belakang penyegerakan tidak dapat ditutup</string>
+    <string name="translated_by">terjemahan</string>
+    <string name="warning_no_account">Sekurang-kurangnya satu akaun mesti kelihatan dan boleh dibuka supaya dapat mencipta transaksi baharu.</string>
+    <string name="content_description_dates_are_linked">Tarikh tempahan dan tarikh nilai dikemaskini bersama-sama</string>
+    <string name="content_description_dates_are_not_linked">Tarikh tempahan dan tarikh nilai tidak dikemaskini bersama-sama</string>
+    <string name="warning_account_for_transaction_is_closed">Sekurang-kurangnya satu transaksi terpilih tidak boleh disunting:</string>
+    <string name="object_sealed">Objek-objek merujuk kepada akaun ditutup.</string>
+    <string name="content_description_download_exchange_rate">Muat turun kadar pertukaran</string>
+    <string name="pref_category_exchange_rates">Kadar pertukaran</string>
+    <string name="pref_exchange_rate_provider_summary">Pilih penyedia untuk memuat turun kadar pertukaran</string>
+    <string name="pref_exchange_rate_provider_title">Penyedia Kadar Pertukaran</string>
+    <string name="pref_exchange_rates_api_key_summary">Sila daftar satu akaun percuma pada %s dan sediakan ID Apl anda</string>
+    <string name="pref_plan_executor_time_title">Masa pemberitahuan perancang</string>
+    <string name="menu_create_budget">Belanjawan baharu</string>
+    <string name="menu_edit_budget">Edit belanjawan</string>
+    <!-- Title of a section on the Settings screen where each entry corresponds to a subsection dedicated to one feature (functionality)  -->
+    <string name="pref_category_title_features">Fitur</string>
+    <string name="menu_save_and_new_content_description">Simpan data, biarkan borang terbuka untuk mencipta transaksi baharu dengan data yang sama.</string>
+    <string name="crash_reports_user_info">{app_name} akan menghantar laporan mengenai kerosakan aplikasi secara automatik kepada pembangunnya, yang membolehkan mereka membaiki masalah dengan lebih pantas.</string>
+    <string name="pref_category_title_crash_reports">Laporan kerosakan</string>
+    <string name="pref_enable_acra">Benarkan penghantaran laporan kerosakan secara automatik</string>
+    <string name="pref_acra_user_email">Emel pengguna disertakan dalam laporan kerosakan</string>
+    <string name="pref_acra_user_email_summary">Sila masukkan alamat emel anda jika anda mahu bantu menyahpepijat dan membolehkan kami menghubungi anda.</string>
+    <string name="bug_fixes">Pembaikan pepijat</string>
+    <string name="performance_enhancement">Penambahbaikan prestasi</string>
+    <string name="stability_improvements">Penambahbaikan kestabilan</string>
+    <string name="pref_news_title">Berita</string>
+    <string name="title_scan_receipt_feature">Imbas resit</string>
+    <string name="debt_managment">Pengurusan hutang</string>
+    <string name="ui_refinement">Penghalusan antara muka pengguna</string>
+    <string name="icons_for_categories">Ikon-ikon untuk kategori-kategori</string>
+    <string name="one_time_payment">Pembayaran sekali sahaja</string>
+    <string name="budget_under_allocated_error">%s telah diperuntukkan kepada kategori. Melainkan anda mengalih keluar wang daripada kategori tersebut, anda mesti sekurang-kurangnya bajet jumlah tersebut.</string>
+    <string name="contrib_feature_category_tree_label">Pokok kategori</string>
+    <string name="sub_budget_exceeded_error_1_1">Semua kecuali %s daripada jumlah yang diperuntukkan kepada kategori utama telah diperuntukkan kepada subkategori lain.</string>
+    <string name="content_description_remove_icon">Buang ikon</string>
+    <string name="no_accounts">Tiada akaun.</string>
+    <string name="select_payee">Pilih pembayar/penerima</string>
+    <string name="account_deleted">Akaun telah dipadam</string>
+    <string name="search_account">Cari akaun</string>
+    <string name="image_capture_not_installed">Tiada apl ditemui untuk mengambil gambar.</string>
+    <string name="budget_exceeded_error_1_1">Semua kecuali %s daripada bajet anda telah diperuntukkan kepada kategori lain.</string>
+    <string name="budget_deleted">Bajet telah dipadamkan</string>
+    <string name="dialog_contrib_trial_info_play">Percubaan percuma ini tidak akan ditukar kepada sebarang jenis langganan.</string>
+    <string name="dialog_contrib_subscription_info_play">Langganan ini berkuat kuasa serta-merta, dibilkan setiap bulan atau tahunan dan boleh dibatalkan pada bila-bila masa.</string>
+    <string name="dialog_contrib_usage_limit_with_dialog">Dengan status lesen semasa anda (%1$s), dialog ini akan dipaparkan pada setiap penggunaan.</string>
+    <string name="search_tag">Cari tag</string>
+    <string name="dialog_contrib_trial_info" tools:ignore="PluralsCandidate">Status lesen semasa Anda (%1$s) membolehkan Anda mencuba %2$s selama %3$d hari (hingga %4$s).</string>
+    <string name="budget_table_header_overspent">Terlebih berbelanja</string>
+    <string name="budget_onetime">Satu kali</string>
+    <string name="cb_label_merge_accounts">Gabungkan akaun</string>
+    <string name="setup_completed">Persediaan selesai</string>
+    <string name="dialog_title_purge_backups">Bersihkan sandaran lama</string>
+    <string name="onboarding_privacy_title">Data anda kekal di tangan anda</string>
+    <string name="advance_exexcution_in_days">Perlaksanaan awal (dalam hari)</string>
+    <string name="backup_save_to_sync_backend">Simpan ke %s</string>
+    <string name="new_version">Versi baharu</string>
+    <string name="content_description_edit_plan">Edit pelan dalam apl kalendar</string>
+    <string name="contact_us">Hubungi kami</string>
+    <string name="no_budgets">Tentukan belanjawan pertama anda dengan mengetik butang +.</string>
+    <string name="budget_filter_all_categories">Semua kategori</string>
+    <string name="button_scan">Imbas</string>
+    <string name="auto_fill_focus">Tetapkan Fokus pada Penerima</string>
+    <string name="template_shortcut">Pintasan templat</string>
+    <plurals name="debt_mapped_transactions">
+        <item quantity="other">Hutang %1$s mempunyai %2$d transaksi yang dipetakan.</item>
+    </plurals>
+    <string name="remap_account">Semua transaksi yang dipilih akan dipetakan ke akaun %s.</string>
+    <string name="object_sealed_debt">Objek merujuk kepada hutang tertutup.</string>
+    <string name="pref_manage_tags_summary">Tambah, edit, padam tag.</string>
+    <string name="pref_criterion_future_current">Masa semasa</string>
+    <string name="encrypt_database">Menyulitkan pangkalan data</string>
+    <string name="notifications_channel_required">Sila dayakan saluran %s.</string>
+    <string name="debt_balance_i_owe">Saya sekarang berhutang %s.</string>
+    <string name="budget_filter_all_states">Semua status</string>
+    <string name="dialog_title_warning_delete_tag">Padam tag?</string>
+    <string name="pref_ocr_time_formats_title">Format Masa</string>
+    <string name="new_balance">Baki baharu</string>
+    <string name="active_tags">Tag Aktif</string>
+    <string name="menu_new_debt">Hutang baharu</string>
+    <string name="title_activity_debt_overview">Ringkasan Hutang</string>
+    <string name="budget_table_header_rollover">Peralihan</string>
+    <string name="content_description_attachment">Lampiran</string>
+    <string name="remap_method">Semua transaksi yang dipilih akan dipetakan kepada kaedah %s.</string>
+    <string name="budget_filter_all_tags">Semua tag</string>
+    <string name="dialog_title_warning_delete_budget">Padam belanjawan?</string>
+    <string name="clone_and_remap_result">Transaksi yang dipilih telah diklon dan dipetakan semula.</string>
+    <string name="menu_unlink_transfer">Nyahpaut pemindahan</string>
+    <string name="pref_planner_manual_time_noon">12 tengah hari</string>
+    <string name="pref_planner_manual_time_current">Masa permohonan</string>
+    <string name="scan_result_no_amount">Tiada jumlah ditemui</string>
+    <string name="scan_result_no_date">Tiada tarikh ditemui</string>
+    <string name="pref_tesseract_language_title">Bahasa untuk Tesseract</string>
+    <string name="widget_title_budget">Belanjawan saya</string>
+    <string name="remap_category">Semua transaksi yang dipilih akan dipetakan ke kategori %s.</string>
+    <string name="recurrence_last_day_of_month">Hari terakhir</string>
+    <string name="debt">Hutang</string>
+    <string name="merge_parties_strategy_group">Pendua dikumpulkan sebagai tanggungan.</string>
+    <string name="select_template">Pilih templat</string>
+    <string name="show_duplicates">Tunjukkan Pendua</string>
+    <string name="budget_widget_configuration">Pilih bajet</string>
+    <string name="account_widget_configuration_sum_total">Memasukkan transaksi masa hadapan</string>
+    <string name="account_widget_configuration">Konfigurasi widget akaun</string>
+    <string name="pref_mlkit_script_title">Skrip untuk MlKit</string>
+    <string name="pref_debug_logging_share_summary">Kongsi fail log</string>
+    <string name="debt_borrow_additional">Saya pinjam %s.</string>
+    <string name="read_from_data">Baca dari data</string>
+    <string name="menu_transform_to_transfer">Tukar kepada pemindahan</string>
+    <string name="dialog_title_confirm_remap">Tukar pemetaan (%s) ?</string>
+    <string name="menu_edit_tag">Edit tag</string>
+    <string name="pref_clone_with_current_date_title">Tarikh transaksi klon</string>
+    <string name="download_completed">Muat turun (%s) telah selesai.</string>
+    <string name="budget_only_current_period">Tetapkan hanya untuk %s</string>
+    <string name="optimize_image_file_size">Optimumkan saiz fail imej</string>
+    <string name="debt_balance_they_owe">%1$s sekarang berhutang %2$s.</string>
+    <string name="budget_filter_all_parties">Semua pihak</string>
+    <string name="tags_create_or_select">Cipta atau pilih tag</string>
+    <string name="debt_I_owe">Saya berhutang %s</string>
+    <string name="merge_parties_strategy_delete">Pendua dipadamkan.</string>
+    <string name="button_relink_update_date">Paut semula dan kemas kini tarikh</string>
+    <string name="pref_copy_attachments_title">Salin lampiran ke folder aplikasi</string>
+    <string name="attachments">Lampiran</string>
+    <string name="feature_download_requested">Ciri %s diminta daripada Gedung Play.</string>
+    <string name="scan_result_no_payee">Tiada penerima ditemui</string>
+    <string name="debt_owes_me">%s berhutang dengan saya</string>
+    <string name="debt_paid_off_other">Hutang %s telah dijelaskan.</string>
+    <string name="add_shortcut">Tambah Pintasan</string>
+    <string name="menu_remap">Peta semula</string>
+    <string name="ocr_download_info">Keupayaan pengecaman teks disediakan oleh aplikasi luaran.</string>
+    <string name="pref_csv_export_split_amount_summary">Gunakan lajur berasingan untuk pendapatan dan perbelanjaan</string>
+    <string name="menu_reconfigure">Konfigurasi semula</string>
+    <string name="debts">Hutang</string>
+    <string name="pref_backup_file_prefix_title">Awalan fail</string>
+    <string name="button_relink_keep_date">Paut semula, tetapi kekalkan tarikhnya</string>
+    <string name="pref_attachment_mime_types_title">Jenis MIME yang dibenarkan untuk lampiran</string>
+    <string name="budget_filter_all_accounts">Semua akaun</string>
+    <plurals name="import_categories_icons_updated">
+        <item quantity="other">%1$d kategori telah dikemas kini dengan ikon.</item>
+    </plurals>
+    <string name="pref_csv_export_split_date_time_summary">Gunakan lajur berasingan untuk tarikh dan masa</string>
+    <string name="pref_unmapped_transaction_as_transfer_summary_on">dikira sebagai pemindahan</string>
+    <string name="roadmap_vote">Undi Peta Jalan</string>
+    <string name="title_webui">Antara Muka Pengguna Web</string>
+    <string name="pref_copy_attachments_summary_on">Fail disalin ke folder aplikasi.</string>
+    <string name="pref_unmapped_transaction_as_transfer_title">Transaksi tidak dipetakan</string>
+    <string name="pref_criterion_futur_title">Kriteria untuk transaksi masa hadapan</string>
+    <string name="debt_lend_additional">Saya beri pinjam %s.</string>
+    <string name="debt_installment_receive">Saya menerima ansuran sebanyak %s.</string>
+    <string name="request_for_invoice">Permintaan untuk Invois</string>
+    <string name="remove_from_group">Keluarkan dari kumpulan</string>
+    <string name="sync_backend_is_not_encrypted">Bahagian belakang jauh tidak disulitkan.</string>
+    <string name="warning_delete_budget">Belanjawan \"%1$s\" akan dipadamkan.</string>
+    <string name="merge_categories_dialog_title">Gabungkan Kategori</string>
+    <string name="merge_categories_prompt">Pilih kategori yang anda ingin kekalkan</string>
+    <string name="select_package">Sila pilih pakej lesen.</string>
+    <string name="menu_tag">Tag</string>
+    <string name="pref_clone_with_current_date_summary_on">Transaksi klon mempunyai tarikh semasa</string>
+    <string name="pref_clone_with_current_date_summary_off">Transaksi klon mengekalkan tarikh asal</string>
+    <string name="debt_installment_pay">Saya membayar ansuran sebanyak %s.</string>
+    <string name="pref_planner_manual_time_title">Masa untuk transaksi berjadual digunakan secara manual</string>
+    <string name="pref_feature_uninstall_title">Minta nyahpasang ciri dan bahasa</string>
+    <string name="new_tag_hint">Masukkan tag baharu</string>
+    <string name="confirmation_load_template_discard_data">Data borang sedia ada akan dibuang.</string>
+    <string name="menu_parent_category_selection">Pilih kategori induk dengan ketik pendek</string>
+    <plurals name="purge_backup_success">
+        <item quantity="other">%d fail sandaran lama telah dibersihkan.</item>
+    </plurals>
+    <string name="pref_unmapped_transaction_as_transfer_summary_off">dikira sebagai perbelanjaan/pendapatan</string>
+    <string name="unmapped_filter_only_single">Penapis \'Tidak dipetakan\' tidak boleh dimasukkan ke dalam beberapa pilihan</string>
+    <string name="app_restart_required">Konfigurasi baharu memerlukan permulaan semula apl untuk berkuat kuasa.</string>
+    <string name="button_label_clone_and_remap">Klon dan pemetaan semula</string>
+    <string name="budget_filter_all_methods">Semua kaedah</string>
+    <string name="remapping_result">Transaksi yang dipilih telah dipetakan semula.</string>
+    <string name="dialog_multi_tag_append">Tambahkan tag baharu pada tag sedia ada</string>
+    <string name="dialog_multi_tag_replace">Gantikan tag sedia ada dengan tag baharu</string>
+    <string name="discover_feature_expense_income_switch" tools:ignore="UnusedResources">Gunakan butang suis ini untuk merekod pendapatan.</string>
+    <string name="dialog_multi_tag">Semua transaksi yang dipilih akan ditandakan dengan %s.</string>
+    <string name="menu_scan_mode">Mod imbasan</string>
+    <string name="pref_ocr_date_formats_title">Format Tarikh</string>
+    <string name="pref_criterion_future_end_of_day">Akhir hari</string>
+    <string name="pref_ocr_total_indicators_title">Penunjuk untuk jumlah keseluruhan</string>
+    <string name="feature_downloaded">Ciri %s telah dipasang.</string>
+    <string name="scan_result_multiple_candidates_dialog_title">Beberapa calon ditemui. Sila pilih:</string>
+    <string name="account_widget_configuration_sum">Jenis jumlah yang dipaparkan</string>
+    <string name="ocr_recognition_info">Menjalankan pengecaman teks dengan %s</string>
+    <string name="merge_parties_select">Pilih nama parti yang digabungkan</string>
+    <string name="pref_group_header_show_details_summary">Tunjukkan jumlah butiran dalam pengepala kumpulan</string>
+    <string name="pref_purge_backup_require_confirmation_summary">Tunjukkan gesaan pengesahan sebelum fail dibersihkan</string>
+    <string name="purge_backups">Fail sandaran lama berikut akan dipadamkan:</string>
+    <string name="redesign">Reka semula</string>
+    <string name="maximum_size">Saiz maksimum</string>
+    <string name="database_is_encrypted">Pangkalan data disulitkan.</string>
+    <string name="menu_aggregate_neutral_categories">Agregat kategori neutral</string>
+    <string name="debt_paid_off_self">Hutang saya sudah lunas.</string>
+    <string name="default_transfer_category">Kategori pemindahan lalai</string>
+    <string name="pref_transaction_amount_color_source_title">Warna untuk jumlah</string>
+    <string name="pref_csv_export_category_separator_summary">Pemisah antara peringkat hierarki kategori</string>
+    <plurals name="purge_backup_failure">
+        <item quantity="other">%d fail sandaran lama tidak dapat dipadamkan.</item>
+    </plurals>
+    <string name="menu_budget_allocated_only">Tunjukkan kategori dengan peruntukan sahaja</string>
+    <string name="pref_ocr_engine_title">Enjin untuk pengecaman teks</string>
+    <string name="webui_warning_move_transaction">Transaksi akan dipindahkan ke akaun {account}.</string>
+    <string name="pref_sync_now_all_summary">%s menyegerakkan semua akaun untuk bahagian belakang yang sama</string>
+    <string name="synchronization_select_folder_dialog_title">Pilih folder sedia ada atau buat yang baharu</string>
+    <string name="remap_payee">Semua transaksi yang dipilih akan dipetakan kepada pembayar / penerima %s.</string>
+    <string name="dialog_multi_tag_clear">Semua tag akan dikeluarkan daripada transaksi yang dipilih.</string>
+    <string name="language_download_requested">Terjemahan untuk bahasa %s diminta daripada Gedung Play</string>
+    <string name="sub_budget_under_allocated_error">%s telah pun diperuntukkan kepada subkategori. Melainkan anda mengeluarkan wang daripadanya, anda mesti sekurang-kurangnya memperuntukkan jumlah itu kepada kategori utama.</string>
+    <string name="rollover_edit_invalid">Jumlah peralihan yang diperuntukkan kepada kategori dan peralihan yang diperuntukkan kepada subkategori tidak boleh melebihi baki.</string>
+    <string name="warning_unlink_transfer">Pemindahan yang dipilih akan dinyahpautkan: Ia akan digantikan dengan transaksi biasa dalam kedua-dua akaun.</string>
+    <string name="plan_automatic_without_amount_hint">Pelan tanpa jumlah tidak boleh disimpan dengan pelaksanaan pelan automatik</string>
+    <string name="encrypt_database_info">Pangkalan data akan disulitkan dengan frasa laluan yang tidak boleh diekstrak daripada peranti ini. Oleh itu, ia tidak akan disandarkan oleh perkhidmatan sandaran peranti anda.</string>
+    <string name="pref_ocr_total_indicators_summary">Senarai rentetan, yang mengenal pasti jumlah nilai dalam resit. Letakkan setiap nilai pada baris baharu. Biarkan kosong untuk memulihkan nilai lalai.</string>
+    <string name="budget_date_end_after_start">Tarikh tamat belanjawan mesti datang selepas tarikh mulanya.</string>
+    <string name="warning_balance_account_delete">Jika anda meneruskan, semua transaksi yang diselaraskan bagi akaun ini akan dipadamkan daripada pangkalan data dan anda tidak akan dapat memulihkannya.</string>
+    <string name="warning_link_transfer">Kedua-dua transaksi yang dipilih akan dipautkan sebagai pemindahan. Maklumat Penerima Bayaran/Pembayar dan kategori akan digugurkan.</string>
+    <string name="warning_party_delete_debt">Apabila memadamkan pihak ini, hutang yang ditentukan untuknya akan dipadamkan juga.</string>
+    <string name="orphaned_transaction_info">Transaksi dipautkan kepada pelan untuk tarikh ini, tetapi tiada kejadian peristiwa berlaku pada tarikh ini.</string>
+    <string name="warning_delete_default_transfer_category">Kategori %s dikonfigurasikan sebagai kategori pemindahan lalai dan tidak boleh dipadamkan.</string>
+    <string name="select_all_list_too_large">Perintah %s tidak tersedia kerana hanya sebahagian senarai dimuatkan. Sila gunakan fungsi Carian untuk mengurangkan saiz senarai.</string>
+    <string name="pref_copy_attachments_summary_off">Fail tidak disalin, hanya rujukan disimpan.</string>
+    <string name="pref_feature_uninstall_summary">Gedung Play cuba untuk akhirnya mengalih keluar modul tersebut di latar belakang.</string>
+    <string name="github_sponsors">Kunci lesen juga diberikan kepada &lt;a href=%s&gt;Penaja Github&lt;/a&gt;.</string>
+    <string name="roadmap_intro">Undian Pelan Hala Tuju 2024 kini dibuka! Undi untuk ciri dan penambahbaikan yang paling penting kepada anda.</string>
+    <string name="subcategories_merged_recursively">Jika mana-mana kategori yang digabungkan mempunyai subkategori dengan label yang sama, kategori tersebut akan digabungkan terlebih dahulu, secara rekursif.</string>
+    <string name="notifications_permission_required_auto_backup">Dengan memberikan kebenaran untuk menghantar pemberitahuan, anda akan dimaklumkan tentang auto-sandar.</string>
+    <string name="exchange_rate_not_supported">Pembekal kadar pertukaran yang dikonfigurasikan tidak memberikan kadar %1$s : %2$s. Anda boleh cuba memilih yang lain dalam tetapan.</string>
+    <plurals name="warning_delete_tag">
+        <item quantity="other">Tag %1$s dipetakan pada transaksi %2$d . Patutkah ia dipadamkan?</item>
+    </plurals>
+    <string name="sub_budget_exceeded_error_1_2">Semua jumlah yang diperuntukkan kepada kategori utama telah diperuntukkan kepada subkategori lain.</string>
+    <string name="discover_feature_fab_long_press" tools:ignore="UnusedResources">Ketik dan tahan butang tindakan terapung untuk membuka terus borang untuk pemindahan, transaksi berpecah atau pendapatan.</string>
+    <string name="warning_unencrypted_backup">Walaupun data anda dilindungi daripada akses tanpa kebenaran pada peranti ini, sandaran dibuat tanpa penyulitan, melainkan anda mengkonfigurasi %s.</string>
+    <string name="pref_purge_backup_keep_title">Bilangan maksimum fail sandaran terbaharu untuk disimpan</string>
+    <string name="pref_csv_export_split_categories_summary">Gunakan lajur berasingan untuk setiap peringkat hierarki kategori</string>
+    <string name="dialog_confirm_rollover_delete">Semua jumlah peralihan untuk tempoh ini akan dipadamkan.</string>
+    <string name="notifications_permission_required_planner"><i>{app_name}</i> memerlukan kebenaran untuk menghantar pemberitahuan kepada anda, apabila transaksi akan datang disiarkan.</string>
+    <string name="notifications_permission_required_webui">Dengan memberikan kebenaran untuk menghantar pemberitahuan, anda boleh mengawal status pelayan web.</string>
+    <string name="notifications_permission_required_sync">Dengan memberikan kebenaran untuk menghantar pemberitahuan, anda boleh memantau kemajuan operasi penyegerakan.</string>
+    <string name="image_optimize_quality_summary">Kualiti 0 bermakna memampatkan untuk saiz terkecil. 100 bermaksud memampatkan untuk kualiti visual yang maksimum.</string>
+    <string name="remap_date">Pada semua transaksi yang dipilih, tarikh akan ditetapkan kepada %s.</string>
+    <string name="warning_transform_to_transfer">Transaksi yang dipilih akan digantikan dengan pemindahan daripada %1$s ke %2$s.</string>
+    <string name="template_default_action_without_amount_hint">Templat tanpa jumlah hendaklah disimpan dengan tindakan lalai \'Edit\'</string>
+    <string name="single_feature_info">Sebagai alternatif, anda boleh membeli akses tanpa had untuk ciri ini sahaja.</string>
+    <string name="warning_plan_instance_delete">Transaksi yang dibuat untuk tarikh yang dipilih akan dipadamkan.</string>
+    <string name="tesseract_download_confirmation">Adakah anda ingin memuat turun data pengecaman teks untuk %s ?</string>
+    <string name="orphaned_transaction_relink">Transaksi boleh dipautkan semula dengan kejadian peristiwa pada %s.</string>
+    <string name="sub_budget_exceeded_error_2">Tingkatkan jumlah yang diperuntukkan kepada kategori utama, atau alih keluar wang daripada subkategori lain.</string>
+    <string name="remap_empty_list">Tiada item ditemui, yang boleh dipetakan pada semua transaksi yang dipilih.</string>
+    <string name="orphaned_transaction_align_date">Secara pilihan, tarikh yang disimpan dengan transaksi juga boleh diselaraskan dengan tarikh kejadian.</string>
+    <string name="onboarding_privacy_intro">Data kewangan anda tidak dihantar ke mana-mana pelayan, tidak dikendalikan oleh kami mahupun oleh mana-mana pihak ketiga.</string>
+    <string name="archive">Arkib</string>
+    <string name="quick_search">Carian pantas</string>
+    <string name="complex_search">Carian kompleks</string>
+    <string name="balance_sheet">Lembaran imbangan</string>
+    <string name="balance_sheet_section_assets">Aset</string>
+    <string name="balance_sheet_section_liabilities">Liabiliti</string>
+    <string name="balance_sheet_net_worth">Nilai bersih</string>
+    <string name="price_history">Sejarah harga</string>
+</resources>

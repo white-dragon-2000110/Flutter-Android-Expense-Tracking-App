@@ -1,0 +1,1102 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><!--
+  This file is part of My Expenses.
+  My Expenses is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+  
+  My Expenses is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+  
+  You should have received a copy of the GNU General Public License
+  along with My Expenses.  If not, see <http://www.gnu.org/licenses/>.
+ -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="account">Account</string>
+    <!-- Label in form for payment method, where user checks for which account types the method is applicable -->
+    <string name="account_types">Account types</string>
+    <string name="account_type_asset">Other assets</string>
+    <string name="account_type_bank">Bank</string>
+    <string name="account_type_cash">Cash</string>
+    <string name="account_type_ccard">Credit card</string>
+    <string name="account_type_liability">Other Liabilities</string>
+    <string name="account_type_investment">Investments</string>
+    <string name="already_defined">%1$s already defined</string>
+    <string name="amount">Amount</string>
+    <string name="app_name">My Expenses</string>
+    <string name="backup_success">Database and preferences successfully written to \"%1$s\".</string>
+    <string name="category">Category</string>
+    <string name="contrib_feature_ad_free_label">No ads</string>
+    <string name="contrib_feature_accounts_unlimited_label">Unlimited number of accounts</string>
+    <string name="contrib_feature_attach_picture_label">Attach image to transaction</string>
+    <string name="contrib_feature_distribution_label">Pie chart (Distribution per category)</string>
+    <string name="contrib_feature_plans_unlimited_label">Unlimited number of plans</string>
+    <string name="contrib_feature_print_label">Export transaction list to PDF</string>
+    <string name="contrib_feature_csv_import_label">CSV import</string>
+    <string name="contrib_feature_split_template_label">Unlimited number of split templates</string>
+    <string name="contrib_feature_pro_support_label"><b>Email support</b> with guaranteed response within 2 business days</string>
+    <string name="contrib_feature_roadmap_voting_label">Voting right on <b>development roadmap</b></string>
+    <string name="contrib_feature_history_label">History chart</string>
+    <string name="contrib_feature_category_tree_label">Arbitrarily deep category hierarchy</string>
+    <string name="contrib_feature_synchronization_label">Cloud synchronization</string>
+    <string name="licence_status_free">Free</string>
+    <string name="contrib_key">Contrib Key</string>
+    <string name="extended_key">Extended Key</string>
+    <!-- Placeholder: 1 will be replace with either My Expenses Contrib Key or My Expenses Extended Key -->
+    <string name="contrib_key_requires">Requires %1$s.</string>
+    <string name="currency">Currency</string>
+    <string name="current_balance">Current balance</string>
+    <string name="date">Date</string>
+    <string name="date_format">Date format</string>
+    <string name="date_format_illegal">Illegal date format</string>
+    <string name="number_format_illegal">Illegal number format</string>
+    <string name="decimal_separator">Decimal separator</string>
+    <string name="default_account_name">Budget Book</string>
+    <string name="description">Description</string>
+    <string name="dialog_balance_delete">Delete reconciled transactions</string>
+    <string name="dialog_confirm_discard_changes">Discard changes?</string>
+    <string name="dialog_command_disabled_balance">No cleared transactions to be reconciled.</string>
+    <string name="dialog_command_disabled_insert_transfer">Transfer transactions require a second account.</string>
+    <string name="dialog_contrib_reminder_remove_limitation">Remove this limitation and access more features by upgrading <i>{app_name}</i>.</string>
+    <string name="dialog_contrib_text_1"><i>{app_name}</i> is offered open source.</string>
+    <string name="dialog_contrib_text_2">Please contribute by upgrading <i>{app_name}</i> and gain unrestricted access to the following features:</string>
+    <!-- %1$s is replaced with user's current licence (Free, Contrib, Extended or Professional), %2$s with the label of the feature, eg. Budgeting,  %3$d with the number of days, currently 60, %4$s with the end of the trial for the currently requested feature-->
+    <string name="dialog_contrib_trial_info" tools:ignore="PluralsCandidate">Your current licence status (%1$s) allows you to try %2$s for %3$d days (until %4$s).</string>
+    <string name="dialog_contrib_trial_info_play">This free trial will never convert to any type of subscription.</string>
+    <string name="dialog_contrib_subscription_info_play">This subscription takes immediate effect, is billed monthly or yearly and can be cancelled any time.</string>
+    <string name="dialog_contrib_usage_limit_accounts" tools:ignore="PluralsCandidate">Your current licence status (%2$s) allows you to create %1$d accounts.</string>
+    <string name="dialog_contrib_usage_limit_plans" tools:ignore="PluralsCandidate">Your current licence status (%2$s) allows you to create %1$d plans.</string>
+    <string name="dialog_contrib_usage_limit_split_templates">Your current licence status (%1$s) allows you to create 1 split template.</string>
+    <string name="dialog_contrib_usage_limit_with_dialog">With your current licence status (%1$s), this dialogue will be displayed on every usage.</string>
+    <string name="dialog_export_delete">Delete exported transactions</string>
+    <string name="dialog_export_not_yet_exported">Export only transactions not yet exported</string>
+    <string name="dialog_password_activate_protection">Activate password protection</string>
+    <string name="dialog_password_change_password">Change password</string>
+    <string name="dialog_password_new_password">New password</string>
+    <string name="dialog_password_new_password_confirmation">New password (confirmation)</string>
+    <string name="dialog_remind_later">Later</string>
+    <string name="dialog_remind_rate_how_many_stars">How many stars would you give to {app_name}?</string>
+    <string name="dialog_remind_rate_1">Please take a moment to rate and review {app_name}.</string>
+    <string name="dialog_remind_rate_2">Your comments allow us to continually add improvements and enhancements.</string>
+    <string name="dialog_remind_rate_1_suggest_improvement">Please take a moment to send us your suggestions for improvements.</string>
+    <string name="dialog_remind_rate_yes">Rate now</string>
+    <string name="dialog_security_answer">Answer</string>
+    <string name="dialog_security_question">Question</string>
+    <!-- %1$s is replace with account label -->
+    <string name="dialog_title_balance_account">Balance %1$s</string>
+    <string name="dialog_title_contrib_feature">Premium feature</string>
+    <plurals name="dialog_title_warning_delete_account">
+        <item quantity="one">Delete account?</item>
+        <item quantity="other">Delete %1$d accounts?</item>
+    </plurals>
+    <string name="dialog_title_warning_delete_category">Delete category?</string>
+    <string name="dialog_title_warning_delete_template">Delete template?</string>
+    <string name="dialog_title_warning_delete_transaction">Delete transaction?</string>
+    <string name="expense">Expense</string>
+    <!-- 1$s is replaced with path to file, 2$s with error message -->
+    <string name="export_sdcard_failure">Export to file \"%1$s\" failed: %2$s</string>
+    <!-- 1$s is replaced with path to file -->
+    <string name="export_sdcard_success">Data successfully exported to file \"%1$s\"</string>
+    <string name="feedback">Feedback</string>
+    <string name="ftp_uri_malformed">Malformed URI %1$s</string>
+    <string name="grisbi_import_categories_loading">Loading categories from %1$s</string>
+    <string name="grisbi_import_parties_loading">Loading parties from %1$s</string>
+    <string name="grouping_day">Day</string>
+    <string name="grouping_last_week">Last week</string>
+    <string name="grouping_month">Month</string>
+    <string name="grouping_none">Ungrouped</string>
+    <string name="grouping_this_week">This week</string>
+    <string name="grouping_week">Week</string>
+    <string name="grouping_year">Year</string>
+    <string name="help_button_rate">Rate or review</string>
+    <string name="help_heading_credits">Credits</string>
+    <string name="help_heading_whats_new">What\'s new</string>
+    <string name="import_select_transactions">Transactions</string>
+    <string name="income">Income</string>
+    <string name="label">Label</string>
+    <string name="licence_validation_failure">Unable to validate licence key.</string>
+    <string name="licence_validation_success">Licence key successfully validated:</string>
+    <string name="licence_validation_premium">Premium features have been unlocked.</string>
+    <string name="menu_aggregates">Total</string>
+    <!-- Shown in a notification; allows to apply a template (instantiate a new transaction from it) -->
+    <string name="menu_apply_template">Apply</string>
+    <string name="menu_back">Back</string>
+    <string name="menu_backup">Backup</string>
+    <!-- Balance: compare cleared balance in app with balance on statement received from bank -->
+    <string name="menu_balance">Balance account</string>
+    <!-- Cancelling a plan instance means setting a flag so that this instance will not trigger the creation of a new transaction -->
+    <string name="menu_cancel_plan_instance">Cancel</string>
+    <string name="menu_clone_transaction">Clone</string>
+    <string name="menu_contrib">Contribute</string>
+    <string name="menu_create_account">New account</string>
+    <string name="menu_create_instance_edit">Apply and edit</string>
+    <string name="menu_create_instance_save">Apply and save</string>
+    <string name="menu_create_main_cat">New main category</string>
+    <string name="menu_create_method">New payment method</string>
+    <string name="menu_create_party">New party</string>
+    <string name="menu_create_split">New split</string>
+    <string name="menu_create_split_part_category">New category split part</string>
+    <string name="menu_create_split_part_transfer">New transfer split part</string>
+    <string name="menu_create_sub_cat">New sub category</string>
+    <string name="menu_create_template">New template</string>
+    <string name="menu_create_template_from_transaction">Save as template</string>
+    <string name="menu_create_template_for_transaction">New transaction template</string>
+    <string name="menu_create_template_for_transfer">New transfer template</string>
+    <string name="menu_create_transaction">New Transaction</string>
+    <string name="menu_create_transfer">New Transfer</string>
+    <string name="menu_delete">Delete</string>
+    <string name="menu_distribution">Distribution</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_edit_account">Edit Account</string>
+    <string name="menu_edit_cat">Edit category</string>
+    <string name="menu_edit_method">Edit payment method</string>
+    <string name="menu_edit_party">Edit party</string>
+    <string name="menu_edit_plan_instance">Edit single plan occurrence</string>
+    <string name="menu_edit_split">Edit split</string>
+    <string name="menu_edit_split_part_category">Edit category split part</string>
+    <string name="menu_edit_split_part_transfer">Edit transfer split part</string>
+    <string name="menu_edit_template">Edit Template</string>
+    <string name="menu_edit_transaction">Edit Transaction</string>
+    <string name="menu_edit_transfer">Edit Transfer</string>
+    <string name="menu_exclude_from_totals">Exclude from totals</string>
+    <string name="menu_forward">Forward</string>
+    <string name="menu_grouping">Grouping</string>
+    <string name="menu_help">Help</string>
+    <!-- This command inverts the direction of a transfer -->
+    <string name="menu_invert_transfer">Invert</string>
+    <string name="menu_manage_plans">Templates and plans</string>
+    <string name="menu_reset">Export and reset</string>
+    <string name="menu_reset_all">Export and reset all</string>
+    <!-- Resetting a plan instance means deleting a transaction that has been created for this instances, or removing the cancel flag -->
+    <string name="menu_reset_plan_instance">Reset</string>
+    <string name="menu_save">Save</string>
+    <string name="menu_save_and_new">Save and new</string>
+    <string name="menu_share">Tell a friend</string>
+    <string name="button_label_close">Close</string>
+    <string name="menu_split_transaction">Transform to split</string>
+    <string name="method">Payment method</string>
+    <string name="no_app_handling_email_available">No app handling email available.</string>
+    <string name="no_app_handling_ftp_available">No app handling ftp available. Install <i>Send With FTP</i>?</string>
+    <!-- %s is replaced by extension, e.g. PDF or CSV -->
+    <string name="no_app_handling_mime_type_available">No app handling %s files available.</string>
+    <string name="no_categories">No categories.</string>
+    <string name="no_expenses">No Expenses Yet!</string>
+    <string name="no_exportable_expenses">There are no transactions that have not yet been exported.</string>
+    <string name="no_filemanager_installed">No filemanager installed</string>
+    <string name="no_calendar_app_installed">No app found for editing calendar event.</string>
+    <string name="image_capture_not_installed">No app found for taking picture.</string>
+    <string name="no_mapped_transactions">No transactions have been mapped to categories during this period.</string>
+    <string name="no_methods">No payment methods.</string>
+    <string name="no_parties">No parties.</string>
+    <string name="no_split_parts">No split parts.</string>
+    <string name="no_templates">No templates.</string>
+    <string name="no_accounts">No accounts.</string>
+    <plurals name="not_deletable_mapped_transactions">
+        <item quantity="one">The selected object is mapped to a transaction and cannot be deleted.</item>
+        <item quantity="other">%1$d objects are mapped to transactions and cannot be deleted.</item>
+    </plurals>
+    <plurals name="not_deletable_mapped_templates">
+        <item quantity="one">The selected object is mapped to a template and cannot be deleted.</item>
+        <item quantity="other">%1$d objects are mapped to templates and cannot be deleted.</item>
+    </plurals>
+    <string name="numbered">numbered</string>
+    <string name="opening_balance">Opening balance</string>
+    <string name="parse_error_file_not_found">Could not find file %1$s</string>
+    <string name="parse_error_grisbi_version_not_supported">Unsupported Grisbi File Version: %1$s</string>
+    <string name="parse_error_other_exception">An error occurred: %1$s</string>
+    <string name="parse_error_parse_exception">Could not parse file</string>
+    <string name="password_disabled_reenable">The password protection has been disabled. You can reenable it in the settings.</string>
+    <string name="password_lost">Lost password</string>
+    <string name="password_not_valid">Password invalid. Try again!</string>
+    <string name="password_prompt">Enter your password</string>
+    <string name="password_security_answer_not_valid">Wrong answer. Try again!</string>
+    <string name="payee">Payee</string>
+    <string name="payer">Payer</string>
+    <string name="payer_or_payee">Payee/Payer</string>
+    <!-- Plan for future and recurring transactions -->
+    <string name="plan">Plan</string>
+    <!-- Label on the switch, where user decides if a plan should be executed automatically, or manually (i.e. user gets notification where he can cancel the execution or edit the instance -->
+    <string name="plan_automatic">automatic</string>
+    <!-- this is the label for the calendar where plans for future and recurrent transactions are stored -->
+    <string name="plan_calendar_name">{app_name} planner</string>
+    <string name="planner_notification_channel_name">Planner</string>
+    <string name="plan_event_deleted">The plan associated with this template has been deleted from the calendar.</string>
+    <!-- This message is shown, after a user decides to not apply a manual plan -->
+    <string name="plan_execution_canceled">Plan execution canceled</string>
+    <!-- Label on the switch, where user decides if a plan should be executed automatically, or manually (i.e. user gets notification where he can cancel the execution or edit the instance) -->
+    <string name="planner_create_calendar_failure">Unable to create local planner calendar</string>
+    <string name="planner_create_calendar_success">Local planner calendar successfully created</string>
+    <!-- payment methods -->
+    <string name="pm_cheque">Cheque</string>
+    <string name="pm_creditcard">Credit card</string>
+    <string name="pm_deposit">Deposit</string>
+    <string name="pm_directdebit">Direct debit</string>
+    <string name="pm_type_credit">Credit</string>
+    <string name="pm_type_debit">Debit</string>
+    <string name="pm_type_neutral">Neutral</string>
+    <string name="pref_app_dir_title">Folder for backups and exports</string>
+    <string name="pref_auto_fill_summary">Fill in data from last transaction for same payee/payer</string>
+    <string name="pref_backup_summary">Create a backup of database and preferences.</string>
+    <string name="pref_sort_order_usages">Count of usages</string>
+    <string name="pref_category_title_export">Export</string>
+    <string name="pref_category_title_import">Import</string>
+    <string name="pref_category_title_manage">Manage</string>
+    <string name="pref_category_title_more_information">More information</string>
+    <string name="pref_category_title_ui">User interface</string>
+    <string name="pref_contrib_purchase_title_upgrade">Upgrade key</string>
+    <string name="pref_custom_currency_title">Customize currencies</string>
+    <string name="pref_enter_licence_title">Enter key</string>
+    <string name="pref_export_format_title">Data format</string>
+    <string name="pref_import_from_grisbi_summary">Import categories and parties from Grisbi XML file</string>
+    <string name="pref_import_from_grisbi_title">Import from Grisbi</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_summary">Import transactions, categories and parties from %s file</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_title">%s import</string>
+    <!-- Title of an entry on the Preferences Screen, that links to the My Expenses page on Mastodon, where news about new releases is published -->
+    <string name="pref_news_title">News</string>
+    <string name="pref_manage_accounts_title">Accounts</string>
+    <string name="pref_manage_categories_summary">Add, edit, delete categories.</string>
+    <string name="pref_manage_categories_title">Categories</string>
+    <string name="pref_manage_methods_summary">Create and edit payment methods and associate them with account types.</string>
+    <string name="pref_manage_methods_title">Payment methods</string>
+    <string name="pref_manage_parties_summary" tools:ignore="UnusedResources">Add, edit, delete parties (payers and payees).</string>
+    <string name="pref_manage_parties_title">Parties</string>
+    <string name="pref_manage_sync_backends_title">Synchronization backends</string>
+    <!-- %s will be replaced with list of backends -->
+    <string name="pref_manage_sync_backends_summary">Add backends for synchronizing accounts (%s).</string>
+    <string name="pref_more_info_dialog_title">Licence &amp; Credits</string>
+    <string name="pref_password_not_equal">Passwords do not match</string>
+    <string name="pref_perform_share_title">Share exports and backups</string>
+    <!-- This entry is added to the list of available calendars, if no local calendar has been set up yet -->
+    <string name="pref_planning_calendar_create_local">Create new local planning calendar</string>
+    <string name="pref_planning_calendar_summary">Select the calendar where plans for future and recurring transactions are stored</string>
+    <string name="pref_protection_delay_seconds_summary">Idle seconds before app will be locked by password.</string>
+    <string name="pref_protection_delay_seconds_title">Delay until protection</string>
+    <string name="pref_protection_enable_data_entry_from_widget_title">Data entry from widgets and shortcuts</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_on">Allowed without password.</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_off">Password is required.</string>
+    <string name="pref_qif_export_file_encoding_title">Character encoding</string>
+    <string name="pref_restore_summary">Select a backup for restoring database and preferences.</string>
+    <string name="pref_restore_title">Restore</string>
+    <string name="pref_security_question_summary">Allows you to unlock the app, if you have forgotten your password.</string>
+    <string name="pref_security_question_title">Security question</string>
+    <string name="pref_send_feedback_title">Send feedback</string>
+    <string name="pref_share_target_summary">Leave empty if you want to choose between appropriate apps (Email, Dropbox, Google Docs, …), or provide URL in one of the supported schemes</string>
+    <string name="pref_share_target_title">Upload URL</string>
+    <string name="pref_shortcut_added">Shortcut has been added to Home Screen</string>
+    <string name="pref_shortcut_not_added">No Home Screen available that accepts shortcuts.</string>
+    <string name="pref_shortcut_summary">Add the shortcut to Home Screen.</string>
+    <string name="pref_ui_home_screen_shortcuts">Home Screen Shortcuts</string>
+    <!-- Title of the preference for selecting the UI language -->
+    <string name="pref_ui_language_title">Language</string>
+    <string name="pref_ui_theme_dark">Dark</string>
+    <string name="pref_ui_theme_light">Light</string>
+    <string name="pref_ui_theme_title">Theme</string>
+    <string name="pref_visit_website_summary">Changelog and FAQ</string>
+    <string name="pref_visit_website_title">Visit Website</string>
+    <string name="progress_dialog_deleting">Deleting objects</string>
+    <!-- %s is replaced with format (PDF, HTML) -->
+    <string name="progress_dialog_printing">Generating %s</string>
+    <string name="qif_parse_result">Parsed: %1$s accounts; %2$s categories and %3$s parties</string>
+    <!-- %s is replaced with format (CSV, QIF) -->
+    <string name="qif_parse_failure_found_multiple_accounts">Multiple accounts found in %s file.</string>
+    <string name="qif_parse_failure_found_multiple_accounts_cannot_merge">Cannot merge them into existing account.</string>
+    <string name="reference_number">Reference Number</string>
+    <string name="restore_db_failure">Database restore failed.</string>
+    <string name="restore_db_success">Database has been restored from backup.</string>
+    <string name="restore_preferences_failure">Preferences restore failed</string>
+    <string name="restore_backup_file_not_found">No file %1$s found in archive \"%2$s\"</string>
+    <string name="restore_preferences_success">Preferences have been restored from backup.</string>
+    <string name="restore_calendar_success" tools:ignore="PluralsCandidate">%d plans have been restored from backup</string>
+    <string name="save_transaction_and_new_success">Successfully saved</string>
+    <string name="save_transaction_error">Could not save new transaction from template.</string>
+    <plurals name="save_transaction_from_template_success">
+        <item quantity="one">New transaction successfully saved from template.</item>
+        <item quantity="other">%1$d new transactions were successfully saved from templates.</item>
+    </plurals>
+    <string name="save_transaction_template_deleted">Template has been deleted</string>
+    <string name="select">Select</string>
+    <string name="select_category">Select category</string>
+    <string name="select_payee">Select payer/payee</string>
+    <string name="share_scheme_not_supported">Scheme %1$s not supported</string>
+    <string name="share_sending">Send export file</string>
+    <string name="split_parts_heading">Split parts</string>
+    <string name="split_transaction">Split transaction</string>
+    <string name="status">Status</string>
+    <string name="status_cleared">cleared</string>
+    <string name="status_reconciled">reconciled</string>
+    <string name="status_unreconciled">unreconciled</string>
+    <string name="status_void">void</string>
+    <string name="subcategory">Subcategory</string>
+    <string name="sum_expenses">Expenses</string>
+    <string name="sum_income">Income</string>
+    <string name="sum_transfer">Transfers</string>
+    <!-- platform is replaced with Android or Blackberry -->
+    <string name="tell_a_friend_message">Check out {app_name}, Personal Finance Manager for {platform}, from {website}</string>
+    <string name="thank_you">Thank you for your support!</string>
+    <string name="time">Time</string>
+    <string name="title">Title</string>
+    <string name="total_cleared">Cleared total</string>
+    <string name="total_reconciled">Reconciled total</string>
+    <string name="transaction">Transaction</string>
+    <string name="transfer">Transfer</string>
+    <string name="transfer_from_account">From</string>
+    <string name="transfer_to_account">To</string>
+    <!-- Type refers to the type of an account, eg. Cash account, bank account -->
+    <string name="type">Type</string>
+    <string name="unsplit_amount">Unsplit amount</string>
+    <string name="unsplit_amount_greater_than_zero">There is still some amount left unsplit.</string>
+    <string name="warning_backup">Database and preferences will be saved to \"%1$s\".</string>
+    <string name="continue_confirmation">Do you want to continue?</string>
+    <string name="warning_delete_account">Account \"%1$s\" will be deleted with all its transactions.</string>
+    <plurals name="warning_delete_main_category">
+        <item quantity="one">One selected category has subcategories, that will be deleted as well.</item>
+        <item quantity="other">%1$d selected categories have subcategories, that will be deleted as well.</item>
+    </plurals>
+    <string name="warning_delete_category_with_budget">For at least one selected category, there are budget allocations, that will be deleted as well.</string>
+    <plurals name="warning_delete_template">
+        <item quantity="one">The selected template will be deleted.</item>
+        <item quantity="other">%1$d selected templates will be deleted.</item>
+    </plurals>
+    <plurals name="warning_delete_transaction">
+        <item quantity="one">The selected transaction will be deleted.</item>
+        <item quantity="other">%1$d selected transactions will be deleted.</item>
+    </plurals>
+    <string name="move_category_success">One category was successfully moved.</string>
+    <string name="move_category_failure">One category was not moved, because the same label already exists at the target.</string>
+    <string name="warning_delete_reconciled">Deleting reconciled transactions will cause your records to differ from the bank statement.</string>
+    <string name="warning_balance_account">Please compare the cleared total with the ending balance in your bank statement. If you proceed, cleared transactions will be marked as reconciled.</string>
+    <string name="warning_password_protected">App is password protected.</string>
+    <string name="warning_widget_disabled">You need to enable this widget in the app settings.</string>
+    <string name="warning_instantiate_template_from_widget_password_protected">Quick instantiation of templates from this widget only works if you allow data entry from widgets without password in the app settings.</string>
+    <string name="warning_password_contrib">Setting a security question allows you to unlock the app, in case you forget your password.</string>
+    <string name="warning_reset_account">If you proceed, all transactions of this account are deleted from the database and cannot be restored.</string>
+    <!-- the placeholder %1$s will hold a currency code in parenthesis, if the user calls the reset command from an aggregate account list -->
+    <string name="warning_reset_account_all">If you proceed, for all accounts%1$s, transactions will be deleted from the database and cannot be restored.</string>
+    <string name="warning_reset_account_matched">If you proceed, transactions matched by the current filter will be deleted from the database and cannot be restored.</string>
+    <string name="warning_restore">Database and preferences will be restored from file \"%1$s\". The current data will be deleted.</string>
+    <string name="warning_splitpartcategory_context">Transfers that are part of a split can only be edited in the context of the split.</string>
+    <string name="validation_error_number_out_of_range" tools:ignore="PluralsCandidate">Please set a number between %1$d and %2$d</string>
+    <string name="warning_change_fraction_digits_1">Amounts in the database need to be updated in order to match the new number of fraction digits.</string>
+    <string name="warning_change_fraction_digits_2_multiplied" tools:ignore="PluralsCandidate">If amounts are not updated, they will be displayed as multiplied by %d after the change.</string>
+    <string name="warning_change_fraction_digits_2_divided" tools:ignore="PluralsCandidate">If amounts are not updated, they will be displayed as divided by %d after the change.</string>
+    <string name="warning_change_fraction_digits_3">If amounts are updated, you will lose the information about their fractional part.</string>
+    <string name="warning_change_fraction_digits_checkbox_label">Update amounts in database</string>
+    <string name="import_categories_success" tools:ignore="PluralsCandidate">%1$d categories successfully imported.</string>
+    <string name="import_parties_success" tools:ignore="PluralsCandidate">%1$d parties successfully imported.</string>
+    <string name="import_accounts_success" tools:ignore="PluralsCandidate">%1$d accounts successfully imported.</string>
+    <string name="import_transactions_success" tools:ignore="PluralsCandidate">%1$d transactions successfully imported into account %2$s</string>
+    <string name="import_accounts_none">No accounts imported</string>
+    <string name="import_categories_none">No categories imported</string>
+    <string name="import_parties_none">No parties imported</string>
+    <string name="import_transactions_none">No transactions imported into account %1$s</string>
+    <string name="import_source_select_error">Please provide a file of type %1$s</string>
+    <string name="menu_categories_setup_default">Setup default categories</string>
+    <string name="widget_title_accounts">My accounts</string>
+    <string name="widget_title_templates">My templates</string>
+    <string name="app_dir_not_accessible">The currently selected folder for backups and exports (%1$s) is not accessible. Please select a different one.</string>
+    <string name="app_dir_not_compatible_with_nougat">The currently configured URI for backups and exports (%1$s) is not supported under Android Nougat. Please select a folder again.</string>
+    <string name="search_amount">Search for amount</string>
+    <string name="search_category">Search for category</string>
+    <string name="search_comment">Search for notes</string>
+    <string name="search_date">Search for date</string>
+    <string name="search_status">Search for status</string>
+    <string name="search_payee">Search for payee/payer</string>
+    <string name="search_method">Search for method</string>
+    <string name="search_tag">Search for tag</string>
+    <string name="and">and</string>
+    <string name="between_and">between %1$s and %2$s</string>
+    <string name="before">before %s</string>
+    <string name="after">after %s</string>
+    <string name="comparison_operator_equal">equal to</string>
+    <string name="comparison_operator_greater_than">greater than</string>
+    <string name="comparison_operator_lesser_than">lesser than</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions between two specified dates. -->
+    <string name="comparison_operator_between">between</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions before a specified date.  -->
+    <string name="comparison_operator_date_before">before</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions after a specified date. -->
+    <string name="comparison_operator_date_after">after</string>
+    <string name="premium_failed_or_canceled" tools:ignore="UnusedResources">Purchasing failed or cancelled.</string>
+    <string name="hint_auto_fill">Should data be filled in automatically from last transaction for same payee/payer? You can always change this behaviour from the settings.</string>
+    <string name="change_fraction_digits_result" tools:ignore="PluralsCandidate">%1$d accounts with currency %2$s have been updated.</string>
+    <string name="import_source_file">File</string>
+    <!-- Stale refers to pictures left over from deleted transactions  -->
+    <string name="pref_manage_stale_images_title">Stale images</string>
+    <string name="pref_manage_stale_images_summary">Manage pictures left over from deleted transactions</string>
+    <string name="transaction_deleted">Transaction has been deleted</string>
+    <string name="account_deleted">Account has been deleted</string>
+    <string name="budget_deleted">Budget has been deleted</string>
+    <string name="dialog_export_applied_to_filter">Only transactions matched by the current filter will be considered.</string>
+    <string name="export_handle_deleted_create_helper">Create helper transaction</string>
+    <string name="export_handle_deleted_update_balance">Update opening balance</string>
+    <string name="file_name">File name</string>
+    <string name="folder_name">Folder name</string>
+    <string name="mark_void_instead_of_delete">Do not delete transaction, mark as void instead.</string>
+    <string name="menu_undelete_transaction">Undelete</string>
+    <string name="slash_forbidden_in_filename">/ character is not allowed in filenames</string>
+    <string name="io_error_unable_to_create_file">Unable to create file %1$s in folder %2$s</string>
+    <!-- %s is replaced with format (QIF, JSON, CSV) - This represents the concept of "Export", not the action of exporting  -->
+    <string name="export_to_format">Export to %s</string>
+    <string name="pref_csv_import_delimiter">Delimiter</string>
+    <string name="menu_parse">Parse</string>
+    <string name="csv_import_field_mapped_more_than_once">%s is mapped more than once.</string>
+    <string name="csv_import_records_discarded" tools:ignore="PluralsCandidate">%d records were discarded.</string>
+    <string name="csv_import_subcategory_requires_category">If you map subcategory, you must also map category.</string>
+    <string name="cvs_import_set_first_line_as_header">Should the first line be treated as a header line?</string>
+    <string name="csv_import_no_mapping_found_for_amount">Please map one column either to amount, income or expense.</string>
+    <string name="menu_show_transactions">Show transactions</string>
+    <string name="pref_custom_decimal_format_title">Number format</string>
+    <string name="pref_custom_decimal_format_summary">If you are not satisfied with the default format for your locale, adapt it to your needs. Leave empty to restore the default format.</string>
+    <string name="pref_auto_backup_title">Auto-backup</string>
+    <string name="pref_auto_backup_summary">Backup database daily at the specified time (only if data has changed).</string>
+    <string name="pref_auto_backup_time_title">Auto-backup time</string>
+    <string name="calendar_permission_required"><i>{app_name}</i> needs permission to access your calendar, in order to create plans for future and recurring transactions.</string>
+    <string name="button_request_calendar_access" tools:ignore="UnusedResources">Grant access</string>
+    <string name="menu_move">Move</string>
+    <string name="dialog_title_select_target">Select target</string>
+    <string name="transform_subcategory_to_main">Transform to main category</string>
+    <string name="preferences_week_start_day_title">Week starts on</string>
+    <string name="preferences_month_start_date_title">Month starts on</string>
+    <!-- this is the title of the section in the preferences, where user can set start day for weekly and monthly groups -->
+    <string name="pref_grouping_periods">Grouping periods</string>
+    <string name="exchange_rate">Exchange rate</string>
+    <string name="date_format_hour">Hour</string>
+    <string name="date_format_minute">Minute</string>
+    <string name="pref_sort_order_last_used">Last used</string>
+    <string name="pref_sort_order_custom">Custom</string>
+    <string name="content_description_calculator">Calculator</string>
+    <!-- describes the state of a plan instance that has not yet been applied, i.e. no transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_open">open</string>
+    <!-- describes the state of a plan instance that has been cancelled, i.e. it has been flagged it to be skipped. Used as content description for icon in list. -->
+    <string name="plan_instance_state_cancelled">cancelled</string>
+    <!-- describes the state of a plan instance that has been applied, i.e. a transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_applied">applied</string>
+    <string name="progress_dialog_updating_split_parts">Updating split parts</string>
+    <string name="warning_cannot_move_split_transaction">This split transaction cannot be moved to account %1$s because there are transfer parts that refer to this account.</string>
+    <string name="content_description_calculator_delete_button">Delete last digit</string>
+    <string name="paypal_callback_info">Your transaction has been completed, and a receipt for your purchase has been emailed to you. You may log into your account at www.paypal.com to view details of this transaction.</string>
+    <string name="search_transfer">Search for transfer</string>
+    <string name="search_account">Search for account</string>
+    <!-- Sort plans (recurring transactions) by the next instance  -->
+    <string name="pref_sort_order_next_instance">Next instance</string>
+    <string name="crash_dialog_title">{app_name} has crashed</string>
+    <string name="crash_dialog_text">An unexpected error occurred forcing the application to stop. Please help us fix this by sending us error data, all you have to do is click OK.</string>
+    <string name="crash_dialog_comment_prompt">You might add your comments about the problem below:</string>
+    <string name="synchronization">Synchronization</string>
+    <string name="synchronization_none">No synchronization</string>
+    <string name="hint_url">URL</string>
+    <string name="description_webdav_url">Please enter the URL to a special folder on your WebDAV server. {app_name} will store its data inside this folder, it won\'t touch anything outside of it.</string>
+    <string name="description_webdav_trust_certificate">The website uses a certificate, which is not trusted by Android.</string>
+    <string name="label_trust_certificate">Trust this certificate</string>
+    <string name="no_sync_backends">No synchronization backends</string>
+    <string name="menu_create_sync_backend">New synchronization backend</string>
+    <string name="validate_error_not_empty">Must not be empty</string>
+    <string name="validate_error_webdav_invalid_certificate">The certificate could not be trusted. It seems invalid.</string>
+    <string name="validate_error_webdav_not_compliant">The URL does not point to a WebDAV resource.</string>
+    <string name="validate_error_webdav_404">The URL does not exist on the server.</string>
+    <string name="url_not_valid">URL not valid</string>
+    <string name="menu_sync_unlink">Stop syncing</string>
+    <string name="menu_sync_link">Start syncing</string>
+    <string name="menu_sync_download">Download and sync</string>
+    <string name="pref_sync_frequency_summary">How often should data be synchronized (in hours).</string>
+    <string name="pref_sync_frequency_summary_0">Set to 0 in order to deactivate automatic sync.</string>
+    <string name="dialog_confirm_sync_unlink">If you unlink this account from %s, the synchronization status gets lost. Linking them again later, requires a full synchronization to be executed again.</string>
+    <string name="dialog_sync_link">An account with uuid %s exists both in the local database and on the remote backend. When you link both, you need to decide, if, initially, you want to upload local data to the remote backend or download remote data to the local database.</string>
+    <string name="dialog_command_sync_link_remote">Download from remote</string>
+    <string name="dialog_command_sync_link_local">Upload from local</string>
+    <string name="dialog_synced_to_other">An account with uuid %s already exists in the local database and is linked to a different remote backend.</string>
+    <string name="dialog_confirm_sync_remove_backend">Remote backend %s will be removed. This will not affect data stored locally or remotely, but synchronization status gets lost.</string>
+    <string name="dialog_confirm_sync_link_local">Remote data for this account will be deleted. Make sure no other devices are linked to it.</string>
+    <string name="dialog_confirm_sync_link_remote">Local data for this account will be deleted.</string>
+    <string name="warning_trial_limit_reached">The trial period for testing feature %s has ended.</string>
+    <string name="warning_synchronization_folder_usage">This folder is used for synchronizing data between installations of {app_name} on different devices. Please do not modify any of its contents manually.</string>
+    <string name="warning_synchronization_select_parent" tools:ignore="UnusedResources">The folder you have selected corresponds to one account of an existing backend. You need to select its parent folder in order to reuse this backend.</string>
+    <string name="link_account_failure_2">An account with the same uuid already exists on the remote backend.</string>
+    <string name="link_account_failure_3">The conflict can be resolved manually from the entry\'s context menu.</string>
+    <string name="progress_dialog_checking_sync_backend">Verifying backend</string>
+    <string name="template">Template</string>
+    <string name="all_contrib_key_features">All features of Contrib Key</string>
+    <string name="all_extended_key_features">All features of Extended Key</string>
+    <!-- button leading user to purchase flow for licence keys -->
+    <string name="buy">Buy</string>
+    <string name="pref_backup_cloud_summary">In addition to local storage on the device, the backup file can be copied to a remote backend.</string>
+    <string name="auto_backup_cloud_success">Backup file %1$s has been successfully stored on backend %2$s.</string>
+    <string name="number_of_fraction_digits">Number of fraction digits</string>
+    <string name="warning_auto_backup_deactivated">Auto-backup has been deactivated. You can turn it on again from the settings after solving the problem (e.g. selecting a different folder for backups).</string>
+    <string name="pref_tracking_summary">Allow us to collect anonymous data about usage patterns that helps us plan improvements.</string>
+    <string name="pref_tracking_title">Usage data collection</string>
+    <string name="sync_database_error">A database error occurred during synchronization.</string>
+    <string name="sync_io_error_cannot_connect">Cannot connect to synchronization backend.</string>
+    <string name="sync_error_will_try_again_later">Will try again later.</string>
+    <string name="sync_io_exception_reset_account_data">Error while resetting remote account.</string>
+    <string name="sync_success_reset_account_data">Remote data for account %s has been deleted.</string>
+    <string name="sync_io_exception_setup_remote_account">Error while setting up remote account.</string>
+    <string name="sync_io_exception_syncing">Error while syncing changes with server.</string>
+    <string name="sync_io_exception_unlocking">Error while removing lock from remote backend.</string>
+    <string name="sync_io_exception_locking">Remote backend is locked or cannot be locked.</string>
+    <string name="synchronization_start">Starting synchronization for account %s.</string>
+    <string name="synchronization_end_success" tools:ignore="PluralsCandidate">%1$d remote changes were written to local database. %2$d local changes were written to remote backend.</string>
+    <string name="synchronization_end_success_none">No changes to synchronize.</string>
+    <string name="pref_webdav_timeout_title">WebDAV Timeout (in seconds)</string>
+    <string name="sync_state_restored" tools:ignore="PluralsCandidate">Sync state was restored for %d accounts.</string>
+    <string name="sync_state_could_not_be_restored" tools:ignore="PluralsCandidate">Sync state could not be restored for %d accounts.</string>
+    <string name="onboarding_ui_title">{app_name} adapts to your preference</string>
+    <string name="onboarding_data_title">Let\'s set up your first account</string>
+    <string name="onboarding_restore_from_cloud">Restore from cloud synchronization</string>
+    <string name="onboarding_restore_from_local">Restore local backup file</string>
+    <string name="contributed_by">Contributed by %s</string>
+    <string name="pref_sync_notification_summary">Notify about synchronization progress</string>
+    <string name="pref_debug_logging_summary">Write debugging information into system log</string>
+    <string name="plan_custom_recurrence_info">Please save the template first. The plan will then be opened in the calendar app, where you can set a custom recurrence.</string>
+    <string name="menu_create_template_for_split">New split template</string>
+    <string name="progress_validating_licence">Validating licence</string>
+    <string name="licence_validation_error_expired">Licence expired</string>
+    <string name="licence_validation_error_device_limit_exceeded">Device limit exceeded. Please remove licence from another device.</string>
+    <string name="button_validate">Validate</string>
+    <string name="licence_key">Licence Key</string>
+    <string name="licence_removal_information" tools:ignore="PluralsCandidate">If you no longer need premium functionality on this device, you can remove the licence key. This frees the key for activation on one more other device. The key can be activated on up to %d devices.</string>
+    <string name="progress_removing_licence">Removing licence</string>
+    <string name="licence_removal_success">Licence key was successfully freed from this device.</string>
+    <string name="professional_key">Professional Key</string>
+    <string name="n_months" tools:ignore="PluralsCandidate">%d months</string>
+    <string name="eu_vat_info">For residents of the European Union prices displayed do not include VAT.</string>
+    <string name="valid_until">Until %s</string>
+    <!-- %1$s date, %2$s price  -->
+    <string name="extend_until">Extend until %1$s for %2$s</string>
+    <string name="extended_upgrade_goodie_github" tools:ignore="PluralsCandidate">Additional %d months are granted once to users who already own the Extended Licence</string>
+    <string name="switch_to_yearly" tools:ignore="UnusedResources">Switch to yearly subscription</string>
+    <string name="switch_to_monthly" tools:ignore="UnusedResources">Switch to monthly subscription</string>
+    <string name="extend_validity">Extend validity</string>
+    <string name="progress_dialog_fetching_data_from_sync_backend">Fetching data from remote backend. This may take some time.</string>
+    <string name="donate_button_invoice">Invoice</string>
+    <string name="auto_fill_account_from_aggregate_only">Only when started from aggregate account.</string>
+    <string name="sync_auth_exception">Authorization failed.</string>
+    <string name="sync_login_again">Please log in again.</string>
+    <plurals name="delete_success">
+        <item quantity="one">One object was successfully deleted.</item>
+        <item quantity="other">%d objects were successfully deleted.</item>
+    </plurals>
+    <string name="feature_deprecated">Deprecated</string>
+    <string name="pref_protection_device_lock_screen_title">Device lock screen</string>
+    <string name="pref_warning_only_one_protection">Before you can use protection by %1$s, you must switch off protection by %2$s.</string>
+    <string name="warning_device_lock_screen_not_set_up_1">Secure device lock screen hasn\'t been set up.</string>
+    <!-- %s is replaced with path to setup screen lock in device settings -->
+    <string name="warning_device_lock_screen_not_set_up_2">Go to %s to set up a lock screen.</string>
+    <string name="menu_history_show_balance">Show balance</string>
+    <string name="menu_history_transfers">Include transfers</string>
+    <string name="menu_history">History</string>
+    <!-- A label indicating the color for the sum of expenses -->
+    <string name="history_chart_out_label">Expenditure</string>
+    <!-- A label indicating the color for the sum of income -->
+    <string name="history_chart_in_label">Revenue</string>
+    <string name="menu_history_totals">Show totals</string>
+    <string name="pref_home_currency_title">Home currency</string>
+    <string name="grand_total">Grand total</string>
+    <string name="menu_original_amount">Original amount</string>
+    <string name="menu_equivalent_amount">Equivalent amount</string>
+    <string name="warning_split_transactions">The selected transactions will be grouped into one split transaction. Their date information will be lost, i.e. replaced by their average.</string>
+    <string name="warning_ungroup_split_transactions">The selected split transactions will be ungrouped, i.e. their split parts will become normal transactions.</string>
+    <!-- This is the label for the action that breaks up a split transaction into its parts. -->
+    <string name="menu_ungroup_split_transaction">Ungroup split</string>
+    <string name="ungroup_split_transaction_success">Split Transaction was successfully ungrouped.</string>
+    <string name="split_transaction_one_success">Transaction successfully transformed to split.</string>
+    <string name="split_transaction_group_success" tools:ignore="PluralsCandidate">%1$d transactions were successfully grouped into one split transaction.</string>
+    <string name="split_transaction_not_possible">Only transactions that have same account, payee, and status can be grouped into one split transaction.</string>
+    <string name="pref_transaction_time_summary">Allow to set exact transaction time.</string>
+    <string name="pref_value_date_summary">Allow to set value date in addition to booking date. Transaction time will be hidden. This setting is not applied to cash accounts.</string>
+    <!-- the date on which the transaction took place, aka transaction date, as opposed to value date -->
+    <string name="booking_date">Booking date</string>
+    <!-- the date when the entry to an account is considered effective in accounting (https://en.wikipedia.org/wiki/Value_date) as opposed to booking date -->
+    <string name="value_date">Value date</string>
+    <string name="licence_expires_n_days" tools:ignore="PluralsCandidate">Your professional key will expire in %d days.</string>
+    <string name="licence_expires_tomorrow">Your professional key will expire tomorrow.</string>
+    <string name="licence_expires_today">Your professional key expires today.</string>
+    <string name="licence_expired_yesterday">Your professional key has expired yesterday.</string>
+    <string name="licence_has_expired_n_days" tools:ignore="PluralsCandidate">Your professional key has expired %d days ago.</string>
+    <string name="gdpr_consent_button_no">Pay for the ad-free version</string>
+    <string name="sort_order">Sort order</string>
+    <string name="navigation_drawer_accounts_title">Manage accounts</string>
+    <string name="pref_sync_wifi_only_summary">Sync only when on Wi-Fi</string>
+    <string name="pref_sync_changes_immediately_summary">Write local changes immediately to backend</string>
+    <string name="synchronization_postponed">Synchronization is postponed.</string>
+    <!-- title of an entry on the Settings screen that shows information on how to contribute to the My Expenses Translations Project -->
+    <string name="pref_translation_title">Translation</string>
+    <!-- Short label for the amount input where user can set either saving goal or credit limit -->
+    <string name="goal_or_limit">Goal / Limit</string>
+    <string name="saving_goal">Saving goal</string>
+    <string name="credit_limit">Credit limit</string>
+    <string name="clear_all_filters">Clear all filters</string>
+    <string name="pref_scroll_to_current_date_title">Scroll transaction list to current date</string>
+    <string name="pref_scroll_to_current_date_app_launch">only when app launches</string>
+    <string name="pref_scroll_to_current_date_account_open">every time you navigate to account</string>
+    <string name="menu_budget">Budgeting</string>
+    <string name="dialog_title_edit_budget">Edit budget</string>
+    <string name="budget_table_header_budgeted">Budgeted</string>
+    <string name="budget_table_header_allocated">Allocated</string>
+    <string name="budget_table_header_spent">Spent</string>
+    <string name="budget_table_header_overspent">Overspent</string>
+    <string name="budget_allocated_amount">Allocated amount</string>
+    <string name="budget_exceeded_error_1_1">All but %s of your budget has been allocated to other categories.</string>
+    <string name="budget_exceeded_error_1_2">All your budget has been allocated to other categories.</string>
+    <string name="budget_exceeded_error_2">Increase the budgeted amount, or remove money from other categories.</string>
+    <string name="budget_under_allocated_error">%s have already been allocated to categories. Unless you remove money from them, you must at least budget that amount.</string>
+    <string name="sub_budget_exceeded_error_1_1">All but %s of the amount allocated to the main category has been allocated to other sub-categories.</string>
+    <string name="sub_budget_exceeded_error_1_2">All the amount allocated to the main category has been allocated to other sub-categories.</string>
+    <string name="sub_budget_exceeded_error_2">Increase the amount allocated to the main category, or remove money from other sub-categories.</string>
+    <string name="sub_budget_under_allocated_error">%s have already been allocated to sub-categories. Unless you remove money from them, you must at least allocate that amount to the main category.</string>
+    <!-- Description for button that allows to clear the selected method -->
+    <string name="content_description_clear_method">Clear method</string>
+    <!-- Description for button that allows to clear the selected category -->
+    <string name="content_description_clear_category">Clear category</string>
+    <!-- Description for button that allows to remove icon from a payment method -->
+    <string name="content_description_remove_icon">Remove icon</string>
+    <string name="currency_code">Code</string>
+    <string name="dialog_title_new_currency">New currency</string>
+    <string name="currency_code_already_definded">Currency code is already defined.</string>
+    <string name="currency_still_used">Currency is in use, cannot be deleted.</string>
+    <string name="unmapped">Unmapped</string>
+    <!-- In the filters for categories, payees and methods, there is a special "Unmapped" item allowing
+    to search for transactions without category, payee or method. The UI allows selection of multiple items,
+    but we warn the user if he includes this special item in the selection.   -->
+    <string name="unmapped_filter_only_single">\'Unmapped\' filter cannot be included into multiple selection</string>
+    <string name="pref_security_export_passphrase_title">Passphrase for backups</string>
+    <string name="pref_security_export_passphrase_summary">Backups will be encrypted with this passphrase</string>
+    <string name="backup_is_encrypted">The backup file is encrypted. In order to decrypt it, you need to specify its passphrase.</string>
+    <string name="backup_wrong_password">The backup file seems encrypted with a different passphrase.</string>
+    <string name="passphrase_for_synchronization">Enter a passphrase, if you want synchronization data on this backend to be encrypted.</string>
+    <string name="sync_backend_is_encrypted">Remote backend is encrypted. You need to specify a passphrase.</string>
+    <string name="sync_backend_wrong_passphrase">Remote backend seems encrypted with a different passphrase.</string>
+    <string name="sync_backend_is_not_encrypted">Remote backend is not encrypted.</string>
+    <string name="warning_backup_protected">The archive will be protected by your passphrase.</string>
+    <string name="input_label_passphrase">Passphrase</string>
+    <string name="button_label_no_encryption">Without encryption</string>
+    <!-- this resource is used to join a series of alternatives between which user can choose, like "A or B or C" -->
+    <string name="joining_or">or</string>
+    <!-- Action of closing an account. A closed account does not allow any modifications on its data. -->
+    <string name="menu_close">Close</string>
+    <!-- Action of re-opening an account that had previously been closed. A closed account does not allow any modifications on its data. -->
+    <string name="menu_reopen">Reopen</string>
+    <!-- Menu entry for opening a list of all hidden accounts. -->
+    <string name="menu_hidden_accounts">Hidden accounts</string>
+    <!-- Content description for icon that indicates that an account has been closed. A closed account does not allow any modifications on its data. -->
+    <string name="content_description_closed">Closed</string>
+    <string name="warning_synced_account_cannot_be_closed">An account that is linked to a synchronization backend cannot be closed</string>
+    <string name="translated_by">Translated by</string>
+    <string name="warning_no_account">At least one account must be visible and open in order to create new transactions.</string>
+    <string name="content_description_dates_are_linked">Booking date and value date are updated together</string>
+    <string name="content_description_dates_are_not_linked">Booking date and value date are not updated together</string>
+    <string name="roadmap_vote">Roadmap Vote</string>
+    <string name="warning_account_for_transaction_is_closed">At least one of the selected transactions can not be edited:</string>
+    <string name="object_sealed">Object refers to a closed account.</string>
+    <string name="content_description_download_exchange_rate">Download exchange rate</string>
+    <string name="exchange_rate_not_supported">The configured exchange rate provider does not provide the rate %1$s : %2$s. You can try to select a different one in the settings.</string>
+    <string name="pref_category_exchange_rates">Exchange rates</string>
+    <string name="pref_exchange_rate_provider_summary">Select provider to download exchange rates</string>
+    <string name="pref_exchange_rate_provider_title">Exchange Rate Provider</string>
+    <!-- %s is replaced with exchange rate provider URL (openexchangerates.org or coinapi.io) -->
+    <string name="pref_exchange_rates_api_key_summary">Please register a free account on %s and provide your App ID</string>
+    <string name="pref_plan_executor_time_title">Planner notification time</string>
+    <string name="synchronization_select_folder_dialog_title">Select an existing folder or create a new one</string>
+    <!-- This message is shwon when we highlight the income / expense toogle, to make user aware of this feature  -->
+    <string name="discover_feature_expense_income_switch" tools:ignore="UnusedResources">Use this switch button to record income.</string>
+    <string name="menu_create_budget">New budget</string>
+    <string name="budget_onetime">One-time</string>
+    <string name="no_budgets">Define your first budget by tapping the + button.</string>
+    <string name="budget_date_end_after_start">The budget\'s end date must come after its start date.</string>
+    <string name="menu_budget_allocated_only">Show only categories with allocation</string>
+    <string name="budget_filter_all_categories">All categories</string>
+    <string name="budget_filter_all_parties">All parties</string>
+    <string name="budget_filter_all_methods">All methods</string>
+    <string name="budget_filter_all_states">All status</string>
+    <string name="budget_filter_all_tags">All tags</string>
+    <string name="budget_filter_all_accounts">All accounts</string>
+    <string name="dialog_title_warning_delete_budget">Delete budget?</string>
+    <string name="warning_delete_budget">Budget \"%1$s\" will be deleted.</string>
+    <string name="menu_edit_budget">Edit budget</string>
+    <string name="onboarding_privacy_title">Your data stays in your hands</string>
+    <string name="onboarding_privacy_intro">Your financial data is not sent to any server, neither operated by us nor by any third party.</string>
+    <string name="app_restart_required">New configuration requires app restart to take effect.</string>
+    <!-- Title of the submenu for changing the category, payer, payment method of multiple transactions. The entries of the submenu read "Category, "Payer", "Payment method" -->
+    <string name="menu_remap">Remap</string>
+    <string name="dialog_title_confirm_remap">Change mapping (%s) ?</string>
+    <string name="remap_category">All selected transactions will be mapped to category %s.</string>
+    <string name="remap_payee">All selected transactions will be mapped to payer/payee %s.</string>
+    <string name="remap_method">All selected transactions will be mapped to method %s.</string>
+    <string name="remap_account">All selected transactions will be mapped to account %s.</string>
+    <string name="remapping_result">The selected transactions were remapped.</string>
+    <string name="clone_and_remap_result">The selected transactions were cloned and remapped.</string>
+    <!-- If user wants to remap multiple transactions to a new account or payment method, there might be no applicable item, e.g. because a transfer cannot me mapped to its transfer account, or
+        because no payment method is configured for all of the given account types.-->
+    <string name="remap_empty_list">No item was found, that can be mapped to all of the selected transactions.</string>
+    <!-- The label for the button, where user confirms that he wants to clone the selected transactions and then remap them. -->
+    <string name="button_label_clone_and_remap">Clone and remap</string>
+    <!-- The summary of a preference toggle. If switched on cloned transactions have the date set to the current date -->
+    <string name="pref_clone_with_current_date_summary_on">Cloned transactions have current date</string>
+    <!-- The summary of a preference toggle. If switched off cloned transactions keep the original date -->
+    <string name="pref_clone_with_current_date_summary_off">Cloned transactions keep original date</string>
+    <string name="tags_create_or_select">Create or select tags</string>
+    <string name="pref_manage_tags_summary">Add, edit, delete tags.</string>
+    <string name="dialog_title_warning_delete_tag">Delete tag?</string>
+    <string name="menu_edit_tag">Edit tag</string>
+    <!-- This appears in menu and on buttons and represent the action "to tag" as put a tag on a transaction -->
+    <string name="menu_tag">Tag</string>
+    <!-- %s will be replaced with the labels of all tags that user has selected. -->
+    <string name="dialog_multi_tag">All selected transactions will be tagged with %s.</string>
+    <string name="dialog_multi_tag_clear">All tags will be removed from the selected transactions.</string>
+    <plurals name="warning_delete_tag">
+        <item quantity="one">Tag %1$s is mapped to one transaction. Should it be deleted?</item>
+        <item quantity="other">Tag %1$s is mapped to %2$d transactions. Should it be deleted?</item>
+    </plurals>
+    <string name="dialog_multi_tag_append">Add new tags to existing tags</string>
+    <string name="dialog_multi_tag_replace">Replace existing tags by new tags</string>
+    <string name="new_tag_hint">Enter new tag</string>
+    <string name="language_download_requested">Translations for language %s are requested from Play Store</string>
+    <!-- Title for a preference that allows to decide how the time will be set for a new instance of a recurring transaction -->
+    <string name="pref_planner_manual_time_title">Time for manually applied scheduled transaction</string>
+    <!-- Option for a preference that allows to decide how the time will be set for a new instance of a recurring transaction -->
+    <string name="pref_planner_manual_time_noon">12 pm (noon)</string>
+    <!-- Option for a preference that allows to decide how the time will be set for a new instance of a recurring transaction (current time at moment of application) -->
+    <string name="pref_planner_manual_time_current">Time of application</string>
+    <!-- Title in Settings screen, and title of dynamically loaded feature module -->
+    <string name="title_scan_receipt_feature">Scan receipt</string>
+    <string name="feature_download_requested">Feature %s is requested from Play Store.</string>
+    <string name="feature_downloaded">Feature %s has been installed.</string>
+    <!-- If this mode is active, the action button will open the camera for scanning a receipt  -->
+    <string name="menu_scan_mode">Scan mode</string>
+    <!-- Button that triggers the scan operation -->
+    <string name="button_scan">Scan</string>
+    <string name="pref_ocr_total_indicators_title">Indicators for total amount</string>
+    <string name="pref_ocr_total_indicators_summary">A list of strings, which identify the total value in a receipt. Put each value on a new line. Leave empty to restore the default value.</string>
+    <string name="pref_ocr_date_formats_title">Date Formats</string>
+    <string name="pref_ocr_time_formats_title">Time Formats</string>
+    <!-- Title for a preference that allows user to decide if all transactions of the current day should be considered as past (future begins at end of day), or if the exact current time divides between past and future  -->
+    <string name="pref_criterion_futur_title">Criterion for future transactions</string>
+    <!-- Option for a preference that allows to decide that all transactions until end of day are considered past transactions -->
+    <string name="pref_criterion_future_end_of_day">End of day</string>
+    <!-- Option for a preference that allows to decide that only transactions before current time are considered past transactions -->
+    <string name="pref_criterion_future_current">Current time</string>
+    <!-- Title of a section on the Settings screen where each entry corresponds to a subsection dedicated to one feature (functionality)  -->
+    <string name="pref_category_title_features">Features</string>
+    <!-- After text recognition has been run on an image, if multiple strings are found that can be interpreted as date, amount or payee, a dialogue is shown allowing to select between these "candidates". This message is the title of this dialogue.  -->
+    <string name="scan_result_multiple_candidates_dialog_title">Multiple candidates found. Please select:</string>
+    <string name="scan_result_no_amount">No amount found</string>
+    <string name="scan_result_no_date">No date found</string>
+    <string name="scan_result_no_payee">No payee found</string>
+    <string name="pref_feature_uninstall_title">Request deinstallation of features and languages</string>
+    <string name="pref_feature_uninstall_summary">Play Store tries to eventually remove those modules in the background.</string>
+    <!-- Toast message shown if user clicks on Upgrade button before having selected a licence -->
+    <string name="select_package">Please select a licence package.</string>
+    <!-- This message is shwon when we highlight the floating action button and educate user about the menu that shows upon long press (tap and hold)  -->
+    <string name="discover_feature_fab_long_press" tools:ignore="UnusedResources">Tap and hold the floating action button in order to directly open the form for transfers, split transactions or income.</string>
+    <!-- Label for a slider control that allows to configure a plan to be executed (added to the ledger) the give number of days in advance -->
+    <string name="advance_exexcution_in_days">Advance execution (in days)</string>
+    <string name="warning_balance_account_delete">If you proceed, all reconciled transactions of this account will be deleted from the database and you will not be able to restore them.</string>
+    <!-- When user opens a template from the transaction form, existing data is discarded. This message appears in a dialgoue to confirm the action -->
+    <string name="confirmation_load_template_discard_data">Existing form data will be discarded.</string>
+    <string name="pref_clone_with_current_date_title">Date of cloned transactions</string>
+    <string name="template_default_action_without_amount_hint">Template without amount should be saved with default action \'Edit\'</string>
+    <string name="plan_automatic_without_amount_hint">Plan without amount should not be saved with automatic plan execution</string>
+    <string name="content_description_edit_plan">Edit plan in calendar app</string>
+    <string name="menu_save_and_new_content_description">Save the data, leave the form open for creating a new transaction with the same data.</string>
+    <!-- Title of a preference where user can select between Ml Kit and Tesseract as Engine for Optical character recognition -->
+    <string name="pref_ocr_engine_title">Engine for text recognition</string>
+    <!-- Title of a preference where user can select language for text recognition with Tesseract -->
+    <string name="pref_tesseract_language_title">Language for Tesseract</string>
+    <!-- %s is replaced with language -->
+    <string name="tesseract_download_confirmation">Do you want to download text recognition data for %s ?</string>
+    <!-- %s is replaced with language -->
+    <string name="download_completed">Download (%s) has completed.</string>
+    <!-- %s is replaced with information on the engine or application used for running text recognition -->
+    <string name="ocr_recognition_info">Running text recognition with %s</string>
+    <string name="ocr_download_info">Text recognition capability is provided by an external application.</string>
+    <!-- %s is replaced with the title of the preference for setting a passphrase for backups (pref_security_export_passphrase_title) -->
+    <string name="warning_unencrypted_backup">While your data is protected from unauthorized access on this device, backups are created without encryption, unless you configure %s.</string>
+    <!-- Title of a preference switch that allows to configure display of group header. If switched on sums for income/expense/transfer are shown -->
+    <string name="pref_group_header_show_details_summary">Show detail sums in group header</string>
+    <!-- Title of a menu item and a dialogue that allow to adjust the current balance. User can enter the new balance, and transaction form is opened with the amount prefiled to the difference between old and new balance  -->
+    <string name="new_balance">New balance</string>
+    <string name="title_webui">Web User Interface</string>
+    <string name="single_feature_info">Alternatively you can buy unlimited access to only this feature.</string>
+    <!-- This refers to a plan that recurs every last day of the month. It is shown next to a checkbox allowing user to select this type of recurrence. -->
+    <string name="recurrence_last_day_of_month">Last day</string>
+    <string name="warning_link_transfer">The two selected transactions will be linked as transfer. Payee/Payer and category information will be dropped.</string>
+    <!-- This is the title of an entry on the configuration screen for the account widget. It allows to decide which number should be displayed for each account: the current balance or the total (which included future transactions) -->
+    <string name="account_widget_configuration_sum">Type of displayed sum</string>
+    <string name="account_widget_configuration_sum_total">Include future transactions</string>
+    <!-- Title of dialogue that allows to configure account widget -->
+    <string name="account_widget_configuration">Account widget configuration</string>
+    <!-- Title of dialogue that allows to configure budget widget -->
+    <string name="budget_widget_configuration">Select budget</string>
+    <!-- When user selects duplicate parties to be merged, he sees this prompt asking him to select which name should be selected for the merged party -->
+    <string name="merge_parties_select">Select name of merged party</string>
+    <!-- This is the label for a field for accounts. Active tags are automatically added to new transactions when an account is selected. -->
+    <string name="active_tags">Active Tags</string>
+    <!-- This is used in the title of the email by which user requests an invoice for payment via bank transfer -->
+    <string name="request_for_invoice">Request for Invoice</string>
+    <!-- Enables Focus on the Payee field for Auto fill -->
+    <string name="auto_fill_focus">Set Focus on Payee</string>
+    <!-- This warning is shown when a user calls the Reset or Cancel commands on a scheduled transaction, for a date
+     where the transaction has already been created.  -->
+    <string name="warning_plan_instance_delete">The transaction created for the selected date will be deleted.</string>
+    <string name="crash_reports_user_info">{app_name} will send reports about application crashes automatically to its developers, which allows them to fix problems more quickly.</string>
+    <string name="pref_category_title_crash_reports">Crash reports</string>
+    <string name="pref_enable_acra">Allow automatic sending of crash reports</string>
+    <string name="pref_acra_user_email">User email to be included in crash report</string>
+    <string name="pref_acra_user_email_summary">Please enter your email address if you are willing to help debugging and allow us to contact you.</string>
+    <string name="backup_save_to_sync_backend">Save to %s</string>
+    <!-- This is used on a recurring basis in Changelog entries -->
+    <string name="ui_refinement">Refinement of the user interface</string>
+    <!-- This is used on a recurring basis in Changelog entries -->
+    <string name="bug_fixes" tools:ignore="UnusedResources">Bug fixes</string>
+    <!-- This is used on a recurring basis in Changelog entries -->
+    <string name="performance_enhancement" tools:ignore="UnusedResources">Performance enhancement</string>
+    <!-- This is used on a recurring basis in Changelog entries -->
+    <string name="stability_improvements" tools:ignore="UnusedResources">Stability improvements</string>
+    <string name="new_version">New version</string>
+    <string name="menu_new_debt">New debt</string>
+    <string name="debt_owes_me">%s owes me</string>
+    <string name="debt_I_owe">I owe %s</string>
+    <!-- Appears in the transaction form as label for the checkbox that allows to link the transaction to a debt  -->
+    <string name="debt">Debt</string>
+    <string name="debts">Debts</string>
+    <!-- When user want to delete a party for which debts are defined, we ask for confirmation. -->
+    <string name="warning_party_delete_debt">When deleting this party, debts defined for it will be deleted as well.</string>
+    <plurals name="debt_mapped_transactions">
+        <item quantity="one">Debt "%1$s" has %2$d mapped transaction.</item>
+        <item quantity="other">Debt "%1$s" has %2$d mapped transactions.</item>
+    </plurals>
+    <string name="object_sealed_debt">Object refers to a closed debt.</string>
+    <string name="debt_managment">Debt management</string>
+    <string name="title_activity_debt_overview">Debt Overview</string>
+    <!-- Label for a checkbox on the export dialog. If checked, all accounts will be merged into one file -->
+    <string name="cb_label_merge_accounts">Merge accounts</string>
+    <!-- Title of a preference where user can select script for text recognition with MlKit (currently Latin, Chinese, Devanagari, Japanese, Korean) -->
+    <string name="pref_mlkit_script_title">Script for MlKit</string>
+    <!-- When user imports the standard categories, this reports on the number of cases, where the category was already defined, but without icon. -->
+    <plurals name="import_categories_icons_updated">
+        <item quantity="one">One category was updated with icon.</item>
+        <item quantity="other">%1$d categories were updated with icons.</item>
+    </plurals>
+    <string name="setup_completed">Setup completed</string>
+    <string name="menu_parent_category_selection">Select parent category on short tap</string>
+    <string name="dialog_title_purge_backups">Purge old backups</string>
+    <string name="purge_backups">The following old backup files will be deleted:</string>
+    <plurals name="purge_backup_success">
+        <item quantity="one">One old backup file was purged.</item>
+        <item quantity="other">%d old backup files were purged.</item>
+    </plurals>
+    <plurals name="purge_backup_failure">
+        <item quantity="one">One old backup file could not be deleted.</item>
+        <item quantity="other">%d old backup files could not be deleted.</item>
+    </plurals>
+    <!-- This is the title of a preference for the "Purge old backups" feature. If there are more backups found than this number, all but the most recent ones are purged.-->
+    <string name="pref_purge_backup_keep_title">Maximum number of most recent backup files to keep</string>
+    <string name="pref_purge_backup_require_confirmation_summary">Show confirmation prompt before files are purged</string>
+    <!-- Summary for an entry on the preference screen that prepares a message with log files attached for debugging purposes.  -->
+    <string name="pref_debug_logging_share_summary">Share log files</string>
+    <!-- {account} is replaced with account label -->
+    <string name="webui_warning_move_transaction">The transaction will be moved to account "{account}".</string>
+    <string name="pref_csv_export_split_categories_summary">Use separate columns for each level of category hierarchy</string>
+    <string name="pref_csv_export_split_amount_summary">Use separate columns for income and expenses</string>
+    <string name="pref_csv_export_split_date_time_summary">Use separate columns for date and time</string>
+    <!-- New feature in version 3.4.4 -->
+    <string name="icons_for_categories">Icons for categories</string>
+    <!-- This is the label for a checkbox allowing to modify a budget only for one period (year, month, week, day). %s will be replaced by the description of the period, e.g. August 2022 -->
+    <string name="budget_only_current_period">Set only for %s</string>
+    <!-- Rollover refers to the rollover of a budget from one period to the next, e.g. for a monthly budget from one month to the next. -->
+    <string name="budget_table_header_rollover">Rollover</string>
+    <string name="rollover_edit_invalid">The sum of the rollover assigned to a category and the rollovers assigned to subcategories cannot exceed the remainder.</string>
+    <string name="dialog_confirm_rollover_delete">All rollover amounts for this period will be deleted.</string>
+    <!-- For icon that represents the fact that an image has been attached to a transaction -->
+    <string name="content_description_attachment">Attachment</string>
+    <string name="redesign">Redesign</string>
+    <!-- %s is replaced with the translation of "Select All" -->
+    <string name="select_all_list_too_large">The command %s is not available because the list is only partially loaded. Please use the Search functionality in order to reduce the list size.</string>
+    <string name="menu_reconfigure">Reconfigure</string>
+    <string name="encrypt_database">Encrypt database</string>
+    <string name="encrypt_database_info">The database will be encrypted with a passphrase that cannot be extracted from this device. Consequently it will not be backed up by your device\'s backup service.</string>
+    <string name="database_is_encrypted">Database is encrypted.</string>
+    <string name="github_sponsors"><![CDATA[Licence keys are also provided to <a href="%s">Github Sponsors</a>.]]></string>
+    <string name="notifications_permission_required_planner"><i>{app_name}</i> needs permission to send you notifications, when future transactions are posted.</string>
+    <string name="notifications_permission_required_webui">By granting the permission to send notifications, you can control the status of the web server.</string>
+    <string name="notifications_permission_required_sync">By granting the permission to send notifications, you can monitor the progress of the synchronization operations.</string>
+    <string name="notifications_permission_required_auto_backup">By granting the permission to send notifications, you will be informed about auto-backups.</string>
+    <string name="notifications_channel_required">Please enable channel %s.</string>
+    <!--%s is replaced with the amount. -->
+    <string name="debt_installment_pay">I pay an installment of %s.</string>
+    <!--%s is replaced with the amount. -->
+    <string name="debt_installment_receive">I receive an installment of %s.</string>
+    <!--%s is replaced with the amount. -->
+    <string name="debt_lend_additional">I lend %s.</string>
+    <!--%s is replaced with the amount. -->
+    <string name="debt_borrow_additional">I borrow %s.</string>
+    <!--%s is replaced with the name of the debtor -->
+    <string name="debt_paid_off_other">%s\'s debt is paid off.</string>
+    <string name="debt_paid_off_self">My debt is paid off.</string>
+    <!--%s is replaced with the amount. -->
+    <string name="debt_balance_i_owe">I now owe %s.</string>
+    <!--%1$s is replaced with the name of the debtor. %2$s is replaced with the amount. -->
+    <string name="debt_balance_they_owe">%1$s now owes %2$s.</string>
+    <string name="pref_backup_file_prefix_title">File prefix</string>
+    <string name="optimize_image_file_size">Optimize image file size</string>
+    <string name="maximum_size">Maximum size</string>
+    <string name="image_optimize_quality_summary">Quality of 0 means compress for the smallest size. 100 means compress for maximum visual quality.</string>
+    <!-- Label in the launcher's widget selection for adding a shortcut for a single template  -->
+    <string name="template_shortcut">Template shortcut</string>
+    <!-- Title of the screen where user selects a template as target for a shortcut -->
+    <string name="select_template">Select template</string>
+    <string name="add_shortcut">Add Shortcut</string>
+    <string name="orphaned_transaction_info">A transaction is linked to the plan for this date, but no event instance exists at this date.</string>
+    <!-- %s is replaced by the date of the event instance this transaction can be relinked with. -->
+    <string name="orphaned_transaction_relink">The transaction can be relinked with the event instance on %s.</string>
+    <string name="orphaned_transaction_align_date">Optionally the date stored with the transaction can also be aligned with the instance date.</string>
+    <string name="button_relink_keep_date">Relink, but keep date</string>
+    <string name="button_relink_update_date">Relink and update date</string>
+    <!-- This is an option in the configuration of CSV and QIF imports which means that the account label(s) found in the data will be used to locate account(s) into which transactions are imported  -->
+    <string name="read_from_data">Read from data</string>
+    <string name="merge_parties_strategy_delete">Duplicates are deleted.</string>
+    <string name="merge_parties_strategy_group">Duplicates are grouped as dependents.</string>
+    <string name="show_duplicates">Show Duplicates</string>
+    <string name="remove_from_group">Remove from group</string>
+    <string name="pref_attachment_mime_types_title">Allowed MIME types for attachments</string>
+    <string name="attachments">Attachments</string>
+    <string name="pref_copy_attachments_title">Copy attachments to application folder</string>
+    <string name="pref_copy_attachments_summary_on">Files are copied to application folder.</string>
+    <string name="pref_copy_attachments_summary_off">Files are not copied, only a reference is stored.</string>
+    <string name="widget_title_budget">My budget</string>
+    <!-- Title of preference which allows to configure how unmapped transactions are counted -->
+    <string name="pref_unmapped_transaction_as_transfer_title">Unmapped transactions</string>
+    <!-- This is shown as summary for a preference (if unchecked) which allows to configure how unmapped transactions are counted -->
+    <string name="pref_unmapped_transaction_as_transfer_summary_off">are counted as expense / income</string>
+    <!-- This is shown as summary for a preference (if checked) which allows to configure how unmapped transactions are counted -->
+    <string name="pref_unmapped_transaction_as_transfer_summary_on">are counted as transfer</string>
+    <string name="menu_aggregate_neutral_categories">Aggregate neutral categories</string>
+    <string name="one_time_payment">One-time payment</string>
+    <string name="warning_delete_default_transfer_category">Category %s is configured as default transfer category and should not be deleted.</string>
+    <string name="default_transfer_category">Default transfer category</string>
+    <string name="contact_us">Contact us</string>
+    <!-- This is the title of a preference that allows user to decide if amounts should be shown in colors based on the category of the transaction, or on the sign (positive/negative) of the amount -->
+    <string name="pref_transaction_amount_color_source_title">Colors for amounts</string>
+    <!-- This is the summary of a preference that allows user to decide if "Sync now" should only sync the current account, or all accounts linked with the same backend ans the current account. %s will be replaced with quoted translation of "Sync now" -->
+    <string name="pref_sync_now_all_summary">%s syncs all accounts for the same back-end</string>
+    <!-- This is the label for the action that breaks up a transfer into its parts. -->
+    <string name="menu_unlink_transfer">Unlink transfer</string>
+    <string name="warning_unlink_transfer">The selected transfer will be unlinked: It will be replaced by normal transactions in both accounts.</string>
+    <!-- This is the label for the action that creates a transfer from a normal transaction. -->
+    <string name="menu_transform_to_transfer">Convert into transfer</string>
+    <string name="warning_transform_to_transfer">The selected transaction will be replaced by a transfer from %1$s to %2$s.</string>
+    <string name="remap_date">On all selected transactions, date will be set to %s.</string>
+    <string name="roadmap_intro">The 2024 Roadmap Vote is now open! Vote for the features and improvements that matter most to you.</string>
+    <string name="merge_categories_dialog_title">Merge Categories</string>
+    <string name="subcategories_merged_recursively">If any of the merged categories have subcategories with the same label, those will be merged first, recursively.</string>
+    <string name="merge_categories_prompt">Select the category that you want to keep</string>
+    <string name="pref_csv_export_category_separator_summary">Separator between levels of category hierarchy</string>
+    <!-- This message is shown on the Budget Screen, when there are not enough categories with allocated budgets for the selected time period. -->
+    <string name="not_enough_data">Not enough data</string>
+    <string name="menu_unpack">Unpack</string>
+    <string name="warning_unarchive">The archive will be unpacked. All contained transactions will be reinserted into the list.</string>
+    <!-- This is used in the title of a dialog showing the contents of an existing archive -->
+    <string name="archive">Archive</string>
+    <!-- %d will be replaced with the number of transactions -->
+    <string name="warning_delete_archive">All transactions contained in this archive (%d) will be deleted.</string>
+    <string name="dialog_title_warning_delete_archive">Delete archive?</string>
+    <!-- %d will be replaced with the number of transactions -->
+    <string name="archive_warning">All transactions (%d) in the selected date range will be archived.</string>
+    <!-- If user selects a date range which already contains an archive, we show this message. -->
+    <string name="warning_nested_archives">Nested archives are not supported.</string>
+    <!-- If user selects a date range without transactions, there is no reason to create an archive. -->
+    <string name="warning_empty_archive">No transactions exist in the selected date range.</string>
+    <!-- All transactions being packaged into an archive must have the same statuses (cleared, reconciled, not reconciled, void), in order to create an archive with the same status. -->
+    <string name="warning_archive_inconsistent_state">The transactions in the selected date range have inconsistent statuses (%s).</string>
+    <string name="warning_backend_deactivated">Backend is not ready to be synced.</string>
+    <string name="button_activate_again">Activate again</string>
+    <string name="credit_limit_reached">You have hit your credit limit.</string>
+    <string name="saving_goal_reached">You have met your saving goal.</string>
+    <string name="credit_limit_exceeded">You have gone over your credit limit.</string>
+    <string name="saving_goal_exceeded">You have exceeded your saving goal.</string>
+    <!-- describes the amount that by which a credit limit or a saving goal have been exceeded. -->
+    <string name="overage">Overage</string>
+    <string name="credit_limit_available_credit">Available credit</string>
+    <string name="saving_goal_short_fall">Shortfall</string>
+    <string name="content_description_original_amount">Define the original amount of this transaction by selecting a currency, and entering the amount. You can also define an exchange rate which will be used to calculate the effective amount.</string>
+    <!-- This is used as content description for a text input allowing to define the exchange rate for a pair of two currencies. %1$s and %2$s will be replaced with the name of the two currencies. -->
+    <string name="content_description_exchange_rate">Exchange rate for 1 %1$s in %2$s</string>
+    <string name="content_description_equivalent_amount">Define the value of this transaction in your home currency. Instead of entering the amount, you can also enter the exchange rate for calculating it.</string>
+    <string name="warning_archived_transfer_cannot_be_edited">Transfer cannot be edited because its other side is archived.</string>
+    <string name="warning_budget_sync_import">The configuration of this budget will be imported from the synchronization backend. All local changes will be lost.</string>
+    <string name="budget_import_can_be_imported">The following budgets can be imported:</string>
+    <string name="budget_import_cannot_be_imported">The following budgets refer to accounts that are not synchronized:</string>
+    <string name="budget_import_none_found">No budgets found.</string>
+    <string name="webui_download_no_data">After printing, exporting or creating backups in the app, files will be available from here for download.</string>
+    <string name="filter_dialog_empty">No criteria added yet. Tap the buttons above to define your query and refine your results.</string>
+    <string name="menu_show_equivalent_value">Equivalent value</string>
+    <string name="initial_value">Initial value</string>
+    <string name="current_value">Current value</string>
+    <string name="total_value">Total value</string>
+    <string name="enable_automatic_daily_exchange_rate_download">Automatic daily exchange rate download</string>
+    <string name="price_history">Price history</string>
+    <string name="dynamic_exchange_rate">Dynamic exchange rate</string>
+    <string name="progress_recalculating">Recalculating</string>
+    <string name="equivalent_amount_plural">Equivalent amounts</string>
+    <string name="recalculate_equivalent_amounts_warning">Equivalent amounts will be (re)calculated if applicable stored exchange rates are available.</string>
+    <string name="quick_search">Quick search</string>
+    <string name="complex_search">Complex search</string>
+    <!-- Message shown when user clicks on the floating action bar in an account that they have closed. -->
+    <string name="account_closed">Account is closed</string>
+    <string name="balance_sheet">Balance Sheet</string>
+    <string name="balance_sheet_section_assets">Assets</string>
+    <string name="balance_sheet_section_liabilities">Liabilities</string>
+    <string name="balance_sheet_net_worth">Net Worth</string>
+    <!-- This is used for Talkback to describe the action of toggling the status of a transaction from unreconciled to cleared -->
+    <string name="mark_as_cleared">Mark as cleared</string>
+    <!-- This is used for Talkback to describe the action of toggling the status of a transaction from cleared to unreconciled -->
+    <string name="mark_as_unreconciled">Mark as unreconciled</string>
+    <string name="pref_equivalent_amounts_automatic_update_title">Automatically update equivalent amounts when prices change</string>
+    <string name="sort_direction">Sort direction</string>
+    <string name="batch_download">Batch download</string>
+    <string name="warning_batch_download_quota">Batch download from %s incurs the risk of depleting your usage limit.</string>
+    <string name="batch_download_result">%d prices were downloaded and stored in the database.</string>
+    <string name="pref_ui_home_screen_shortcuts_show_new_balance_title">Show new balance after transaction is saved</string>
+    <string name="print_configuration_empty">Please add at least one field to be printed.</string>
+    <plurals name="import_prices_success_message">
+        <item quantity="one">Valid data found on %d line.</item>
+        <item quantity="other">Valid data found on %d lines.</item>
+    </plurals>
+    <plurals name="import_prices_failure_message">
+        <item quantity="one">%d line could not be processed.</item>
+        <item quantity="other">%d lines could not be processed.</item>
+    </plurals>
+    <!-- Placeholder: 1 will be replaced with the description of the price pair, e.g. EUR:USD, 2 will be replaced with file name -->
+    <string name="confirm_process_file_message">Are you sure you want to import prices for \'%1$s\' from \'%2$s\'? New prices may affect existing equivalent amounts.</string>
+    <string name="warning_expense_category_credit">You are assigning an expense category to an income transaction. As a consequence, the transaction will reduce the sum of your expenses, and by default will be shown in red.</string>
+    <string name="warning_income_category_debit">You are assigning an income category to an expense transaction. As a consequence, the transaction will reduce the sum of your income, and by default will be shown in green.</string>
+    <string name="pref_dynamic_exchange_rates_dynamic">Dynamic rates for all accounts</string>
+    <string name="pref_dynamic_exchange_rates_static">Static rates for all accounts</string>
+    <string name="pref_dynamic_exchange_rates_per_account">Configure each account individually</string>
+    <!-- Type of category. Used in the string "category_description_base" -->
+    <string name="category_type_main">Main category</string>
+    <!-- Type of category. Used in the string "category_description_base" -->
+    <string name="category_type_sub">Subcategory</string>
+    <!-- Base description for a category.
+        %1$s is the category type (e.g., "Main category" or "Subcategory" translated).
+        %2$d is the category's current level number.
+     Example: "Main category, level 1" -->
+    <string name="category_description_base">%1$s, level %2$d</string>
+    <!-- Suffix added to the base description if the category contains child subcategories.
+            %1$d is the NUMBER of child subcategories (e.g., 1, 5). Used for display AND quantity selection.
+            %2$d is the level NUMBER of those child subcategories (e.g., 2, 3).
+         Example for 'one' quantity in English: ", contains one subcategory of level 2"
+         Example for 'other' quantity in English: ", contains 5 subcategories of level 2"-->
+    <plurals name="category_description_children_suffix">
+        <item quantity="one">, contains one subcategory of level %2$d.</item>
+        <item quantity="other">, contains %1$d subcategories of level %2$d.</item>
+    </plurals>
+    <string name="edit_account_type">Edit Account Type</string>
+    <string name="new_account_type">New Account Type</string>
+    <string name="pref_account_list_display_configuration_title">Account list</string>
+    <string name="pref_print_layout_summary">Configure width and composition of columns</string>
+</resources>

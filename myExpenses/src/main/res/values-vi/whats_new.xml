@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_384">Đơn giản hóa thiết lập sao lưu đám mây</string>
+    <string name="whats_new_386">Phân phối cho mỗi chi phí và phân phối trên mỗi thu nhập có thể được hiển thị cùng nhau trong biểu đồ bánh rán hai vòng.</string>
+    <string name="whats_new_388">Giao dịch có thể được lưu trữ.</string>
+    <string name="whats_new_395">Các tệp đã xuất (PDF, sao lưu, QIF, CSV, JSON) có thể được tải xuống thông qua Giao diện người dùng web.</string>
+    <string name="whats_new_396">Quản lý tài khoản ngoại tệ nâng cao với cập nhật tỷ giá hối đoái tự động và theo dõi giá trị theo thời gian thực.</string>
+    <string name="whats_new_398">Xem tài sản, nợ phải trả và giá trị ròng của bạn — tất cả ở một nơi.</string>
+    <string name="whats_new_399">Bố cục xuất PDF được cải thiện, hoàn toàn có thể tùy chỉnh với tính năng kéo và thả.</string>
+    <string name="whats_new_400_2">Lịch sử giá: Tải xuống hàng loạt các mục bị thiếu</string>
+    <string name="whats_new_401">Danh sách giao dịch hiện hiển thị nhiều chi tiết hơn cho các giao dịch chia nhỏ.</string>
+    <string name="whats_new_402">Các loại tài khoản có thể được tùy chỉnh</string>
+</resources>

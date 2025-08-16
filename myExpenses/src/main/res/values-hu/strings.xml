@@ -1,0 +1,951 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  This file is part of My Expenses.
+  My Expenses is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+  
+  My Expenses is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+  
+  You should have received a copy of the GNU General Public License
+  along with My Expenses.  If not, see <http://www.gnu.org/licenses/>.
+ --><resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="account">Számla</string>
+    <!-- Label in form for payment method, where user checks for which account types the method is applicable -->
+    <string name="account_types">Számlák</string>
+    <string name="account_type_asset">Forgóeszköz számla</string>
+    <string name="account_type_bank">Bankszámla</string>
+    <string name="account_type_cash">Készpénz számla</string>
+    <string name="account_type_ccard">Hitelkártya</string>
+    <string name="account_type_liability">Megtakarítási számla</string>
+    <string name="already_defined">%1$s már létezik</string>
+    <string name="amount">Összeg</string>
+    <string name="app_name">Kiadásaim</string>
+    <string name="backup_success">Az adatbázis és beállítások sikeresen az SD-kártyára mentve (%1$s).</string>
+    <string name="category">Kategória</string>
+    <string name="contrib_feature_ad_free_label">Hirdetések kikapcsolása</string>
+    <string name="contrib_feature_accounts_unlimited_label">Korlátlan számú számla</string>
+    <string name="contrib_feature_attach_picture_label">Kép csatolása a tranzakcióhoz</string>
+    <string name="contrib_feature_distribution_label">Tortadiagram (Elosztás kategóriánként)</string>
+    <string name="contrib_feature_plans_unlimited_label">Korlátlan számú terv</string>
+    <string name="contrib_feature_print_label">Tranzakciók listájának exportálása PDF-be</string>
+    <string name="contrib_feature_csv_import_label">CSV-importálás</string>
+    <string name="contrib_feature_split_template_label">Korlátlan számú osztott sablon</string>
+    <string name="contrib_feature_pro_support_label"><b>Támogatás e-mailben</b> garantált válasszal 2 munkanapon belül</string>
+    <string name="contrib_feature_roadmap_voting_label">Szavazási jog a <b>fejlesztési ütemtervről</b></string>
+    <string name="contrib_feature_history_label">Előzménydiagram</string>
+    <string name="licence_status_free">Ingyenes</string>
+    <string name="contrib_key">Contrib Kulcs</string>
+    <string name="extended_key">Kiterjesztett Kulcs</string>
+    <!-- Placeholder: 1 will be replace with either My Expenses Contrib Key or My Expenses Extended Key -->
+    <string name="contrib_key_requires">Ehhez a %1$s használata szükséges.</string>
+    <string name="currency">Pénznem</string>
+    <string name="current_balance">Aktuális egyenleg</string>
+    <string name="date">Dátum</string>
+    <string name="date_format">Dátum formátum</string>
+    <string name="date_format_illegal">Helytelen dátum formátum</string>
+    <string name="number_format_illegal">Szabálytalan számformátum</string>
+    <string name="decimal_separator">Tizedesjel</string>
+    <string name="default_account_name">Költségvetési könyv</string>
+    <string name="description">Leírás</string>
+    <string name="dialog_balance_delete">Egyeztetett tranzakciók törlése</string>
+    <string name="dialog_confirm_discard_changes">Elveti a változásokat?</string>
+    <string name="dialog_command_disabled_balance">Nincs kiegyenlíthető törölt tranzakció.</string>
+    <string name="dialog_command_disabled_insert_transfer">Az átutalási tranzakciókhoz egy második fiók szükséges.</string>
+    <string name="dialog_contrib_reminder_remove_limitation">A(z) <i>{app_name}</i> alkalmazás előfizetésének bővítésével megszüntetheti ezt a korlátozást, és több funkciót használhat.</string>
+    <string name="dialog_contrib_text_1"><i>{app_name}</i> nyitott forráskódú.</string>
+    <string name="dialog_contrib_text_2">Kérjük támogasson a(z) <i>{app_name}</i> bővítésével, és korlátlanul használhatja a következő funkciókat:</string>
+    <string name="dialog_contrib_usage_limit_accounts" tools:ignore="PluralsCandidate">Az ön jelenlegi licencállapota (%2$s) lehetővé teszi %1$d fiók létrehozását.</string>
+    <string name="dialog_contrib_usage_limit_plans" tools:ignore="PluralsCandidate">A jelenlegi licencállapot (%2$s) lehetővé teszi %1$d terv létrehozását.</string>
+    <string name="dialog_contrib_usage_limit_split_templates">A licence aktuális állapota (%1$s) 1 felosztott sablon készítését teszi lehetővé.</string>
+    <string name="dialog_export_delete">Exportált tranzakciók törlése</string>
+    <string name="dialog_export_not_yet_exported">A nem exportált tranzakciók exportálása</string>
+    <string name="dialog_password_activate_protection">Jelszóvédelem aktiválása</string>
+    <string name="dialog_password_change_password">Jelszó megváltoztatása</string>
+    <string name="dialog_password_new_password">Új jelszó</string>
+    <string name="dialog_password_new_password_confirmation">Új jelszó (megerősítés)</string>
+    <string name="dialog_remind_later">Későb</string>
+    <string name="dialog_remind_rate_how_many_stars">Hány csillagot ad {app_name} a(z) alkalmazásnak?</string>
+    <string name="dialog_remind_rate_1">Kérjük szánjon egy percet arra, hogy értékeli és visszajelez a {app_name} programról felületen.</string>
+    <string name="dialog_remind_rate_2">Észrevételeivel újabb szolgáltatásokat és fejlesztéseket végezhetünk.</string>
+    <string name="dialog_remind_rate_1_suggest_improvement">Szakítson egy kis időt, és küldje el nekünk fejlesztési javaslatait.</string>
+    <string name="dialog_remind_rate_yes">Értékelje most</string>
+    <string name="dialog_security_answer">Válasz</string>
+    <string name="dialog_security_question">Kérdés</string>
+    <!-- %1$s is replace with account label -->
+    <string name="dialog_title_balance_account">Egyenleg %1$s</string>
+    <string name="dialog_title_contrib_feature">Prémium szolgáltatás</string>
+    <plurals name="dialog_title_warning_delete_account">
+        <item quantity="one">Fiók törlése?</item>
+        <item quantity="other">Törli a(z) %1$d fiókokat?</item>
+    </plurals>
+    <string name="dialog_title_warning_delete_category">Kategória törlése?</string>
+    <string name="dialog_title_warning_delete_template">Sablon törlése?</string>
+    <string name="dialog_title_warning_delete_transaction">Tranzakció törlése?</string>
+    <string name="expense">Kiadás</string>
+    <!-- 1$s is replaced with path to file, 2$s with error message -->
+    <string name="export_sdcard_failure">Kiadások SD-kártyára exportálása sikertelen %1$s: %2$s</string>
+    <!-- 1$s is replaced with path to file -->
+    <string name="export_sdcard_success">Kiadások sikeresen a(z) %1$s fájlba exportálva</string>
+    <string name="feedback">Visszajelzés</string>
+    <string name="ftp_uri_malformed">Helytelen URI %1$s</string>
+    <string name="grisbi_import_categories_loading">Kategóriák betöltése innen: %1$s</string>
+    <string name="grisbi_import_parties_loading">Résztvevők betöltése innen: %1$s</string>
+    <string name="grouping_day">Nap</string>
+    <string name="grouping_last_week">Múlt hét</string>
+    <string name="grouping_month">Hónap</string>
+    <string name="grouping_none">Nem csoportosított</string>
+    <string name="grouping_this_week">Aktuális hét</string>
+    <string name="grouping_week">Hét</string>
+    <string name="grouping_year">Év</string>
+    <string name="help_button_rate">Értékelés vagy felülvizsgálat</string>
+    <string name="help_heading_credits">Közreműködők</string>
+    <string name="help_heading_whats_new">Újdonságok</string>
+    <string name="import_select_transactions">Tranzakciók</string>
+    <string name="income">Bevétel</string>
+    <string name="label">Címke</string>
+    <string name="licence_validation_failure">Licensz kulcs ellenőrzése sikertelen</string>
+    <string name="licence_validation_success">Licensz kulcs sikeresen ellenőrizve:</string>
+    <string name="licence_validation_premium">Prémium szolgáltatások engedélyezve.</string>
+    <string name="menu_aggregates">Összesen</string>
+    <!-- Shown in a notification; allows to apply a template (instantiate a new transaction from it) -->
+    <string name="menu_apply_template">Alkalmaz</string>
+    <string name="menu_back">Vissza</string>
+    <string name="menu_backup">Mentés</string>
+    <!-- Balance: compare cleared balance in app with balance on statement received from bank -->
+    <string name="menu_balance">Egyenlegszámla</string>
+    <!-- Cancelling a plan instance means setting a flag so that this instance will not trigger the creation of a new transaction -->
+    <string name="menu_cancel_plan_instance">Mégse</string>
+    <string name="menu_clone_transaction">Másolás</string>
+    <string name="menu_contrib">Támogatás</string>
+    <string name="menu_create_account">Új számla</string>
+    <string name="menu_create_instance_edit">Alkalmaz és szerkesztés</string>
+    <string name="menu_create_instance_save">Alkalmaz és mentés</string>
+    <string name="menu_create_main_cat">Új főkategória</string>
+    <string name="menu_create_method">Új fizetési mód</string>
+    <string name="menu_create_party">Új résztvevő</string>
+    <string name="menu_create_split">Új részletösszeg</string>
+    <string name="menu_create_split_part_category">Új részlet kategóriája</string>
+    <string name="menu_create_split_part_transfer">Új osztott rész átutalása</string>
+    <string name="menu_create_sub_cat">Új alkategória</string>
+    <string name="menu_create_template">Új sablon</string>
+    <string name="menu_create_template_from_transaction">Menté</string>
+    <string name="menu_create_template_for_transaction">Új tranzakció sablon létrehozása</string>
+    <string name="menu_create_template_for_transfer">Új átutalási sablon létrehozása</string>
+    <string name="menu_create_transaction">Új tranzakció</string>
+    <string name="menu_create_transfer">Új átutalás</string>
+    <string name="menu_delete">Töröl</string>
+    <string name="menu_distribution">Elosztás</string>
+    <string name="menu_edit">Szerkesztés</string>
+    <string name="menu_edit_account">Számla szerkesztése</string>
+    <string name="menu_edit_cat">Kategória szerkesztése</string>
+    <string name="menu_edit_method">Fizetési mód szerkesztése</string>
+    <string name="menu_edit_party">Résztvevő szerkesztése</string>
+    <string name="menu_edit_plan_instance">Egyetlen előfordulási terv szerkesztése</string>
+    <string name="menu_edit_split">Részlet szerkesztése</string>
+    <string name="menu_edit_split_part_category">A részletösszeg kategóriájának szerkesztése</string>
+    <string name="menu_edit_split_part_transfer">Az átutalás részletösszegének szerkesztése</string>
+    <string name="menu_edit_template">Sablon szerkesztése</string>
+    <string name="menu_edit_transaction">Tranzakció szerkesztése</string>
+    <string name="menu_edit_transfer">Átutalás szerkesztése</string>
+    <string name="menu_exclude_from_totals">Kihagyás az összesítésekből</string>
+    <string name="menu_forward">Előre</string>
+    <string name="menu_grouping">Csoportosítás</string>
+    <string name="menu_help">Súgó</string>
+    <!-- This command inverts the direction of a transfer -->
+    <string name="menu_invert_transfer">Inverz</string>
+    <string name="menu_manage_plans">Sablonok és tervek</string>
+    <string name="menu_reset">Export és alap állapotra visszaállítás</string>
+    <string name="menu_reset_all">Export és teljes reset</string>
+    <!-- Resetting a plan instance means deleting a transaction that has been created for this instances, or removing the cancel flag -->
+    <string name="menu_reset_plan_instance">Visszaállítás</string>
+    <string name="menu_save">Mentés</string>
+    <string name="menu_save_and_new">Mentés és új</string>
+    <string name="menu_share">Mondja el egy barátnak</string>
+    <string name="button_label_close">Bezár</string>
+    <string name="menu_split_transaction">Átalakítás osztásra</string>
+    <string name="method">Fizetési mód</string>
+    <string name="no_app_handling_email_available">Nincs elérhető email kezelő alkalmazás.</string>
+    <string name="no_app_handling_ftp_available">Nincs elérhető FTP kliens alkalmazás. Telepíti a <i>Send With FTP</i> programot áruházból?</string>
+    <string name="no_app_handling_mime_type_available">Nincs elérhető %s-fájlokat kezelő alkalmazás.</string>
+    <string name="no_categories">Nincsenek kategóriák.</string>
+    <string name="no_expenses">Még nincsenek kiadások!</string>
+    <string name="no_exportable_expenses">Nincs olyan tranzakció, amely ne került volna exportálásra.</string>
+    <string name="no_filemanager_installed">Nincs fájlkezelő telepítve</string>
+    <string name="no_calendar_app_installed">Nem található alkalmazás a naptári esemény módosításához.</string>
+    <string name="image_capture_not_installed">Nem található alkalmazás kép készítéséhez.</string>
+    <string name="no_mapped_transactions">A megadott időszakban nincs ehhez a kategóriához rendelt tranzakció.</string>
+    <string name="no_methods">Nincs fizetési mód.</string>
+    <string name="no_parties">Nincsenek résztvevők.</string>
+    <string name="no_split_parts">Nincsenek részletösszegek.</string>
+    <string name="no_templates">Nincsenek sablonok.</string>
+    <string name="no_accounts">Nincs fiók.</string>
+    <plurals name="not_deletable_mapped_transactions">
+        <item quantity="one">A kijelölt objektum egy tranzakcióhoz van hozzárendelve, és nem törölhető.</item>
+        <item quantity="other">%1$d objektum van hozzárendelve a tranzakciókhoz, és nem törölhető.</item>
+    </plurals>
+    <plurals name="not_deletable_mapped_templates">
+        <item quantity="one">A kiválasztott objektum sablonhoz van hozzárendelve, és nem törölhető.</item>
+        <item quantity="other">%1$d objektum sablonokhoz van hozzárendelve, és nem törölhető.</item>
+    </plurals>
+    <string name="numbered">számozott</string>
+    <string name="opening_balance">Nyitó egyenleg</string>
+    <string name="parse_error_file_not_found">%1$s állomány nem található</string>
+    <string name="parse_error_grisbi_version_not_supported">Nem támogatott Grisbi fájl verzió: %1$s</string>
+    <string name="parse_error_other_exception">Hiba történt: %1$s</string>
+    <string name="parse_error_parse_exception">A fájl nem olvasható</string>
+    <string name="password_disabled_reenable">A jelszavas védelem kikapcsolva. Újra engedélyezés a beállítások alatt.</string>
+    <string name="password_lost">Elveszett jelszó</string>
+    <string name="password_not_valid">A jelszó nem megfelelő. Próbálja újra!</string>
+    <string name="password_prompt">Adja meg jelszavát</string>
+    <string name="password_security_answer_not_valid">Rossz válasz. Próbálja újra!</string>
+    <string name="payee">Kedvezményezett</string>
+    <string name="payer">Kifizető</string>
+    <string name="payer_or_payee">Kedvezményezett/Fizető</string>
+    <!-- Plan for future and recurring transactions -->
+    <string name="plan">Terv</string>
+    <!-- Label on the switch, where user decides if a plan should be executed automatically, or manually (i.e. user gets notification where he can cancel the execution or edit the instance -->
+    <string name="plan_automatic">automatikus</string>
+    <!-- this is the label for the calendar where plans for future and recurrent transactions are stored -->
+    <string name="plan_calendar_name">{app_name} tervezője</string>
+    <string name="planner_notification_channel_name">Tervezője</string>
+    <string name="plan_event_deleted">A sablonhoz kapcsolt tervet töröltük a naptárból.</string>
+    <!-- This message is shown, after a user decides to not apply a manual plan -->
+    <string name="plan_execution_canceled">Terv futtatása leállítva</string>
+    <string name="planner_create_calendar_failure">Helyi terv-naptár készítése nem sikerült</string>
+    <string name="planner_create_calendar_success">Helyi terv-naptár készítése sikeres</string>
+    <!-- payment methods -->
+    <string name="pm_cheque">Csekk</string>
+    <string name="pm_creditcard">Hitelkártya</string>
+    <string name="pm_deposit">Letét</string>
+    <string name="pm_directdebit">Közvetlen terhelés</string>
+    <string name="pm_type_credit">Hitel</string>
+    <string name="pm_type_debit">Tartozás</string>
+    <string name="pm_type_neutral">Semleges</string>
+    <string name="pref_app_dir_title">Biztonsági mentések és exportálások mappája</string>
+    <string name="pref_auto_fill_summary">Töltse ki az utolsó tranzakció adataival ugyanannak a kedvezményezettnek/fizetőnek.</string>
+    <string name="pref_backup_summary">Mentés készítése az adatbázisról és a beállításokról az SD-kártyára.</string>
+    <string name="pref_sort_order_usages">Használat száma</string>
+    <string name="pref_category_title_export">Export</string>
+    <string name="pref_category_title_import">Import</string>
+    <string name="pref_category_title_manage">Kezelés</string>
+    <string name="pref_category_title_more_information">További információ</string>
+    <string name="pref_category_title_ui">Felhasználói felület</string>
+    <string name="pref_contrib_purchase_title_upgrade">Kulcs frissítése</string>
+    <string name="pref_custom_currency_title">Pénznemek testreszabása</string>
+    <string name="pref_enter_licence_title">Kulcs megadása</string>
+    <string name="pref_export_format_title">Adat formátum</string>
+    <string name="pref_import_from_grisbi_summary">Kategóriák és résztvevők beolvasása Grisbi XML.</string>
+    <string name="pref_import_from_grisbi_title">Importálás innen: Grisbi</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_summary">Tranzakciók, kategóriák és felek importálása a(z) %s fájlból</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_title">%s importálás</string>
+    <string name="pref_manage_accounts_title">Számlák</string>
+    <string name="pref_manage_categories_summary">Kategóriák hozzáadása, szerkesztése, törlése.</string>
+    <string name="pref_manage_categories_title">Kategóriák</string>
+    <string name="pref_manage_methods_summary">Fizetési mód létrehozása és összerendelése a számla típusával.</string>
+    <string name="pref_manage_methods_title">Fizetési módok</string>
+    <string name="pref_manage_parties_summary">Résztvevő (kifizető és kedvezményezett) hozzáadása, szerkesztése, törlése</string>
+    <string name="pref_manage_parties_title">Résztvevők</string>
+    <string name="pref_manage_sync_backends_title">Szinkronizációs háttérképek</string>
+    <!-- %s will be replaced with list of backends -->
+    <string name="pref_manage_sync_backends_summary">Háttérprogramok hozzáadása a fiókok szinkronizálásához (%s).</string>
+    <string name="pref_more_info_dialog_title">Licensz és Közreműködők</string>
+    <string name="pref_password_not_equal">A jelszavak nem egyeznek</string>
+    <string name="pref_perform_share_title">Az exportált állomány megosztása</string>
+    <!-- This entry is added to the list of available calendars, if no local calendar has been set up yet -->
+    <string name="pref_planning_calendar_create_local">Helyi terv-naptár létrehozása</string>
+    <string name="pref_planning_calendar_summary">Válassza ki azt a naptárt, amelyben az ismétlődő tranzakciókat kívánja tárolni</string>
+    <string name="pref_protection_delay_seconds_summary">Várakozási idő (másodperc) a jelszóval feloldható zárolás előtt.</string>
+    <string name="pref_protection_delay_seconds_title">Késleltetés a védelemig</string>
+    <string name="pref_protection_enable_data_entry_from_widget_title">Adatbevitel widgetekből és hivatkozásokból</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_on">Jelszó nélkül engedélyezett.</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_off">Jelszó szükséges.</string>
+    <string name="pref_qif_export_file_encoding_title">Karakter kódolás</string>
+    <string name="pref_restore_summary">Válasszon biztonsági másolatot az adatbázis és a beállítások visszaállításához.</string>
+    <string name="pref_restore_title">Visszaállítás</string>
+    <string name="pref_security_question_summary">Lehetővé teszi, hogy feloldja az alkalmazást abban az esetben is, ha elvesztette a jelszót.</string>
+    <string name="pref_security_question_title">Biztonsági kérdés</string>
+    <string name="pref_send_feedback_title">Visszajelzés küldése</string>
+    <string name="pref_share_target_summary">Hagyja üresen, ha választani akar az alkalmazások közül (Email, Dropbox, Google Docs, stb.), vagy adjon meg egy URL-t valamely támogatott formában</string>
+    <string name="pref_share_target_title">URL feltöltés</string>
+    <string name="pref_shortcut_added">Parancsikon hozzáadva a Kezdőképernyőhöz</string>
+    <string name="pref_shortcut_not_added">Nem érhető el olyan kezdőképernyő, ami elfogad parancsikonokat.</string>
+    <string name="pref_shortcut_summary">Parancsikon hozzáadása a Kezdőképernyőhöz.</string>
+    <string name="pref_ui_home_screen_shortcuts">Kezdőképernyő parancsikonok</string>
+    <!-- Title of the preference for selecting the UI language -->
+    <string name="pref_ui_language_title">Nyelv</string>
+    <string name="pref_ui_theme_dark">Sötét</string>
+    <string name="pref_ui_theme_light">Világos</string>
+    <string name="pref_ui_theme_title">Téma</string>
+    <string name="pref_visit_website_summary">Fejlesztések és GYIK</string>
+    <string name="pref_visit_website_title">Weboldal megtekintése</string>
+    <string name="progress_dialog_deleting">Objektumok törlése</string>
+    <string name="progress_dialog_printing">%s létrehozása</string>
+    <string name="qif_parse_result">Elemezve: %1$s fiók; %2$s kategória és %3$s fél</string>
+    <string name="qif_parse_failure_found_multiple_accounts">Több fiók található a %s fájlban.</string>
+    <string name="qif_parse_failure_found_multiple_accounts_cannot_merge">Nem lehet egyesíteni őket egy meglévő fiókban.</string>
+    <string name="reference_number">Referencia szám</string>
+    <string name="restore_db_failure">Az adatbázis visszaállítása sikertelen.</string>
+    <string name="restore_db_success">Az adatbázis sikeresen visszaállítva korábbi mentésből.</string>
+    <string name="restore_preferences_failure">Beállítások visszaállítása sikertelen</string>
+    <string name="restore_backup_file_not_found">Nincs %1$s fájl a(z) \"%2$s\" archívumban</string>
+    <string name="restore_preferences_success">Beállítások sikeresen visszaállítva a korábbi mentésből.</string>
+    <string name="restore_calendar_success" tools:ignore="PluralsCandidate">%d terv visszaállításra került a biztonsági másolatból</string>
+    <string name="save_transaction_and_new_success">Sikeresen mentve</string>
+    <string name="save_transaction_error">Nem sikerült a sablonból létrehozott tranzakciót menteni</string>
+    <plurals name="save_transaction_from_template_success">
+        <item quantity="one">Új tranzakció sikeresen mentve a sablonból.</item>
+        <item quantity="other">%1$d új tranzakció sikeresen mentődött a sablonokból.</item>
+    </plurals>
+    <string name="save_transaction_template_deleted">Sablon törölve</string>
+    <string name="select">Kiválasztás</string>
+    <string name="select_category">Kategória kiválasztása</string>
+    <string name="select_payee">Válassza ki a fizetőt/kedvezményezettet</string>
+    <string name="share_scheme_not_supported">A %1$s séma nem támogatott</string>
+    <string name="share_sending">Export állomány küldése</string>
+    <string name="split_parts_heading">Részletösszegek</string>
+    <string name="split_transaction">Tranzakció felosztása</string>
+    <string name="status">Állapot</string>
+    <string name="status_cleared">rendezett</string>
+    <string name="status_reconciled">egyeztetett</string>
+    <string name="status_unreconciled">nem egyeztetett</string>
+    <string name="status_void">érvénytelen</string>
+    <string name="subcategory">Alkategória</string>
+    <string name="sum_expenses">Kiadások</string>
+    <string name="sum_income">Bevétel</string>
+    <string name="sum_transfer">Átutalások</string>
+    <!-- platform is replaced with Android or Blackberry -->
+    <string name="tell_a_friend_message">{app_name}, A személyes pénzügyi nyilvántartás - {platform}, {website}</string>
+    <string name="thank_you">Köszönjük a támogatását!</string>
+    <string name="time">Idő</string>
+    <string name="title">Cím</string>
+    <string name="total_cleared">Törölve összesen</string>
+    <string name="total_reconciled">Összesen egyeztetett</string>
+    <string name="transaction">Tranzakció</string>
+    <string name="transfer">Átutalás</string>
+    <string name="transfer_from_account">Innen</string>
+    <string name="transfer_to_account">Ide</string>
+    <!-- Type refers to the type of an account, eg. Cash account, bank account -->
+    <string name="type">Típus</string>
+    <string name="unsplit_amount">Felosztatlan összeg</string>
+    <string name="unsplit_amount_greater_than_zero">Még továbbra is maradt felosztatlan összeg.</string>
+    <string name="warning_backup">Az adatbázis és beállítások mentése az SD-kártyára (%1$s).</string>
+    <string name="continue_confirmation">Folytatja?</string>
+    <string name="warning_delete_account">Ez a számla törlésre kerül minden tranzakcióval együtt (%1$s).</string>
+    <plurals name="warning_delete_main_category">
+        <item quantity="one">Egy megjelölt kategóriának alkategóriái vannak, és azok is törölve lesznek.</item>
+        <item quantity="other">%1$d megjelölt kategóriának alkategóriái vannak, és azok is törölve lesznek.</item>
+    </plurals>
+    <string name="warning_delete_category_with_budget">Legalább egy megjelölt kategóriához költségvetés van hozzárendelve, ami szintén törölve lesz.</string>
+    <plurals name="warning_delete_template">
+        <item quantity="one">A kiválasztott sablon törlődik.</item>
+        <item quantity="other">%1$d kiválasztott sablon törölve lesz.</item>
+    </plurals>
+    <plurals name="warning_delete_transaction">
+        <item quantity="one">A kiválasztott tranzakció törlődik.</item>
+        <item quantity="other">%1$d kiválasztott tranzakció törölve lesz.</item>
+    </plurals>
+    <string name="move_category_success">Egy kategória sikeresen áthelyezve.</string>
+    <string name="move_category_failure">Egy kategória nem került áthelyezésre, mert ugyanaz a címke már létezik a célnál.</string>
+    <string name="warning_delete_reconciled">Az érvényesített tranzakciók törlése esetén az ön feljegyzései eltérőek lesznek a bankszámlakivonaton szereplőktől.</string>
+    <string name="warning_balance_account">Hasonlítsa össze a törölt összesítést a végső egyenleggel a bankszámlakivonatán. Ha folytatja, a törölt tranzakciók kiegyenlítettként lesznek megjelölve.</string>
+    <string name="warning_password_protected">Az alkalmazás jelszóvédett</string>
+    <string name="warning_widget_disabled">Engedélyeznie kell ezt a widgetet az alkalmazás beállításaiban.</string>
+    <string name="warning_instantiate_template_from_widget_password_protected">A sablonok gyors példányosítása erről a widgetről csak akkor lehetséges, ha az alkalmazás beállításaiban engedélyezi a jelszó nélküli adatbevitelt widgetekről.</string>
+    <string name="warning_password_contrib">Biztonsági kérdés és válasz megadásával a jelszó elvesztése/elfelejtése esetén is van lehetőség az alkalmazás megnyitására.</string>
+    <string name="warning_reset_account">Ha folytatja minden ehhez a számlához tartozó tranzakció visszavonhatatlanul törlésre kerül az adatbázisból.</string>
+    <!-- the placeholder %1$s will hold a currency code in parenthesis, if the user calls the reset command from an aggregate account list -->
+    <string name="warning_reset_account_all">Ha folytatja minden számla%1$s és tranzakció visszavonhatatlanul törlésre kerül az adatbázisból.</string>
+    <string name="warning_reset_account_matched">Ha folytatja, az aktuális szűrőnek megfelelő tranzakciók törlődnek az adatbázisból, és nem állíthatók vissza.</string>
+    <string name="warning_restore">Adatbázis és beállítások visszaállítása a korábbi mentésből (%1$s). A jelenlegi adatok törlésre kerülnek.</string>
+    <string name="warning_splitpartcategory_context">Azon tranzakciók, melyek felosztott tételek között szerepelnek, csak a felosztásoknál szerkeszthetők, vagy törölhetők.</string>
+    <string name="validation_error_number_out_of_range" tools:ignore="PluralsCandidate">Állítson be egy %1$d és %2$d közötti számot</string>
+    <string name="warning_change_fraction_digits_1">Az adatbázisban lévő összegeket frissíteni kell, hogy megfeleljenek az új törtrészjegyek számának.</string>
+    <string name="warning_change_fraction_digits_2_multiplied" tools:ignore="PluralsCandidate">Ha az összegek nem frissülnek, akkor a módosulás után %d-el megszorozva jelennek meg.</string>
+    <string name="warning_change_fraction_digits_2_divided" tools:ignore="PluralsCandidate">Ha az összegek nincsenek frissítve, akkor %d-el osztva jelennek meg a változás után.</string>
+    <string name="warning_change_fraction_digits_3">Ha az összegek frissítésre kerülnek, ön elveszíti a törtrészekre vonatkozó információkat.</string>
+    <string name="warning_change_fraction_digits_checkbox_label">Összegek frissítése az adatbázisban</string>
+    <string name="import_categories_success">%1$d kategóriák sikeresen beolvasva.</string>
+    <string name="import_parties_success">%1$d résztvevők sikeresen beolvasva.</string>
+    <string name="import_accounts_success">%1$d fiók sikeresen importálva.</string>
+    <string name="import_transactions_success" tools:ignore="PluralsCandidate">%1$d tranzakció sikeresen importálva %2$s fiókba</string>
+    <string name="import_accounts_none">Nincsenek importált fiókok</string>
+    <string name="import_categories_none">Nem lett importálva kategória</string>
+    <string name="import_parties_none">Nincsenek importált felek</string>
+    <string name="import_transactions_none">Nincs tranzakció importálva a(z) %1$s számlára</string>
+    <string name="import_source_select_error">Kérjük, adjon meg egy %1$s típusú fájlt</string>
+    <string name="menu_categories_setup_default">Alapértelmezett kategóriák beállítása</string>
+    <string name="widget_title_accounts">Saját fiókok</string>
+    <string name="widget_title_templates">Saját sablonok</string>
+    <string name="app_dir_not_accessible">A biztonsági mentésekre és exportálásokra kijelölt jelenlegi mappa (%1$s) nem érhető el. Válasszon egy másikat.</string>
+    <string name="app_dir_not_compatible_with_nougat">A biztonsági mentésekhez és az exportáláshoz jelenleg konfigurált URI (%1$s) nem támogatott az Android Nougat alatt. Válasszon újra egy mappát.</string>
+    <string name="search_amount">Összeg keresése</string>
+    <string name="search_category">Kategória keresése</string>
+    <string name="search_comment">Jegyzetek keresése</string>
+    <string name="search_date">Dátum keresése</string>
+    <string name="search_status">Állapot keresése</string>
+    <string name="search_payee">Kedvezményezett/fizető keresése</string>
+    <string name="search_method">Módszer keresése</string>
+    <string name="search_tag">Címke keresése</string>
+    <string name="and">és</string>
+    <string name="between_and">%1$s és %2$s között</string>
+    <string name="before">%s előtt</string>
+    <string name="after">%s után</string>
+    <string name="comparison_operator_equal">egyenlő</string>
+    <string name="comparison_operator_greater_than">nagyobb mint</string>
+    <string name="comparison_operator_lesser_than">kevesebb mint</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions between two specified dates. -->
+    <string name="comparison_operator_between">között</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions before a specified date.  -->
+    <string name="comparison_operator_date_before">előtt</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions after a specified date. -->
+    <string name="comparison_operator_date_after">ezután</string>
+    <string name="premium_failed_or_canceled" tools:ignore="UnusedResources">A vásárlás sikertelen vagy törölt.</string>
+    <string name="hint_auto_fill">Azonos kedvezményezett/fizető esetén kitöltsük automatikusan az utolsó tranzakció adataival? Ez a viselkedés a beállításokban bármikor megváltoztatható.</string>
+    <string name="change_fraction_digits_result" tools:ignore="PluralsCandidate">%1$d fiók frissítve, amely %2$s pénznemmel rendelkezik.</string>
+    <string name="import_source_file">Fájl</string>
+    <!-- Stale refers to pictures left over from deleted transactions  -->
+    <string name="pref_manage_stale_images_title">Elavult képek</string>
+    <string name="pref_manage_stale_images_summary">A törölt tranzakciókból maradt képek kezelése</string>
+    <string name="transaction_deleted">A tranzakció törlésre került</string>
+    <string name="account_deleted">A fiókot töröltük</string>
+    <string name="dialog_export_applied_to_filter">Csak az aktuális szűrőnek megfelelő tranzakciók lesznek figyelembe véve.</string>
+    <string name="export_handle_deleted_create_helper">Segítő tranzakció létrehozása</string>
+    <string name="export_handle_deleted_update_balance">Kezdő egyenleg frissítése</string>
+    <string name="file_name">Fájlnév</string>
+    <string name="folder_name">Mappa neve</string>
+    <string name="mark_void_instead_of_delete">Ne törölje a tranzakciót, helyette jelölje meg érvénytelennek.</string>
+    <string name="menu_undelete_transaction">Törlés visszavonása</string>
+    <string name="slash_forbidden_in_filename">A / karakter nem használható fájlnevekben</string>
+    <string name="io_error_unable_to_create_file">%1$s fájl nem hozható létre %2$s mappában</string>
+    <string name="export_to_format">Exportálás %s-be </string>
+    <string name="pref_csv_import_delimiter">Elválasztó</string>
+    <string name="menu_parse">Elemzés</string>
+    <string name="csv_import_field_mapped_more_than_once">%s többször van hozzárendelve.</string>
+    <string name="csv_import_records_discarded" tools:ignore="PluralsCandidate">%d feljegyzés el lett vetve.</string>
+    <string name="csv_import_subcategory_requires_category">Ha alkategóriát feleltet meg, akkor a kategóriát is meg kell feleltetnie.</string>
+    <string name="cvs_import_set_first_line_as_header">Legyen az első sor fejlécként kezelve?</string>
+    <string name="csv_import_no_mapping_found_for_amount">Kérjük, rendeljen hozzá egy oszlopot az összeghez, a bevételhez vagy a költséghez.</string>
+    <string name="menu_show_transactions">Tranzakciók mutatása</string>
+    <string name="pref_custom_decimal_format_title">Számformátum</string>
+    <string name="pref_custom_decimal_format_summary">Ha nem elégedett a területi beállítások alapértelmezett formátumával, alkalmazza azt az ön igényeinek megfelelően. Az alapértelmezett formátum visszaállításához hagyja üresen.</string>
+    <string name="pref_auto_backup_title">Automatikus biztonsági mentés</string>
+    <string name="pref_auto_backup_summary">Készítsen biztonsági mentést az adatbázisról minden nap egy meghatározott időpontban (csak akkor, ha az adatok változtak).</string>
+    <string name="pref_auto_backup_time_title">Automatikus biztonsági mentés ideje</string>
+    <string name="calendar_permission_required">A(z) <i> {app_name}-nek </i> engedélyre van szüksége, hogy hozzáférjen a naptárhoz, a jövőbeli és ismétlődő tranzakciós tervek létrehozásához.</string>
+    <string name="button_request_calendar_access" tools:ignore="UnusedResources">Hozzáférés megadása</string>
+    <string name="menu_move">Mozgat</string>
+    <string name="dialog_title_select_target">Válasszon célt</string>
+    <string name="transform_subcategory_to_main">Átalakítás fő kategóriára</string>
+    <string name="preferences_week_start_day_title">A hét kezdőnapja</string>
+    <string name="preferences_month_start_date_title">A hónap kezdőnapja:</string>
+    <!-- this is the title of the section in the preferences, where user can set start day for weekly and monthly groups -->
+    <string name="pref_grouping_periods">Időszakok csoportosítása</string>
+    <string name="exchange_rate">Árfolyam</string>
+    <string name="date_format_hour">Óra</string>
+    <string name="date_format_minute">Perc</string>
+    <string name="pref_sort_order_last_used">Utoljára használva</string>
+    <string name="pref_sort_order_custom">Egyéni</string>
+    <string name="content_description_calculator">Számológép</string>
+    <!-- describes the state of a plan instance that has not yet been applied, i.e. no transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_open">nyitott</string>
+    <!-- describes the state of a plan instance that has been cancelled, i.e. it has been flagged it to be skipped. Used as content description for icon in list. -->
+    <string name="plan_instance_state_cancelled">törölve</string>
+    <!-- describes the state of a plan instance that has been applied, i.e. a transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_applied">alkalmazva</string>
+    <string name="progress_dialog_updating_split_parts">Az osztott részek frissítése</string>
+    <string name="warning_cannot_move_split_transaction">A felosztott tranzakció nem helyeztető át %1$s fiókra, mert az átutalás egyes részei erre a fiókra hivatkoznak.</string>
+    <string name="content_description_calculator_delete_button">Törölje az utolsó számjegyet</string>
+    <string name="paypal_callback_info">Az ön tranzakciója befejeződött, és a vásárlási nyugtát elküldtük önnek e-mailben. A tranzakció részleteinek megtekintéséhez bejelentkezhet fiókjába a www.paypal.com oldalon.</string>
+    <string name="search_transfer">Átutalás keresése:</string>
+    <!-- Sort plans (recurring transactions) by the next instance  -->
+    <string name="pref_sort_order_next_instance">Következő példány</string>
+    <string name="crash_dialog_title">{app_name} összeomlott</string>
+    <string name="crash_dialog_text">Váratlan hiba történt, ami leállásra kényszerítette az alkalmazást. Küldje el nekünk a hiba adatait, hogy segítsen nekünk kijavítani ezt a problémát. Csak annyit kell tennie, hogy az OK-ra kattint.</string>
+    <string name="crash_dialog_comment_prompt">Megjegyzéseket fűzhet a problémához alább:</string>
+    <string name="synchronization">Szinkronizálás</string>
+    <string name="synchronization_none">Nincs szinkronizálás</string>
+    <string name="hint_url">URL-cím</string>
+    <string name="description_webdav_url">Írja be a különleges mappájának URL-címét a WebDAV szerveren. A(z) {app_name} ebben a mappában fogja tárolni az adatokat, a mappán kívül semmihez nem fog hozzáférni.</string>
+    <string name="description_webdav_trust_certificate">A honlap egy olyan tanúsítványt használ, amelyet az Android nem tart megbízhatónak.</string>
+    <string name="label_trust_certificate">Bízzon ebben a tanúsítványban</string>
+    <string name="no_sync_backends">Nincs szinkronizálási háttérrendszer</string>
+    <string name="menu_create_sync_backend">Új szinkronizálási háttérrendszer</string>
+    <string name="validate_error_not_empty">Nem lehet üres</string>
+    <string name="validate_error_webdav_invalid_certificate">A tanúsítvány nem megbízható. Érvénytelennek tűnik.</string>
+    <string name="validate_error_webdav_not_compliant">Az URL nem mutat WebDAV forrásra.</string>
+    <string name="validate_error_webdav_404">Az URL nem létezik a szerveren.</string>
+    <string name="url_not_valid">Az URL érvénytelen</string>
+    <string name="menu_sync_unlink">Szinkronizálás leállítása</string>
+    <string name="menu_sync_link">Szinkronizálás indítása</string>
+    <string name="menu_sync_download">Letöltés és szinkronizálás</string>
+    <string name="pref_sync_frequency_summary">Milyen gyakran kell szinkronizálni az adatokat (órában).</string>
+    <string name="dialog_confirm_sync_unlink">Ha leválasztja ezt a fiókot innen: %s, a szinkronizálási állapot elvész. A későbbi újbóli összekapcsoláshoz ismét teljes szinkronizálásra van szükség.</string>
+    <string name="dialog_sync_link">Egy uuid %s-al rendelkező fiók létezik a helyi adatbázisban és a távoli háttérprogramban egyaránt. Amikor összekapcsolja mindkettőt, el kell döntenie, hogy kezdetben helyi adatokat kíván-e feltölteni a távoli háttérprogramba, vagy  távoli adatokat letölteni a helyi adatbázisba.</string>
+    <string name="dialog_command_sync_link_remote">Letöltés távolról</string>
+    <string name="dialog_command_sync_link_local">Feltöltés a helyiből</string>
+    <string name="dialog_synced_to_other">uuid %s fiók már létezik a helyi adatbázisban, és csatolva van egy másik távoli háttérrendszerhez.</string>
+    <string name="dialog_confirm_sync_remove_backend">%s távoli háttérprogram eltávolításra kerül. Ez nem érinti a helyileg vagy távolról tárolt adatokat, de a szinkronizálás állapota elvész.</string>
+    <string name="dialog_confirm_sync_link_local">Ennek a fióknak a távoli adatait töröljük. Győződjön meg arról, hogy nincs más hozzákapcsolódó eszköz.</string>
+    <string name="dialog_confirm_sync_link_remote">A fiók helyi adatai törölve lesznek.</string>
+    <string name="warning_trial_limit_reached">A(z) %s szolgáltatás tesztelési ideje lejárt.</string>
+    <string name="warning_synchronization_folder_usage">Ezt a mappát a különböző alkalmazásokra telepített {app_name} adatainak szinkronizálására használjuk. Ne módosítsa manuálisan a tartalmát.</string>
+    <string name="warning_synchronization_select_parent" tools:ignore="UnusedResources">A megjelölt mappa megfelel egy fióknak egy meglévő háttérrendszeren. A háttérrendszer újrahasználásához válassza ki a szülőmappáját.</string>
+    <string name="link_account_failure_2">Ugyanazzal az UUID azonosítóval rendelkező fiók már létezik a távoli háttérprogramban.</string>
+    <string name="link_account_failure_3">A konfliktus a bejegyzés kontextus menüjében manuálisan megoldható.</string>
+    <string name="progress_dialog_checking_sync_backend">Háttérprogram ellenőrzése</string>
+    <string name="template">Sablon</string>
+    <string name="contrib_feature_synchronization_label" tools:ignore="UnusedResources">Felhő szinkronizálás</string>
+    <string name="all_contrib_key_features">A Contrib kulcs összes funkciója</string>
+    <string name="all_extended_key_features">A Bővített kulcs összes funkciója</string>
+    <string name="pref_backup_cloud_summary">A készüléken történő helyi tárolás mellett a biztonsági fájlt átmásolhatja egy távoli háttérrendszerre.</string>
+    <string name="auto_backup_cloud_success">%1$s biztonsági mentés sikeresen tárolva a(z) %2$s háttérrendszeren.</string>
+    <string name="number_of_fraction_digits">Törtrészjegyek száma</string>
+    <string name="warning_auto_backup_deactivated">Az automatikus biztonsági mentés inaktív lett. A probléma megoldása után (pl. más mappát választ a mentésekhez) a beállításokban újra bekapcsolhatja.</string>
+    <string name="pref_tracking_summary">Engedélyezze, hogy névtelen adatokat gyűjtsünk a használati mintákról, és ezzel segítse a fejlesztések tervezését.</string>
+    <string name="pref_tracking_title">Felhasználási adatgyűjtés</string>
+    <string name="sync_database_error">Adatbázishiba történt a szinkronizálás közben.</string>
+    <string name="sync_io_error_cannot_connect">Nem lehet csatlakozni a szinkronizálási háttérrendszerhez.</string>
+    <string name="sync_error_will_try_again_later">Később megpróbálja újra.</string>
+    <string name="sync_io_exception_reset_account_data">Hiba történt a távoli fiók visszaállításakor.</string>
+    <string name="sync_success_reset_account_data">%s fiók távoli adatait töröltük.</string>
+    <string name="sync_io_exception_setup_remote_account">Hiba történt a távoli fiók beállításakor.</string>
+    <string name="sync_io_exception_syncing">Hiba történt a változások szinkronizálásakor a rendszerrel.</string>
+    <string name="sync_io_exception_unlocking">Hiba történt a zárolás megszüntetésekor a távoli háttérrendszeren.</string>
+    <string name="sync_io_exception_locking">A távoli háttérrendszer zárolva van, vagy nem lehet zárolni.</string>
+    <string name="synchronization_start">A szinkronizálás elindítása a(z) %s fiókhoz.</string>
+    <string name="synchronization_end_success">%1$d távoli változás helyi adatbázisba íródott. %2$d helyi változás távoli háttérrendszerbe íródott.</string>
+    <string name="synchronization_end_success_none">Nincsenek szinkronizálandó módosítások.</string>
+    <string name="pref_webdav_timeout_title">WebDAV időtúllépés (másodpercben)</string>
+    <string name="sync_state_restored">%d fiók szinkronizálási állapota visszaállt.</string>
+    <string name="sync_state_could_not_be_restored">%d fióknál nem sikerült visszaállítani a szinkronizálási állapotot.</string>
+    <string name="onboarding_ui_title">{app_name} alkalmazkodik az ön preferenciájához</string>
+    <string name="onboarding_data_title">Hadd állítsuk be az első fiókját</string>
+    <string name="onboarding_restore_from_cloud">Visszaállítás a felhőalapú szinkronizálásból</string>
+    <string name="onboarding_restore_from_local">Helyi biztonsági mentés visszaállítása</string>
+    <string name="contributed_by">%s közreműködésével</string>
+    <string name="pref_sync_notification_summary">Értesítés a szinkronizálás állapotáról</string>
+    <string name="pref_debug_logging_summary">Írjon hibakeresési információt a rendszernaplóba</string>
+    <string name="plan_custom_recurrence_info">Előbb mentse el a sablont. A terv ekkor megnyílik egy naptáralkalmazásban, ahol beállíthatja az egyéni ismétlődést.</string>
+    <string name="menu_create_template_for_split">Új osztott sablon</string>
+    <string name="progress_validating_licence">Engedély érvényesítése</string>
+    <string name="licence_validation_error_expired">A licenc lejárt</string>
+    <string name="licence_validation_error_device_limit_exceeded">Az eszközkorlát túllépve. Kérjük, távolítsa el a licencet egy másik eszközről.</string>
+    <string name="button_validate">Érvényesítés</string>
+    <string name="licence_key">Licenckulcs</string>
+    <string name="licence_removal_information">Ha többé nincs szüksége a prémium funkciókra ezen a készüléken, törölheti a licenckulcsot. Ezzel felszabadul a kulcs, és aktiválható lesz még egy készüléken. A kulcs %d készüléken aktiválható. </string>
+    <string name="progress_removing_licence">Engedély eltávolítása</string>
+    <string name="licence_removal_success">A licenckulcs sikeresen felszabadítva erről az eszközről.</string>
+    <string name="professional_key">Szakmai kulcs</string>
+    <string name="n_months">%d hónap</string>
+    <string name="eu_vat_info">Az Európai Unió lakosai számára a feltüntetett árak nem tartalmazzák az áfát.
+</string>
+    <string name="valid_until">Eddig: %s</string>
+    <!-- %1$s date, %2$s price  -->
+    <string name="extend_until">%1$s-ig való meghosszabbítás %2$s esetében</string>
+    <string name="extended_upgrade_goodie_github">További %d hónap van biztosítva egyszer azoknak a felhasználóknak, akik már rendelkeznek a Kibővített Licenccel</string>
+    <string name="switch_to_yearly" tools:ignore="UnusedResources">Váltás éves előfizetésre</string>
+    <string name="switch_to_monthly" tools:ignore="UnusedResources">Váltson havi előfizetésre</string>
+    <string name="extend_validity">Érvényesség meghosszabbítása</string>
+    <string name="progress_dialog_fetching_data_from_sync_backend">Adatok betöltése távoli háttérrendszerről. Ez eltarthat egy darabig.</string>
+    <string name="donate_button_invoice">Számla</string>
+    <string name="auto_fill_account_from_aggregate_only">Csak ha összevont számláról van indítva.</string>
+    <string name="sync_auth_exception">Engedélyezés nem sikerült.</string>
+    <string name="sync_login_again">Jelentkezzen be újra.</string>
+    <plurals name="delete_success">
+        <item quantity="one">Egy tételt sikeresen töröltünk.</item>
+        <item quantity="other">%d tárgyat sikeresen töröltünk.</item>
+    </plurals>
+    <string name="feature_deprecated">Elavult</string>
+    <string name="pref_protection_device_lock_screen_title">Eszköz zárolási képernyője</string>
+    <string name="pref_warning_only_one_protection">Mielőtt használhatná a(z) %1$s általi védelmet, ki kell kapcsolnia a(z) %2$s általi védelmet.</string>
+    <string name="warning_device_lock_screen_not_set_up_1">Nincs beállítva biztonságos zárolási képernyő a készüléken.</string>
+    <string name="warning_device_lock_screen_not_set_up_2">A zárolási képernyő beállításához lépjen a %s menüpontra.</string>
+    <string name="menu_history_show_balance">Egyenleg mutatása</string>
+    <string name="menu_history_transfers">Tartalmazza az átutalásokat</string>
+    <string name="menu_history">Előzmények</string>
+    <!-- A label indicating the color for the sum of expenses -->
+    <string name="history_chart_out_label">Kiadás</string>
+    <!-- A label indicating the color for the sum of income -->
+    <string name="history_chart_in_label">Bevétel</string>
+    <string name="menu_history_totals">Összegek megjelenítése</string>
+    <string name="pref_home_currency_title">Hazai pénznem</string>
+    <string name="grand_total">Végösszeg</string>
+    <string name="menu_original_amount">Eredeti összeg</string>
+    <string name="menu_equivalent_amount">Egyenértékű összeg</string>
+    <string name="warning_split_transactions">A kiválasztott tranzakciók egyetlen osztott tranzakcióba csoportosulnak. A dátuminformációik elvesznek, azaz az átlaguk váltják fel.</string>
+    <string name="warning_ungroup_split_transactions">A megjelölt felosztott tranzakciók szétbontódnak, azaz az egyes részek rendes tranzakciókká válnak.</string>
+    <!-- This is the label for the action that breaks up a split transaction into its parts. -->
+    <string name="menu_ungroup_split_transaction">Felosztás szétbontása</string>
+    <string name="ungroup_split_transaction_success">A felosztott tranzakciót sikeresen szétbontottuk.</string>
+    <string name="split_transaction_one_success">A tranzakció sikeresen fel lett bontva.</string>
+    <string name="split_transaction_group_success">%1$d tranzakció sikeresen csoportosítva egyetlen osztott tranzakcióba.</string>
+    <string name="split_transaction_not_possible">Csak azok a tranzakciók csoportosíthatok egyetlen felosztott tranzakcióban, amelyeknek azonos a fiókja, kedvezményezettje és állapota.</string>
+    <string name="pref_transaction_time_summary">Engedélyezze a pontos tranzakciós idő beállítását.</string>
+    <string name="pref_value_date_summary">Engedélyezze az érték dátum beállítását a foglalási dátum mellett. A tranzakció időpontja rejtve lesz. Ez a beállítás nem vonatkozik a készpénzes számlákra.</string>
+    <!-- the date on which the transaction took place, aka transaction date, as opposed to value date -->
+    <string name="booking_date">Foglalás dátuma</string>
+    <!-- the date when the entry to an account is considered effective in accounting (https://en.wikipedia.org/wiki/Value_date) as opposed to booking date -->
+    <string name="value_date">Érték dátuma</string>
+    <string name="licence_expires_n_days">Professzionális kulcsa %d nap múlva lejár.</string>
+    <string name="licence_expires_tomorrow">A Professional key kulcsa holnap lejár.</string>
+    <string name="licence_expires_today">Az ön Professional kulcsa ma lejár.</string>
+    <string name="licence_expired_yesterday">Professzionális kulcsa tegnap lejárt.</string>
+    <string name="licence_has_expired_n_days">Professzionális kulcsa %d napja lejárt.</string>
+    <string name="gdpr_consent_button_no">Fizessen a reklámmentes verzióért</string>
+    <string name="sort_order">Rendezési sorrend</string>
+    <string name="navigation_drawer_accounts_title">Fiókok kezelése</string>
+    <string name="pref_sync_wifi_only_summary">Szinkronizálás csak Wi-Fi-n keresztül</string>
+    <string name="pref_sync_changes_immediately_summary">Írja azonnal a helyi módosításokat a háttérprogramba</string>
+    <string name="synchronization_postponed">A szinkronizálás elhalasztva.</string>
+    <!-- title of an entry on the Settings screen that shows information on how to contribute to the My Expenses Translations Project -->
+    <string name="pref_translation_title">Fordítás</string>
+    <!-- Short label for the amount input where user can set either saving goal or credit limit -->
+    <string name="goal_or_limit">Cél / Határ</string>
+    <string name="saving_goal">Cél mentése</string>
+    <string name="credit_limit">Hitelkeret</string>
+    <string name="clear_all_filters">Összes szűrő törlése</string>
+    <string name="menu_budget">Költségvetés</string>
+    <string name="dialog_title_edit_budget">Költségvetés szerkesztése</string>
+    <string name="budget_table_header_budgeted">Költségvetési</string>
+    <string name="budget_table_header_allocated">Kiosztott</string>
+    <string name="budget_table_header_spent">Elköltve</string>
+    <string name="budget_allocated_amount">Kijelölt összeg</string>
+    <string name="budget_exceeded_error_1_1">A költségvetés %s kivételével más kategóriákhoz került kiosztásra.</string>
+    <string name="budget_exceeded_error_1_2">Minden költségvetése más kategóriákhoz került kiosztásra.</string>
+    <string name="budget_exceeded_error_2">Növelje a költségvetés összegét, vagy vegyen el pénzt más kategóriáktól.</string>
+    <string name="budget_under_allocated_error">%s már hozzá van rendelve kategóriákhoz. Hacsak nem távolít el onnan pénzt, legalább ezt az összeget be kell osztania.
+</string>
+    <string name="sub_budget_exceeded_error_1_1">A fő kategóriához rendelt összeg %s kivételével más alkategóriákhoz került kiosztásra.</string>
+    <string name="sub_budget_exceeded_error_1_2">A főkategóriához rendelt minden összeg más alkategóriákhoz lett utalva.</string>
+    <string name="sub_budget_exceeded_error_2">Növelje a főkategóriához rendelt összeget, vagy vegyen el pénzt más alkategóriáktól.</string>
+    <string name="sub_budget_under_allocated_error">%s már kiosztásra kerültek alkategóriákhoz. Hacsak nem távolít el ezektől pénzt, akkor legalább azt az összeget a fő kategóriához kell rendelnie.</string>
+    <!-- Description for button that allows to clear the selected method -->
+    <string name="content_description_clear_method">Módszer törlése</string>
+    <!-- Description for button that allows to clear the selected category -->
+    <string name="content_description_clear_category">Kategória törlése</string>
+    <string name="currency_code">Kód</string>
+    <string name="dialog_title_new_currency">Új pénznem </string>
+    <string name="currency_code_already_definded">A pénznemkód már meg van határozva.</string>
+    <string name="currency_still_used">Pénznem használatban, nem törölhető.</string>
+    <string name="unmapped">Nem társított</string>
+    <!-- In the filters for categories, payees and methods, there is a special "Unmapped" item allowing
+    to search for transactions without category, payee or method. The UI allows selection of multiple items,
+    but we warn the user if he includes this special item in the selection.   -->
+    <string name="unmapped_filter_only_single">A \"nem társított\" szűrő nem szerepelhet többszörös kijelölésben</string>
+    <string name="pref_security_export_passphrase_title">Biztonsági mentések jelszava</string>
+    <string name="pref_security_export_passphrase_summary">A biztonsági másolatokat ezzel a jelszóval titkosítják</string>
+    <string name="backup_is_encrypted">A biztonsági fájl titkosított. A titkosítás feloldásához meg kell adnia a jelszavát.</string>
+    <string name="backup_wrong_password">A biztonsági mentés egy más jelszóval van titkosítva.</string>
+    <string name="passphrase_for_synchronization">Adjon meg egy jelszót, ha titkosítani szeretné a szinkronizációs adatokat ebben a háttérprogramban.</string>
+    <string name="sync_backend_is_encrypted">A távoli háttérrendszer titkosított. Meg kell adnia egy jelszót.</string>
+    <string name="sync_backend_wrong_passphrase">Úgy tűnik a távoli háttérrendszer más jelszóval van titkosítva.</string>
+    <string name="sync_backend_is_not_encrypted">A távoli háttérrendszer nem titkosított.</string>
+    <string name="warning_backup_protected">Az archívumot a jelszava fogja védi.</string>
+    <string name="input_label_passphrase">Jelszó</string>
+    <string name="button_label_no_encryption">Titkosítás nélkül</string>
+    <!-- this resource is used to join a series of alternatives between which user can choose, like "A or B or C" -->
+    <string name="joining_or">vagy</string>
+    <!-- Action of closing an account. A closed account does not allow any modifications on its data. -->
+    <string name="menu_close">Bezár</string>
+    <!-- Action of re-opening an account that had previously been closed. A closed account does not allow any modifications on its data. -->
+    <string name="menu_reopen">Újranyitás</string>
+    <!-- Menu entry for opening a list of all hidden accounts. -->
+    <string name="menu_hidden_accounts">Rejtett fiókok</string>
+    <!-- Content description for icon that indicates that an account has been closed. A closed account does not allow any modifications on its data. -->
+    <string name="content_description_closed">Zárva</string>
+    <string name="warning_synced_account_cannot_be_closed">A szinkronizációs háttérprogramhoz kapcsolt fiókot nem lehet bezárni</string>
+    <string name="translated_by">A fordítást készítette</string>
+    <string name="warning_no_account">Legalább egy számlának láthatónak és nyitottnak kell lennie új tranzakciók létrehozásához.</string>
+    <string name="content_description_dates_are_linked">A foglalás és az érték dátuma együtt van frissítve</string>
+    <string name="content_description_dates_are_not_linked">A foglalási dátum és az érték dátuma nem frissül együtt</string>
+    <string name="roadmap_vote">Ütemterv szavazás</string>
+    <string name="warning_account_for_transaction_is_closed">A kiválasztott tranzakciók közül legalább egy nem szerkeszthető:</string>
+    <string name="object_sealed">Az objektum egy lezárt számlára utal.</string>
+    <string name="content_description_download_exchange_rate">Árfolyam letöltése</string>
+    <string name="exchange_rate_not_supported">A konfigurált árfolyamszolgáltató nem biztosítja a(z) %1$s : %2$s árfolyamot. Megpróbálhat másikat kiválasztani a beállításokban.</string>
+    <string name="pref_category_exchange_rates">Átváltási árfolyamok</string>
+    <string name="pref_exchange_rate_provider_summary">Válasszon szolgáltatót az árfolyamok letöltéséhez</string>
+    <string name="pref_exchange_rate_provider_title">Árfolyamszolgáltató</string>
+    <string name="pref_exchange_rates_api_key_summary">Kérjük, regisztráljon egy ingyenes fiókot az %s webhelyen, és adja meg az alkalmazásazonosítóját</string>
+    <string name="pref_plan_executor_time_title">Tervező értesítési ideje</string>
+    <string name="synchronization_select_folder_dialog_title">Válasszon egy meglévő mappát vagy készítsen újat</string>
+    <!-- This message is shwon when we highlight the income / expense toogle, to make user aware of this feature  -->
+    <string name="discover_feature_expense_income_switch">Ezzel a váltógombbal rögzítheti a jövedelmet.</string>
+    <string name="menu_create_budget">Új költségvetés</string>
+    <string name="budget_onetime">Egyszeri</string>
+    <string name="no_budgets">Határozza meg első költségvetését a + gombra kattintva.</string>
+    <string name="budget_date_end_after_start">A költségvetés lejárati dátuma a kezdési dátum után kell legyen.</string>
+    <string name="menu_budget_allocated_only">Csak hozzárendeléses kategóriák mutatása</string>
+    <string name="budget_filter_all_categories">Minden kategória</string>
+    <string name="budget_filter_all_parties">Minden fél</string>
+    <string name="budget_filter_all_methods">Minden módszer</string>
+    <string name="budget_filter_all_states">Minden állapot</string>
+    <string name="budget_filter_all_tags">Minden címke</string>
+    <string name="budget_filter_all_accounts">Minden fiók</string>
+    <string name="dialog_title_warning_delete_budget">Törli a költségvetést?</string>
+    <string name="warning_delete_budget">A(z) \"%1$s\" költségvetés törlődik.</string>
+    <string name="menu_edit_budget">Költségvetés szerkesztése</string>
+    <string name="onboarding_privacy_title">Az adatai az ön kezében maradnak</string>
+    <string name="onboarding_privacy_intro">Az ön pénzügyi adatai nem kerülnek elküldésre, sem általunk, sem harmadik fél által üzemeltetett szerverre.</string>
+    <string name="app_restart_required">Az új konfiguráció érvénybe léptetéséhez újra kell indítani az alkalmazást.</string>
+    <!-- Title of the submenu for changing the category, payer, payment method of multiple transactions. The entries of the submenu read "Category, "Payer", "Payment method" -->
+    <string name="menu_remap">Újratársítás</string>
+    <string name="dialog_title_confirm_remap">(%s) megfeleltetés módosítása?</string>
+    <string name="remap_category">Az összes kiválasztott tranzakció a(z) %s kategóriához lesz hozzárendelve.</string>
+    <string name="remap_payee">Minden megjelölt tranzakció ide lesz társítva: kedvezményezett/fizető %s.</string>
+    <string name="remap_method">Az összes kiválasztott tranzakció a(z) %s módszerhez lesz hozzárendelve.</string>
+    <string name="remap_account">Minden megjelölt tranzakció %s fiókhoz lesz társítva.</string>
+    <string name="remapping_result">A megjelölt tranzakciókat újratársítottuk.</string>
+    <string name="clone_and_remap_result">A megjelölt tranzakciókat klónoztuk és újratársítottuk.</string>
+    <!-- If user wants to remap multiple transactions to a new account or payment method, there might be no applicable item, e.g. because a transfer cannot me mapped to its transfer account, or
+        because no payment method is configured for all of the given account types.-->
+    <string name="remap_empty_list">Nem található olyan tétel, ami társítható az összes megjelölt tranzakcióhoz.</string>
+    <!-- The label for the button, where user confirms that he wants to clone the selected transactions and then remap them. -->
+    <string name="button_label_clone_and_remap">Klónozás és újratervezés</string>
+    <!-- The summary of a preference toggle. If switched on cloned transactions have the date set to the current date -->
+    <string name="pref_clone_with_current_date_summary_on">A klónozott tranzakciók aktuális dátummal rendelkeznek</string>
+    <!-- The summary of a preference toggle. If switched off cloned transactions keep the original date -->
+    <string name="pref_clone_with_current_date_summary_off">A klónozott tranzakciók megtartják az eredeti dátumot.</string>
+    <string name="tags_create_or_select">Címkék létrehozása vagy kiválasztása</string>
+    <string name="pref_manage_tags_summary">Adjon hozzá, módosítson, töröljön címkéket.</string>
+    <string name="dialog_title_warning_delete_tag">Törli a címkét?</string>
+    <string name="menu_edit_tag">Címke szerkesztése</string>
+    <!-- This appears in menu and on buttons and represent the action "to tag" as put a tag on a transaction -->
+    <string name="menu_tag">Címke</string>
+    <!-- %s will be replaced with the labels of all tags that user has selected. -->
+    <string name="dialog_multi_tag">Az összes kiválasztott tranzakció %s címkével lesz ellátva.</string>
+    <string name="dialog_multi_tag_clear">Az összes címke eltávolításra kerül a kiválasztott tranzakciókból.</string>
+    <plurals name="warning_delete_tag">
+        <item quantity="one">A(z) %1$s címke egy tranzakcióhoz van hozzárendelve. Kerüljön törlésre?</item>
+        <item quantity="other">A(z) %1$s címke %2$d tranzakcióhoz van hozzárendelve. Kerüljön törlésre?</item>
+    </plurals>
+    <string name="dialog_multi_tag_append">Új címkék hozzáadása a meglévő címkékhez</string>
+    <string name="dialog_multi_tag_replace">Cserélje ki a meglévő címkéket újakkal</string>
+    <string name="new_tag_hint">Írjon be új címkét</string>
+    <string name="language_download_requested">A(z) %s nyelvi fordítások a Play Áruházból vannak igényelve</string>
+    <!-- Title for a preference that allows to decide how the time will be set for a new instance of a recurring transaction -->
+    <string name="pref_planner_manual_time_title">A manuálisan alkalmazott ütemezett tranzakció ideje</string>
+    <!-- Option for a preference that allows to decide how the time will be set for a new instance of a recurring transaction -->
+    <string name="pref_planner_manual_time_noon">du. 12 (dél)</string>
+    <!-- Option for a preference that allows to decide how the time will be set for a new instance of a recurring transaction (current time at moment of application) -->
+    <string name="pref_planner_manual_time_current">Alkalmazás ideje</string>
+    <!-- Title in Settings screen, and title of dynamically loaded feature module -->
+    <string name="title_scan_receipt_feature">Nyugta beolvasása</string>
+    <string name="feature_download_requested">A %s funkciót kéri a Play Store.</string>
+    <string name="feature_downloaded">%s funkció telepítve lett.</string>
+    <!-- If this mode is active, the action button will open the camera for scanning a receipt  -->
+    <string name="menu_scan_mode">Beolvasási mód</string>
+    <!-- Button that triggers the scan operation -->
+    <string name="button_scan">Szkennelés</string>
+    <string name="pref_ocr_total_indicators_title">Végösszeg mutatók</string>
+    <string name="pref_ocr_total_indicators_summary">Karakterláncok listája, amely azonosítja a nyugta összértékét. Tegye mindegyik értéket egy új sorba. Hagyja üresen az alapértelmezett érték visszaállításához.</string>
+    <string name="pref_ocr_date_formats_title">Dátumformátumok</string>
+    <string name="pref_ocr_time_formats_title">Időformátumok</string>
+    <!-- Title for a preference that allows user to decide if all transactions of the current day should be considered as past (future begins at end of day), or if the exact current time divides between past and future  -->
+    <string name="pref_criterion_futur_title">A jövőbeli tranzakciók kritériuma</string>
+    <!-- Option for a preference that allows to decide that all transactions until end of day are considered past transactions -->
+    <string name="pref_criterion_future_end_of_day">Napzárás</string>
+    <!-- Option for a preference that allows to decide that only transactions before current time are considered past transactions -->
+    <string name="pref_criterion_future_current">Aktuális idő</string>
+    <!-- Title of a section on the Settings screen where each entry corresponds to a subsection dedicated to one feature (functionality)  -->
+    <string name="pref_category_title_features">Features</string>
+    <!-- After text recognition has been run on an image, if multiple strings are found that can be interpreted as date, amount or payee, a dialogue is shown allowing to select between these "candidates". This message is the title of this dialogue.  -->
+    <string name="scan_result_multiple_candidates_dialog_title">Több jelölt is található. Válasszon:</string>
+    <string name="scan_result_no_amount">Nem található összeg</string>
+    <string name="scan_result_no_date">Nem található dátum</string>
+    <string name="scan_result_no_payee">Nincs kedvezményezett</string>
+    <string name="pref_feature_uninstall_title">Kérje a funkciók és a nyelvek eltávolítását</string>
+    <string name="pref_feature_uninstall_summary">A Play Store végül megpróbálja eltávolítani ezeket a modulokat a háttérből.</string>
+    <!-- Toast message shown if user clicks on Upgrade button before having selected a licence -->
+    <string name="select_package">Válasszon egy licenccsomagot.</string>
+    <!-- This message is shwon when we highlight the floating action button and educate user about the menu that shows upon long press (tap and hold)  -->
+    <string name="discover_feature_fab_long_press">Érintse meg és tartsa lenyomva a lebegő művelet gombot az űrlap közvetlen megnyitásához az átutalásokhoz, osztott tranzakciókhoz vagy jövedelemhez.</string>
+    <!-- Label for a slider control that allows to configure a plan to be executed (added to the ledger) the give number of days in advance -->
+    <string name="advance_exexcution_in_days">Előzetes végrehajtás (napokban)</string>
+    <string name="warning_balance_account_delete">Ha folytatja, a fiók minden érvényesített tranzakcióját töröljük az adatbázisból, és nem lehet majd visszaállítani őket.</string>
+    <!-- When user opens a template from the transaction form, existing data is discarded. This message appears in a dialgoue to confirm the action -->
+    <string name="confirmation_load_template_discard_data">A meglévő űrlapadatok elvetésre kerülnek.</string>
+    <string name="pref_clone_with_current_date_title">Klónozott tranzakció dátuma</string>
+    <string name="template_default_action_without_amount_hint">Az összeg nélküli sablont el kell menteni az alapértelmezett \"Szerkesztés\" művelettel</string>
+    <string name="plan_automatic_without_amount_hint">Az összeg nélküli terveket ne mentse el automatikus végrehajtással</string>
+    <string name="content_description_edit_plan">Terv szerkesztése a naptár alkalmazásban</string>
+    <string name="menu_save_and_new_content_description">Mentse el az adatokat, hagyja nyitva az űrlapot, hogy új tranzakciót készíthessen ugyanazokkal az adatokkal.</string>
+    <!-- Title of a preference where user can select between Ml Kit and Tesseract as Engine for Optical character recognition -->
+    <string name="pref_ocr_engine_title">Motor a szövegfelismeréshez</string>
+    <!-- Title of a preference where user can select language for text recognition with Tesseract -->
+    <string name="pref_tesseract_language_title">A Tesseract nyelve</string>
+    <!-- %s is replaced with language -->
+    <string name="tesseract_download_confirmation">Szeretné letölteni a(z) %s szövegfelismerési adatait?</string>
+    <!-- %s is replaced with language -->
+    <string name="download_completed">A (%s) letöltés befejeződött.</string>
+    <!-- %s is replaced with information on the engine or application used for running text recognition -->
+    <string name="ocr_recognition_info">Szövegfelismerés futtatása %s segítségével</string>
+    <string name="ocr_download_info">A szövegfelismerési képességet egy külső alkalmazás biztosítja.</string>
+    <!-- %s is replaced with the title of the preference for setting a passphrase for backups (pref_security_export_passphrase_title) -->
+    <string name="warning_unencrypted_backup">Ezen a készüléken nem lehet illetéktelenül hozzáférni adataihoz, de a biztonsági mentések titkosítás nélkül készülnek, hacsak nincs beállítva %s.</string>
+    <!-- Title of a preference switch that allows to configure display of group header. If switched on sums for income/expense/transfer are shown -->
+    <string name="pref_group_header_show_details_summary">Részletösszegek mutatása a csoport fejlécében</string>
+    <!-- Title of a menu item and a dialogue that allow to adjust the current balance. User can enter the new balance, and transaction form is opened with the amount prefiled to the difference between old and new balance  -->
+    <string name="new_balance">Új egyenleg</string>
+    <string name="title_webui">Webes felhasználói kezelőfelület</string>
+    <string name="single_feature_info">Másik lehetőségként korlátlan hozzáférést vásárolhat csak ehhez a funkcióhoz.</string>
+    <!-- This refers to a plan that recurs every last day of the month. It is shown next to a checkbox allowing user to select this type of recurrence. -->
+    <string name="recurrence_last_day_of_month">Utolsó nap</string>
+    <string name="warning_link_transfer">A két megjelölt tranzakció átutalásként lesz linkelve. A kedvezményezett/fizető és a kategória információkat elvetjük.</string>
+    <!-- This is the title of an entry on the configuration screen for the account widget. It allows to decide which number should be displayed for each account: the current balance or the total (which included future transactions) -->
+    <string name="account_widget_configuration_sum">A kijelzett összeg típusa</string>
+    <string name="account_widget_configuration_sum_total">Tartalmazza a jövőbeli tranzakciókat</string>
+    <!-- Title of dialogue that allows to configure account widget -->
+    <string name="account_widget_configuration">Fiók widget beállítása</string>
+    <!-- When user selects duplicate parties to be merged, he sees this prompt asking him to select which name should be selected for the merged party -->
+    <string name="merge_parties_select">Válassza ki az egyesített fél nevét</string>
+    <!-- This is the label for a field for accounts. Active tags are automatically added to new transactions when an account is selected. -->
+    <string name="active_tags">Aktív cimkék</string>
+    <string name="new_version">Új verzió</string>
+    <string name="pref_news_title">Hírek</string>
+    <string name="debt_managment">Adósságkezelés</string>
+    <string name="ui_refinement">A felhasználói felület finomítása</string>
+    <string name="bug_fixes" tools:ignore="UnusedResources">Hibajavítások</string>
+    <string name="dialog_title_purge_backups">Régi biztonsági mentések törlése</string>
+    <string name="menu_reconfigure">Újrakonfigurálás</string>
+    <string name="add_shortcut">Indító hozzáadása</string>
+    <string name="dialog_contrib_trial_info">Jelenlegi licencállapota (%1$s) lehetővé teszi az %2$s kipróbálását %3$d napig (%4$s-ig).</string>
+    <string name="one_time_payment">Egyszeri fizetés</string>
+    <string name="dialog_contrib_trial_info_play">Ez az ingyenes próbaverzió soha nem vált át semmilyen típusú előfizetésre.</string>
+    <string name="dialog_contrib_subscription_info_play">Ez az előfizetés azonnal hatályba lép, havonta vagy évente kerül számlázásra, és bármikor lemondható.</string>
+    <string name="stability_improvements" tools:ignore="UnusedResources">Stabilitási fejlesztések</string>
+    <string name="notifications_permission_required_webui">Az értesítések küldésére vonatkozó engedély megadásával szabályozhatja a webkiszolgáló állapotát.</string>
+    <string name="auto_fill_focus">Fókusz beállítása a kedvezményezettre</string>
+    <string name="warning_plan_instance_delete">A kiválasztott dátumra létrehozott tranzakció törlődik.</string>
+    <string name="performance_enhancement" tools:ignore="UnusedResources">Teljesítménynövelés</string>
+    <string name="debt_owes_me">%s tartozik nekem</string>
+    <string name="debt_I_owe">Tartozom %s</string>
+    <string name="warning_party_delete_debt">A párt törlésekor a hozzá meghatározott tartozások is törlődnek.</string>
+    <string name="title_activity_debt_overview">Adósság áttekintése</string>
+    <string name="cb_label_merge_accounts">Fiókok egyesítése</string>
+    <string name="purge_backups">A következő régi biztonsági mentési fájlok törlődnek:</string>
+    <string name="pref_debug_logging_share_summary">Naplófájlok megosztása</string>
+    <string name="budget_table_header_rollover">Átütemezés</string>
+    <string name="notifications_permission_required_sync">Az értesítésküldési engedély megadásával nyomon követheti a szinkronizálási műveletek előrehaladását.</string>
+    <string name="notifications_permission_required_auto_backup">Az értesítések küldésére vonatkozó engedély megadásával tájékoztatást kap az automatikus biztonsági mentésekről.</string>
+    <string name="debt_installment_pay">%srészletet fizetek.</string>
+    <string name="debt_paid_off_other">%sadósságát kifizetik.</string>
+    <string name="debt_paid_off_self">Az adósságom ki van fizetve.</string>
+    <string name="debt_balance_i_owe">Most tartozom %s.</string>
+    <string name="optimize_image_file_size">Optimalizálja a képfájl méretét</string>
+    <string name="object_sealed_debt">Az objektum egy lezárt adósságra utal.</string>
+    <string name="debts">Adósságok</string>
+    <string name="maximum_size">Maximális méret</string>
+    <string name="pref_acra_user_email">A felhasználói e-mail-címet bele kell foglalni a hibajelentésbe</string>
+    <string name="pref_purge_backup_require_confirmation_summary">Megerősítő üzenet megjelenítése a fájlok törlése előtt</string>
+    <string name="crash_reports_user_info">{app_name} automatikusan jelentést küld az alkalmazások összeomlásáról a fejlesztőknek, ami lehetővé teszi számukra a problémák gyorsabb kijavítását.</string>
+    <string name="debt">Adósság</string>
+    <plurals name="import_categories_icons_updated">
+        <item quantity="one">Az egyik kategóriát ikonnal frissítették.</item>
+        <item quantity="other">%1$d kategóriákat ikonokkal frissítettük.</item>
+    </plurals>
+    <string name="rollover_edit_invalid">A kategóriához rendelt görgetés és az alkategóriákhoz rendelt görgetések összege nem haladhatja meg a fennmaradó összeget.</string>
+    <string name="notifications_channel_required">Kérjük, engedélyezze az %s csatornát.</string>
+    <string name="redesign">Újratervezés</string>
+    <string name="encrypt_database">Adatbázis titkosítása</string>
+    <string name="select_all_list_too_large">Az %s parancs nem érhető el, mert a lista csak részben töltődik be. Kérjük, használja a Keresés funkciót a lista méretének csökkentése érdekében.</string>
+    <string name="search_account">Fiók keresése</string>
+    <string name="budget_table_header_overspent">Túlköltekezés</string>
+    <string name="pref_category_title_crash_reports">Baleseti jelentések</string>
+    <string name="pref_acra_user_email_summary">Kérjük, adja meg e-mail címét, ha szeretne segíteni a hibakeresésben, és lehetővé teszi, hogy kapcsolatba léphessünk Önnel.</string>
+    <string name="menu_new_debt">Új adósság</string>
+    <string name="setup_completed">Beállítás sikerült.</string>
+    <string name="menu_parent_category_selection">Válassza ki a szülőkategóriát rövid érintéssel</string>
+    <string name="pref_purge_backup_keep_title">A megtartandó legutóbbi biztonsági mentési fájlok maximális száma</string>
+    <string name="pref_csv_export_split_categories_summary">Használjon külön oszlopokat a kategóriahierarchia minden szintjéhez</string>
+    <string name="budget_only_current_period">Csak az %s esetén van beállítva</string>
+    <string name="notifications_permission_required_planner"><i>{app_name} engedélyre van szüksége</i> ahhoz, hogy értesítéseket küldhessen Önnek a jövőbeli tranzakciók feladásakor.</string>
+    <string name="debt_installment_receive">%s részletet kapok.</string>
+    <string name="debt_borrow_additional">Kölcsönkérek %s.</string>
+    <plurals name="debt_mapped_transactions">
+        <item quantity="one">Az adósság %1$s %2$d leképezett tranzakcióval rendelkezik.</item>
+        <item quantity="other">Az adósság %1$s %2$d leképezett tranzakcióval rendelkezik.</item>
+    </plurals>
+    <string name="dialog_contrib_usage_limit_with_dialog">Az aktuális licencállapottal (%1$s) ez a párbeszédpanel minden használatkor megjelenik.</string>
+    <string name="budget_deleted">A költségvetést törölték</string>
+    <string name="pref_enable_acra">Összeomlási jelentések automatikus küldésének engedélyezése</string>
+    <string name="backup_save_to_sync_backend">Mentés ide: %s</string>
+    <plurals name="purge_backup_failure">
+        <item quantity="one">Egy régi biztonsági mentési fájlt nem lehetett törölni.</item>
+        <item quantity="other">%d régi biztonsági mentési fájlokat nem lehetett törölni.</item>
+    </plurals>
+    <string name="pref_csv_export_split_date_time_summary">Használjon külön oszlopokat a dátumhoz és az időhöz</string>
+    <string name="webui_warning_move_transaction">A tranzakció átkerül a(z) {account} fiókba.</string>
+    <string name="pref_mlkit_script_title">Parancsfájl az MlKit-hez</string>
+    <string name="content_description_attachment">Melléklet</string>
+    <string name="dialog_confirm_rollover_delete">Az erre az időszakra vonatkozó összes átgörgetési összeg törlődik.</string>
+    <string name="encrypt_database_info">Az adatbázis olyan jelszóval lesz titkosítva, amely nem nyerhető ki erről az eszközről. Következésképpen az eszköz biztonsági mentési szolgáltatása nem készít biztonsági másolatot.</string>
+    <string name="database_is_encrypted">Az adatbázis titkosítva van.</string>
+    <string name="contrib_feature_category_tree_label">Kategóriafa</string>
+    <string name="content_description_remove_icon">Ikon eltávolítása</string>
+    <string name="budget_widget_configuration">Költségkeret kiválasztása</string>
+    <string name="request_for_invoice">Számla kérése</string>
+    <string name="github_sponsors">A licenckulcsokat a &lt;a href=%s&gt;Github-szponzorok&lt;/a&gt; is megkapják.</string>
+    <string name="pref_csv_export_split_amount_summary">Használjon külön oszlopokat a bevételekhez és a kiadásokhoz</string>
+    <string name="icons_for_categories">Kategóriák ikonjai</string>
+    <string name="debt_lend_additional">Kölcsönadok %s.</string>
+    <string name="debt_balance_they_owe">%1$s most tartozik %2$s.</string>
+    <string name="pref_backup_file_prefix_title">Fájl előtag</string>
+    <plurals name="purge_backup_success">
+        <item quantity="one">Egy régi biztonságimásolat-fájl törölve lett.</item>
+        <item quantity="other">%d régi biztonsági mentési fájl törlődött.</item>
+    </plurals>
+    <string name="warning_delete_default_transfer_category">Az %s kategória alapértelmezett átviteli kategóriaként van beállítva, ezért nem szabad törölni.</string>
+    <string name="warning_unlink_transfer">A kiválasztott átutalás leválasztásra kerül: Mindkét számlán normál tranzakciók váltják fel.</string>
+    <string name="image_optimize_quality_summary">A 0 minőség a legkisebb méret tömörítését jelenti. A 100 tömörítést jelent a maximális vizuális minőség érdekében.</string>
+    <string name="pref_copy_attachments_title">Mellékletek másolása az alkalmazás mappájába</string>
+    <string name="contact_us">Kapcsolat</string>
+    <string name="pref_transaction_amount_color_source_title">Az összegek színei</string>
+    <string name="remap_date">Az összes kiválasztott tranzakció dátuma %slesz.</string>
+    <string name="merge_categories_dialog_title">Kategóriák egyesítése</string>
+    <string name="merge_categories_prompt">Válassza ki a megtartani kívánt kategóriát</string>
+    <string name="merge_parties_strategy_delete">Az ismétlődések törlődnek.</string>
+    <string name="show_duplicates">Ismétlődések megjelenítése</string>
+    <string name="pref_copy_attachments_summary_on">A fájlok az alkalmazás mappájába másolódnak.</string>
+    <string name="pref_copy_attachments_summary_off">A fájlok nem másolódnak, csak a hivatkozás kerül tárolásra.</string>
+    <string name="subcategories_merged_recursively">Ha az egyesített kategóriák bármelyike rendelkezik ugyanazzal a címkével rendelkező alkategóriákkal, akkor először ezeket egyesíti a rendszer, rekurzív módon.</string>
+    <string name="pref_csv_export_category_separator_summary">A kategóriahierarchia szintjei közötti elválasztó</string>
+    <string name="template_shortcut">Sablon parancsikonja</string>
+    <string name="select_template">Válasszon sablont</string>
+    <string name="orphaned_transaction_info">Egy tranzakció kapcsolódik a tervhez erre a dátumra, de ezen a napon nem létezik eseménypéldány.</string>
+    <string name="button_relink_keep_date">Újracsatolás, de a dátum megtartása</string>
+    <string name="button_relink_update_date">Újracsatolás és frissítés dátuma</string>
+    <string name="read_from_data">Adatokból olvasni</string>
+    <string name="merge_parties_strategy_group">A másolatok eltartottakként vannak csoportosítva.</string>
+    <string name="remove_from_group">Eltávolítás a csoportból</string>
+    <string name="attachments">Mellékletek</string>
+    <string name="default_transfer_category">Alapértelmezett átviteli kategória</string>
+    <string name="pref_sync_now_all_summary">%s szinkronizálja az ugyanahhoz a háttérhez tartozó összes fiókot</string>
+    <string name="warning_transform_to_transfer">A kiválasztott tranzakciót a %1$s -ről a %2$s-re történő átutalás váltja fel.</string>
+    <string name="roadmap_intro">Megkezdődött a szavazás a 2024-es ütemtervről! Szavazzon az Ön számára legfontosabb funkciókra és fejlesztésekre.</string>
+    <string name="menu_unlink_transfer">Az átvitel leválasztása</string>
+    <string name="pref_unmapped_transaction_as_transfer_summary_off">ráfordításként/bevételként számolják el</string>
+    <string name="pref_unmapped_transaction_as_transfer_summary_on">átutalásnak számítanak</string>
+    <string name="widget_title_budget">Saját költségkeret</string>
+    <string name="pref_unmapped_transaction_as_transfer_title">Nem leképezett tranzakciók</string>
+    <string name="menu_aggregate_neutral_categories">Összesített semleges kategóriák</string>
+    <string name="menu_transform_to_transfer">Konvertálás átvitelre</string>
+    <string name="orphaned_transaction_relink">A tranzakció újrakapcsolható az eseménypéldányhoz a %s.</string>
+    <string name="orphaned_transaction_align_date">Opcionálisan a tranzakcióval tárolt dátum is igazítható a példány dátumához.</string>
+    <string name="pref_attachment_mime_types_title">Mellékletekhez engedélyezett MIME-típusok</string>
+    <string name="archive">Archívum</string>
+    <string name="quick_search">Gyors keresés</string>
+    <string name="complex_search">Komplex keresés</string>
+    <string name="balance_sheet">Mérleg</string>
+    <string name="balance_sheet_section_assets">Eszközök</string>
+    <string name="balance_sheet_section_liabilities">Kötelezettségek</string>
+    <string name="balance_sheet_net_worth">Nettó vagyon</string>
+    <string name="price_history">Ártörténet</string>
+</resources>

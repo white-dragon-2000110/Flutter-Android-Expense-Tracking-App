@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  This file is part of My Expenses.
+  My Expenses is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+  
+  My Expenses is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+  
+  You should have received a copy of the GNU General Public License
+  along with My Expenses.  If not, see <http://www.gnu.org/licenses/>.
+ --><resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="account">Λογαριασμός</string>
+    <!-- Label in form for payment method, where user checks for which account types the method is applicable -->
+    <string name="account_types">Τύποι λογαριασμού</string>
+    <string name="account_type_asset">Λογαριασμός Παγίων, αξία περιουσίας</string>
+    <string name="account_type_bank">Τραπεζικός λογαριασμός</string>
+    <string name="account_type_cash">Τρεχούμενος λογαριασμός</string>
+    <string name="account_type_ccard">Πιστωτική κάρτα</string>
+    <string name="account_type_liability">Λογαριασμός παθητικού</string>
+    <string name="already_defined">%1$s ήδη οριστεί</string>
+    <string name="amount">Ποσό</string>
+    <string name="app_name">Έξοδα μου</string>
+    <string name="backup_success">Βάση δεδομένων και προτιμήσεις εγγεγραμένα με επιτυχία να sdcard (%1$s).</string>
+    <string name="category">Κατηγορία</string>
+    <string name="contrib_feature_ad_free_label">Χωρίς διαφημίσεις</string>
+    <string name="contrib_feature_accounts_unlimited_label">Απεριόριστος αριθμός λογαριασμών</string>
+    <string name="contrib_feature_attach_picture_label">Επισυνάψτε εικόνα στην συναλλαγή</string>
+    <string name="contrib_feature_distribution_label">Γράφημα πίτας (Κατανομή ανά κατηγορία)</string>
+    <string name="contrib_feature_plans_unlimited_label">Απεριόριστος αριθμός σχεδίων</string>
+    <string name="contrib_feature_print_label">Εξαγάγετε τη λίστα συναλλαγών σε PDF</string>
+    <string name="contrib_feature_csv_import_label">Εισαγωγή CSV</string>
+    <string name="contrib_feature_split_template_label">Απεριόριστος αριθμός προτύπων διαίρεσης</string>
+    <string name="contrib_feature_pro_support_label"><b>Υποστήριξη ηλεκτρονικού ταχυδρομείου</b> με εγγυημένη απόκριση εντός 2 εργάσιμων ημερών</string>
+    <string name="contrib_feature_roadmap_voting_label">Δικαίωμα ψήφου για τον <b>χάρτη πορείας</b></string>
+    <string name="contrib_feature_history_label">Γράφημα ιστορικού</string>
+    <string name="licence_status_free">Ελεύθερο</string>
+    <string name="contrib_key">Contrib κλειδί</string>
+    <string name="extended_key">Κλειδί Εκτεταμένης λειτουργίας</string>
+    <!-- Placeholder: 1 will be replace with either My Expenses Contrib Key or My Expenses Extended Key -->
+    <string name="contrib_key_requires">Απαιτεί το %1$s.</string>
+    <string name="currency">Νόμισμα</string>
+    <string name="current_balance">Τρέχον υπόλοιπο</string>
+    <string name="date">Ημερομηνία</string>
+    <string name="date_format">Μορφή ημερομηνίας</string>
+    <string name="date_format_illegal">Μορφή ημερομηνίας παράνομη</string>
+    <string name="number_format_illegal">Λανθασμένη μορφή αριθμού</string>
+    <string name="decimal_separator">Διαχωριστικό δεκαδικών</string>
+    <string name="default_account_name">Βιβλίο προϋπολογισμού</string>
+    <string name="description">περιγραφή</string>
+    <string name="dialog_balance_delete">Διαγραφή διακανονισμένων συναλλαγών</string>
+    <string name="dialog_confirm_discard_changes">Απόρριψη αλλαγών;</string>
+    <string name="dialog_command_disabled_balance">Δεν υπάρχουν εκκαθαρισμένες συναλλαγές που πρέπει να διακανονιστούν.</string>
+    <string name="dialog_command_disabled_insert_transfer">Οι συναλλαγές μεταφοράς απαιτούν ένα δεύτερο λογαριασμό.</string>
+    <string name="dialog_contrib_reminder_remove_limitation">Αφαιρέστε αυτόν τον περιορισμό και αποκτήστε πρόσβαση σε περισσότερες δυνατότητες αναβαθμίζοντας το <i>{app_name}</i>.</string>
+    <string name="dialog_contrib_text_1"><i>{app_name}</i> είναι ανοικτού κώδικα.</string>
+    <string name="dialog_contrib_text_2">Παρακαλώ συνεισφέρετε αναβαθμίζοντας το <i>{app_name}</i> και αποκτήσετε απεριόριστη πρόσβαση στις παρακάτω δυνατότητες:</string>
+    <string name="dialog_contrib_usage_limit_accounts" tools:ignore="PluralsCandidate">Η άδεια που κατέχετε (%2$s) σας επιτρέπει να δημιουργήσετε %1$d λογαριασμούς.</string>
+    <string name="dialog_contrib_usage_limit_plans" tools:ignore="PluralsCandidate">Η άδεια που κατέχετε (%2$s) σας επιτρέπει να δημιουργήσετε %1$d πλάνα.</string>
+    <string name="dialog_contrib_usage_limit_split_templates">Η τρέχουσα άδεια χρήσης σας (%1$s), σας επιτρέπει να δημιουργήσετε 1 πρότυπο διαίρεσης.</string>
+    <string name="dialog_export_delete">Διαγράψετε εξαγόμενες συναλλαγές</string>
+    <string name="dialog_export_not_yet_exported">Εξαγάγετε μόνο τις συναλλαγές που δεν έχει ακόμη εξαχθεί</string>
+    <string name="dialog_password_activate_protection">Ενεργοποιήσετε την προστασία με κωδικό πρόσβασης</string>
+    <string name="dialog_password_change_password">Αλλαγή κωδικού πρόσβασης</string>
+    <string name="dialog_password_new_password">Νέος κωδικός πρόσβασης</string>
+    <string name="dialog_password_new_password_confirmation">Νέος κωδικός πρόσβασης (επιβεβαίωση)</string>
+    <string name="dialog_remind_later">Αργότερα</string>
+    <string name="dialog_remind_rate_how_many_stars">Πόσα αστέρια θα δίνατε στο \"{app_name}\"\?</string>
+    <string name="dialog_remind_rate_1">Αφιερώστε λίγο χρόνο για την αξιολόγηση και κριτική του \"{app_name}\".</string>
+    <string name="dialog_remind_rate_2">Τα σχόλιά σας θα μας επιτρέψουν να το βελτιώνω συνεχώς και να το εμπλουτίζω.</string>
+    <string name="dialog_remind_rate_1_suggest_improvement">Παρακαλώ αφιερώστε λίγο χρόνο για να μας στείλετε τις προτάσεις σας για βελτιώσεις.</string>
+    <string name="dialog_remind_rate_yes">Βαθμολογήστε Τώρα</string>
+    <string name="dialog_security_answer">Απάντηση</string>
+    <string name="dialog_security_question">Ερώτηση</string>
+    <!-- %1$s is replace with account label -->
+    <string name="dialog_title_balance_account">Υπόλοιπο %1$s</string>
+    <string name="dialog_title_contrib_feature">Αναβαθμισμένο χαρακτηριστικό</string>
+    <plurals name="dialog_title_warning_delete_account">
+        <item quantity="one">Διαγραφή λογαριασμού\?</item>
+        <item quantity="other">Διαγραφή %1$d λογαριασμών\?</item>
+    </plurals>
+    <string name="dialog_title_warning_delete_category">Διαγραφή κατηγορίας;</string>
+    <string name="dialog_title_warning_delete_template">Θέλετε να διαγράψετε το πρότυπο;</string>
+    <string name="dialog_title_warning_delete_transaction">Να διαγραφεί η συναλλαγή;</string>
+    <string name="expense">Δαπάνη</string>
+    <!-- 1$s is replaced with path to file, 2$s with error message -->
+    <string name="export_sdcard_failure">Εξαγωγή εξόδων σε sdcard απέτυχε %1$s: %2$s</string>
+    <!-- 1$s is replaced with path to file -->
+    <string name="export_sdcard_success">Έξοδα που εξάγονται σε αρχείο %1$s</string>
+    <string name="feedback">Ανατροφοδότηση</string>
+    <string name="ftp_uri_malformed">Ακατάλληλη URI %1$s</string>
+    <string name="grisbi_import_categories_loading">Φόρτωση κατηγορίες από %1$s</string>
+    <string name="grisbi_import_parties_loading">Φόρτωση μέρη από %1$s</string>
+    <string name="grouping_day">Ημέρα</string>
+    <string name="grouping_last_week">Την προηγούμενη εβδομάδα</string>
+    <string name="grouping_month">Μήνας</string>
+    <string name="grouping_none">Μη ομαδοποίημένο</string>
+    <string name="grouping_this_week">Αυτήν την εβδομάδα</string>
+    <string name="grouping_week">Εβδομάδα</string>
+    <string name="grouping_year">Έτος</string>
+    <string name="help_button_rate">Ποσοστό ή αναθεώρηση</string>
+    <string name="help_heading_credits">Πιστώσεις</string>
+    <string name="help_heading_whats_new">Τι νέο υπάρχει</string>
+    <string name="import_select_transactions">Συναλλαγές</string>
+    <string name="income">Εισόδημα</string>
+    <string name="label">Ετικέτα</string>
+    <string name="licence_validation_failure">Δεν είναι δυνατή η επικύρωση κλειδιού αδειών.</string>
+    <string name="licence_validation_success">Κλειδί αδειών επικυρώθηκε με επιτυχία :</string>
+    <string name="licence_validation_premium">Τα αναβαθμισμένα χαρακτηριστικά έχουν ξεκλειδωθεί.</string>
+    <string name="menu_aggregates">Συνολικά</string>
+    <!-- Shown in a notification; allows to apply a template (instantiate a new transaction from it) -->
+    <string name="menu_apply_template">Ισχύει, -ουν</string>
+    <string name="menu_back">Πίσω</string>
+    <string name="menu_backup">Δημιουργία αντιγράφων ασφαλείας</string>
+    <!-- Balance: compare cleared balance in app with balance on statement received from bank -->
+    <string name="menu_balance">Υπόλοιπο λογαριασμού</string>
+    <!-- Cancelling a plan instance means setting a flag so that this instance will not trigger the creation of a new transaction -->
+    <string name="menu_cancel_plan_instance">\"Άκυρο\"</string>
+    <string name="menu_clone_transaction">Κλώνος</string>
+    <string name="menu_contrib">Συμβολή</string>
+    <string name="menu_create_account">Νέος λογαριασμός</string>
+    <string name="menu_create_instance_edit">Εφαρμόστε και επεξεργαστείτε</string>
+    <string name="menu_create_instance_save">Εφαρμόστε και να αποθηκεύστε</string>
+    <string name="menu_create_main_cat">Νέα κύρια κατηγορία</string>
+    <string name="menu_create_method">Νέα μέθοδος πληρωμής</string>
+    <string name="menu_create_party">Νέο μέρος-πρόσωπο</string>
+    <string name="menu_create_split">Νέα διαίρεση</string>
+    <string name="menu_create_split_part_category">Νέα κατηγορία \"διαχωρισμός μερών\"</string>
+    <string name="menu_create_split_part_transfer">Νέα μεταφορά διαχωρισμός μερών</string>
+    <string name="menu_create_sub_cat">Νέα υποκατηγορία</string>
+    <string name="menu_create_template">Νέο πρότυπο</string>
+    <string name="menu_create_template_from_transaction">Αποθηκεύστε ως πρότυπο</string>
+    <string name="menu_create_template_for_transaction">Νέο πρότυπο συναλλαγής</string>
+    <string name="menu_create_template_for_transfer">Νέο πρότυπο μεταφοράς</string>
+    <string name="menu_create_transaction">Νέα συναλλαγή</string>
+    <string name="menu_create_transfer">Νέα μεταφορά</string>
+    <string name="menu_delete">Διαγραφή</string>
+    <string name="menu_distribution">Διανομή</string>
+    <string name="menu_edit">Επεξεργασία</string>
+    <string name="menu_edit_account">Επεξεργαστείτε το λογαριασμό</string>
+    <string name="menu_edit_cat">Επεξεργασία κατηγορίας</string>
+    <string name="menu_edit_method">Επεξεργαστείτε τη μέθοδο πληρωμής</string>
+    <string name="menu_edit_party">Επεξεργαστείτε το μέρος</string>
+    <string name="menu_edit_plan_instance">Επεξεργαστείτε το ενιαίο σχέδιο εμφάνισης</string>
+    <string name="menu_edit_split">Επεξεργαστείτε το διαχωρισμό</string>
+    <string name="menu_edit_split_part_category">Επεξεργασία κατηγορίας \"διαχωρισμός μερών\"</string>
+    <string name="menu_edit_split_part_transfer">Επεξεργαστείτε τη μεταφορά \"διαχωρισμός μερών\"</string>
+    <string name="menu_edit_template">Επεξεργαστείτε το πρότυπο</string>
+    <string name="menu_edit_transaction">Επεξεργασία συναλλαγών</string>
+    <string name="menu_edit_transfer">Επεξεργαστείτε τη μεταφορά</string>
+    <string name="menu_exclude_from_totals">Εξαίρεση από τα σύνολα</string>
+    <string name="menu_forward">Προς τα εμπρός</string>
+    <string name="menu_grouping">Ομαδοποίηση</string>
+    <string name="menu_help">Βοήθεια</string>
+    <!-- This command inverts the direction of a transfer -->
+    <string name="menu_invert_transfer">\"Αντιστροφή\"</string>
+    <string name="menu_manage_plans">Πρότυπα και σχέδια</string>
+    <string name="menu_reset">Εξαγωγή και επαναφορά</string>
+    <string name="menu_reset_all">Εξαγωγή και επαναφορά όλων</string>
+    <!-- Resetting a plan instance means deleting a transaction that has been created for this instances, or removing the cancel flag -->
+    <string name="menu_reset_plan_instance">Επαναφορά</string>
+    <string name="menu_save">Αποθήκευση</string>
+    <string name="menu_save_and_new">Αποθήκευση και δημιουργία</string>
+    <string name="menu_share">Πες το σε ένα φίλο</string>
+    <string name="button_label_close">Κλείσιμο</string>
+    <string name="menu_split_transaction">Μετασχηματισμός για να διαιρεθεί</string>
+    <string name="method">Μέθοδος πληρωμής</string>
+    <string name="no_app_handling_email_available">Δεν υπάρχει app διαθέσιμο για χειρισμό email.</string>
+    <string name="no_app_handling_ftp_available">Δεν είναι διαθέσιμο app για χειρισμό ftp. Εγκαταστήσετε <i>Αποστολή με FTP</i>;</string>
+    <string name="no_app_handling_mime_type_available">Δεν υπάρχει διαθέσιμη εφαρμογή για το χειρισμό αρχείων %s.</string>
+    <string name="no_categories">Καμία κατηγορία.</string>
+    <string name="no_expenses">Δεν υπαρχουν έξοδα ακόμη!</string>
+    <string name="no_exportable_expenses">Δεν υπάρχουν συναλλαγές που δεν έχουν ακόμα εξαχθεί.</string>
+    <string name="no_filemanager_installed">Δεν υπάρχει εγκατεστημένος διαχειριστής αρχείων</string>
+    <string name="no_calendar_app_installed">Δεν βρέθηκε εφαρμογή για επεξεργασία συμβάντων ημερολογίου.</string>
+    <string name="image_capture_not_installed">Δεν βρέθηκε εφαρμογή για τη λήψη φωτογραφιών.</string>
+    <string name="no_mapped_transactions">Συναλλαγές δεν έχουν καταχωρηθεί σε κατηγορίες κατά τη διάρκεια αυτής της περιόδου.</string>
+    <string name="no_methods">Δεν υπάρχουν τρόποι πληρωμής.</string>
+    <string name="no_parties">Δεν υπάρχουν μέρη/πρόσωπα.</string>
+    <string name="no_split_parts">Κανένας διαχωρισμός των μερών.</string>
+    <string name="no_templates">Δεν υπαρχουν πρότυπα.</string>
+    <string name="no_accounts">Δεν υπάρχουν λογαριασμοί.</string>
+    <plurals name="not_deletable_mapped_transactions">
+        <item quantity="one">Το επιλεγμένο αντικείμενο έχει καταχωρηθεί σε μια συναλλαγή και δεν μπορεί να διαγραφεί.</item>
+        <item quantity="other">%1$d αντικείμενα καταχωρούνται σε συναλλαγές και δεν μπορούν να διαγραφούν.</item>
+    </plurals>
+    <plurals name="not_deletable_mapped_templates">
+        <item quantity="one">Το επιλεγμένο αντικείμενο έχει αντιστοιχιστεί σε ένα πρότυπο και δεν μπορεί να διαγραφεί.</item>
+        <item quantity="other">%1$d αντικείμενα αντιστοιχίζονται σε πρότυπα και δεν μπορoύν να διαγραφούν.</item>
+    </plurals>
+    <string name="numbered">αριθμημένος, -η</string>
+    <string name="opening_balance">Απογραφή Υπολοίπου </string>
+    <string name="parse_error_file_not_found">Δεν μπορούσε να βρει το αρχείο %1$s</string>
+    <string name="parse_error_grisbi_version_not_supported">Μη ΥΠΟΣΤΗΡΙΖΟΜΕΝΟΣ Grisbi File έκδοση: %1$s</string>
+    <string name="parse_error_other_exception">Παρουσιάστηκε σφάλμα: %1$s</string>
+    <string name="parse_error_parse_exception">Δεν ήταν δυνατό να αναλυθεί αρχείο</string>
+    <string name="password_disabled_reenable">Έχει απενεργοποιηθεί η προστασία κωδικού πρόσβασης. Μπορείτε να την ενεργοποιήσετε ξανά στις ρυθμίσεις.</string>
+    <string name="password_lost">Απωλέσατε τον κωδικό σας</string>
+    <string name="password_not_valid">Κωδικός πρόσβασης δεν είναι έγκυρος. Δοκίμασε ξανά!</string>
+    <string name="password_prompt">Εισάγετε τον κωδικό σας</string>
+    <string name="password_security_answer_not_valid">Λάθος απάντηση. Δοκίμασε ξανά!</string>
+    <string name="payee">Δικαιούχος</string>
+    <string name="payer">Πληρωτής</string>
+    <string name="payer_or_payee">Δικαιούχος/Πληρωτής</string>
+    <!-- Plan for future and recurring transactions -->
+    <string name="plan">Σχέδιο</string>
+    <!-- Label on the switch, where user decides if a plan should be executed automatically, or manually (i.e. user gets notification where he can cancel the execution or edit the instance -->
+    <string name="plan_automatic">Αυτόματη</string>
+    <!-- this is the label for the calendar where plans for future and recurrent transactions are stored -->
+    <string name="plan_calendar_name">Aτζέντα {app_name}</string>
+    <string name="planner_notification_channel_name">Aτζέντα</string>
+    <string name="plan_event_deleted">Το σχέδιο που συνδέεται με αυτό το πρότυπο έχει διαγραφεί από το ημερολόγιο.</string>
+    <!-- This message is shown, after a user decides to not apply a manual plan -->
+    <string name="plan_execution_canceled">Εκτέλεση σχεδίου ακυρώθηκε</string>
+    <string name="planner_create_calendar_failure">Δεν είναι δυνατή η δημιουργία τοπικού ημερολογίου προγραμματισμού</string>
+    <string name="planner_create_calendar_success">τοπικό Ημερολόγιο προγραμματισμού  δημιουργήθηκε με επιτυχία</string>
+    <!-- payment methods -->
+    <string name="pm_cheque">Επιταγή</string>
+    <string name="pm_creditcard">Πιστωτική κάρτα</string>
+    <string name="pm_deposit">Κατάθεση</string>
+    <string name="pm_directdebit">Άμεσης χρέωσης</string>
+    <string name="pm_type_credit">Πίστωση, πιστωτική</string>
+    <string name="pm_type_debit">Χρεωστική εγγραφή, χρέωση</string>
+    <string name="pm_type_neutral">Ουδέτερο</string>
+    <string name="pref_app_dir_title">Φάκελος για την δημιουργία αντιγράφων ασφαλείας και εξαγωγές</string>
+    <string name="pref_auto_fill_summary">Συμπληρώστε τα δεδομένα από την τελευταία συναλλαγή για τον ίδιο δικαιούχο/πληρωτή</string>
+    <string name="pref_backup_summary">Δημιουργήστε ένα αντίγραφο ασφαλείας της βάσης δεδομένων και προτιμήσεις για την sdcard.</string>
+    <string name="pref_sort_order_usages">Άθροισμα χρήσεων</string>
+    <string name="pref_category_title_export">Εξαγωγή</string>
+    <string name="pref_category_title_import">Εισαγωγή</string>
+    <string name="pref_category_title_manage">Διαχείριση</string>
+    <string name="pref_category_title_more_information">Περισσότερες πληροφορίες</string>
+    <string name="pref_category_title_ui">Σύνδεση, διεπαφή με τον χρήστη</string>
+    <string name="pref_contrib_purchase_title_upgrade">Κλειδί αναβάθμισης</string>
+    <string name="pref_custom_currency_title">Προσαρμογή νομισμάτων</string>
+    <string name="pref_enter_licence_title">Εισάγετε το κλειδί</string>
+    <string name="pref_export_format_title"> Μορφή δεδομένων</string>
+    <string name="pref_import_from_grisbi_summary">Κάνετε εισαγωγή κατηγοριών και μερών Grisbi XML</string>
+    <string name="pref_import_from_grisbi_title">Εισαγωγή από Grisbi</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_summary">Εισαγωγή συναλλαγών, κατηγοριών και μερών από το αρχείο %s</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_title">%s εισαγωγή</string>
+    <string name="pref_manage_accounts_title">Λογαριασμοί</string>
+    <string name="pref_manage_categories_summary">Προσθέσετε, επεξεργαστείτε, διαγράψατε κατηγορίες.</string>
+    <string name="pref_manage_categories_title">Κατηγορίες</string>
+    <string name="pref_manage_methods_summary">Δημιουργήστε και επεξεργαστείτε τις μεθόδους πληρωμής και συσχετίστε τις με τύπους λογαριασμών.</string>
+    <string name="pref_manage_methods_title">Τρόποι Πληρωμης</string>
+    <string name="pref_manage_parties_summary">Προσθήκη, επεξεργασία, διαγραφή μρών (πληρωτές και δικαιούχοι πληρωμής).</string>
+    <string name="pref_manage_parties_title">Μέρη</string>
+    <string name="pref_manage_sync_backends_title">Backend συγχρονισμού</string>
+    <string name="pref_more_info_dialog_title">Άδεια &amp; πιστώσεις</string>
+    <string name="pref_password_not_equal">Κωδικοί πρόσβασης δεν ταιριάζουν</string>
+    <string name="pref_perform_share_title">Μοιραστείτε αρχείο  εξαγωγής</string>
+    <!-- This entry is added to the list of available calendars, if no local calendar has been set up yet -->
+    <string name="pref_planning_calendar_create_local">Δημιουργήσετε νέο τοπικό ημερολόγιο προγραμματισμού</string>
+    <string name="pref_planning_calendar_summary">Επιλέξτε το ημερολόγιο όπου αποθηκεύονται τα σχέδια για το μέλλον και επαναλαμβανόμενες συναλλαγές</string>
+    <string name="pref_protection_delay_seconds_summary">Δευτερόλεπτα αδράνειας  πριν app κλειδωθεί με τον κωδικό πρόσβασης.</string>
+    <string name="pref_protection_delay_seconds_title">Καθυστέρηση μέχρι ενεργοποίηση προστασίας</string>
+    <string name="pref_protection_enable_data_entry_from_widget_title">Καταχώρηση δεδομένων από γραφικά στοιχεία και συντομεύσεις</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_on">Επιτρέπετε χωρίς κωδικό πρόσβασης.</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_off">Απαιτείται κωδικός πρόσβασης.</string>
+    <string name="pref_qif_export_file_encoding_title">Κωδικοποίηση χαρακτήρων</string>
+    <string name="pref_restore_summary">Διαλέξτε ένα αντίγραφο ασφαλείας για επαναφορά της βάσης δεδομένων και των προτιμήσεων.</string>
+    <string name="pref_restore_title">Επαναφορά</string>
+    <string name="pref_security_question_summary">Σας επιτρέπει να ξεκλειδώσετε το app, αν έχετε ξεχάσει τον κωδικό πρόσβασής σας.</string>
+    <string name="pref_security_question_title">Ερώτηση για ασφάλεια</string>
+    <string name="pref_send_feedback_title">Αποστολή σχολίων</string>
+    <string name="pref_share_target_summary">Αφήστε κενό εάν θέλετε να επιλέξετε μεταξύ κατάλληλων apps (Email, Dropbox, Google Docs, …), ή της παροχής URL σε ένα από τα υποστηριζόμενα συστήματα</string>
+    <string name="pref_share_target_title">Ανεβάσετε URL</string>
+    <string name="pref_shortcut_added">Έχει προστεθεί συντόμευση στην αρχική οθόνη</string>
+    <string name="pref_shortcut_not_added">Δεν υπάρχει διαθέσιμη αρχική οθόνη που να δέχεται συντομεύσεις.</string>
+    <string name="pref_shortcut_summary">Προσθήκη της συντόμευσης στην αρχική οθόνη.</string>
+    <string name="pref_ui_home_screen_shortcuts">Συντομεύσεις αρχικής οθόνης</string>
+    <!-- Title of the preference for selecting the UI language -->
+    <string name="pref_ui_language_title">Γλώσσα</string>
+    <string name="pref_ui_theme_dark">Σκούρο</string>
+    <string name="pref_ui_theme_light">Φως</string>
+    <string name="pref_ui_theme_title">Θέμα</string>
+    <string name="pref_visit_website_summary">Αρχείο καταγραφής αλλαγών και συχνές Ερωτήσεις</string>
+    <string name="pref_visit_website_title">Επισκεφθείτε την ιστοσελίδα</string>
+    <string name="progress_dialog_deleting">Διαγραφή αντικειμένων</string>
+    <string name="progress_dialog_printing">Δημιουργία %s</string>
+    <string name="qif_parse_result">Εγγράφηκαν: %1$s λογαριασμοί· %2$s κατηγορίες και %3$s μέρη</string>
+    <string name="qif_parse_failure_found_multiple_accounts">Πολλαπλοί λογαριασμοί βρέθηκαν στο αρχείο %s.</string>
+    <string name="qif_parse_failure_found_multiple_accounts_cannot_merge">Δεν είναι δυνατή η συγχώνευσή τους σε υπάρχοντα λογαριασμό.</string>
+    <string name="reference_number">Αριθμός αναφοράς</string>
+    <string name="restore_db_failure">Απέτυχε η επαναφορά της βάσης δεδομένων.</string>
+    <string name="restore_db_success">Η βάση δεδομένων έχει αποκατασταθεί από την δημιουργία αντιγράφων.</string>
+    <string name="restore_preferences_failure">Επαναφορά προτιμήσεων απέτυχε</string>
+    <string name="restore_backup_file_not_found">Κανένα αρχείο %1$s δεν βρέθηκε στο αρχείο \"%2$s\"</string>
+    <string name="restore_preferences_success">Προτιμήσεις έχουν αποκατασταθεί από τη δημιουργία αντιγράφων.</string>
+    <string name="restore_calendar_success" tools:ignore="PluralsCandidate">%d σχέδια έχουν αποκατασταθεί από το αντίγραφο ασφαλείας</string>
+    <string name="save_transaction_and_new_success">Αποθήκευση με επιτυχία</string>
+    <string name="save_transaction_error">Δεν μπορούσε να αποθηκεύσει νέα συναλλαγή από πρότυπο.</string>
+    <plurals name="save_transaction_from_template_success">
+        <item quantity="one">Νέα συναλλαγή αποθηκεύτηκε με επιτυχία από το πρότυπο.</item>
+        <item quantity="other">%1$d νέες συναλλαγές αποθηκεύτηκαν με επιτυχία από πρότυπα.</item>
+    </plurals>
+    <string name="save_transaction_template_deleted">Το πρότυπο έχει διαγραφεί</string>
+    <string name="select">Επιλέξτε</string>
+    <string name="select_category">Επιλέξτε κατηγορία</string>
+    <string name="select_payee">Επιλογή πληρωτή/δικαιούχου</string>
+    <string name="share_scheme_not_supported">Δεν υποστηρίζεται το πρόγραμμα/σύστημα %1$s</string>
+    <string name="share_sending">Αποστολή αρχείου εξαγωγής</string>
+    <string name="split_parts_heading">Διαχωρισμός, διάσπαση των μερών </string>
+    <string name="split_transaction">Διαιρεμένη συναλλαγή</string>
+    <string name="status">Κατάσταση</string>
+    <string name="status_cleared">εκκαθαρισμένη</string>
+    <string name="status_reconciled">διακανονισμένο</string>
+    <string name="status_unreconciled">μη διακανονισμένο</string>
+    <string name="status_void">Κενός</string>
+    <string name="subcategory">Υποκατηγορία</string>
+    <string name="sum_expenses">Έξοδα</string>
+    <string name="sum_income">Εισόδημα</string>
+    <string name="sum_transfer">Μεταφορές</string>
+    <!-- platform is replaced with Android or Blackberry -->
+    <string name="tell_a_friend_message">Ελέγξτε το \"{app_name}\", διαχειριστή προσωπικών οικονομιών για {platform}, στο {website}</string>
+    <string name="thank_you">Σας ευχαριστώ για την υποστήριξή σας!</string>
+    <string name="time">Χρόνος</string>
+    <string name="title">Τίτλος</string>
+    <string name="total_cleared">Σύνολο εκκαθαρισμένο</string>
+    <string name="total_reconciled">Διακανονισμένο σύνολο</string>
+    <string name="transaction">Συναλλαγή</string>
+    <string name="transfer">Μεταφορά</string>
+    <string name="transfer_from_account">Από</string>
+    <string name="transfer_to_account">Προς</string>
+    <!-- Type refers to the type of an account, eg. Cash account, bank account -->
+    <string name="type">Τύπος</string>
+    <string name="unsplit_amount">Μη διαχωρισμένο ποσό</string>
+    <string name="unsplit_amount_greater_than_zero">Εξακολουθεί να υπάρχει κάποιο ποσό που δεν είναι διαχωρισμένο.</string>
+    <string name="warning_backup">Βάση δεδομένων και προτιμήσεις σας θα αποθηκευτούν στο sdcard %1$s.</string>
+    <string name="continue_confirmation">Θέλετε να συνεχίσετε;</string>
+    <string name="warning_delete_account">Ο Λογαριασμός \"%1$s\" θα διαγραφεί με όλες τις συναλλαγές του.</string>
+    <plurals name="warning_delete_main_category">
+        <item quantity="one">Η επιλεγμένη κατηγορία έχει υποκατηγορίες, που θα διαγραφούν επίσης.</item>
+        <item quantity="other">%1$d επιλεγμένες κατηγορίες έχουν υποκατηγορίες, που θα διαγραφούν επίσης.</item>
+    </plurals>
+    <plurals name="warning_delete_template">
+        <item quantity="one">Το επιλεγμένο πρότυπο θα διαγραφεί.</item>
+        <item quantity="other">%1$d Επιλεγμένα πρότυπα θα διαγραφούν.</item>
+    </plurals>
+    <plurals name="warning_delete_transaction">
+        <item quantity="one">Η επιλεγμένη συναλλαγή θα διαγραφεί.</item>
+        <item quantity="other">%1$d επιλεγμένες συναλλαγές θα διαγραφούν.</item>
+    </plurals>
+    <string name="move_category_success">Μία κατηγορία μετακινήθηκε με επιτυχία.</string>
+    <string name="move_category_failure">Μία κατηγορία δεν μετακινήθηκε, επειδή η ίδια ετικέτα υπάρχει ήδη στο στόχο.</string>
+    <string name="warning_delete_reconciled">Η διαγραφή διακανονισμένων συναλλαγών θα προκαλέσει τις εγγραφές σας να διαφέρουν από το αντίγραφο κίνησης τραπεζικού λογαριασμού.</string>
+    <string name="warning_balance_account">Παρακαλώ συγκρίνετε το εκκαθαρισμένο σύνολο με το τελικό υπόλοιπο στον τραπεζικό σας λογαριασμό. Αν συνεχίσετε, οι εκκαθαρισμένες συναλλαγές θα χαρακτηριστούν ως διακανονισμένες.</string>
+    <string name="warning_password_protected">Η εφαρμογή είναι προστατευμένη με κωδικό πρόσβασης.</string>
+    <string name="warning_widget_disabled">Χρειάζεται να ενεργοποιήσετε αυτό το γραφικό στοιχείο στις ρυθμίσεις της εφαρμογής.</string>
+    <string name="warning_instantiate_template_from_widget_password_protected">Η γρήγορη συγκεκριμενοποίηση των προτύπων από αυτό το γραφικό στοιχείο λειτουργεί μόνο αν έχετε επιτρέψει την είσοδο δεδομένων από γραφικά στοιχεία χωρίς κωδικό πρόσβασης στις ρυθμίσεις της εφαρμογής.</string>
+    <string name="warning_password_contrib">Προσθέτοντας ρύθμιση με μια ερώτηση ασφαλείας, σας επιτρέπει να ξεκλειδώσετε το app, σε περίπτωση που ξεχάσετε τον κωδικό πρόσβασής σας.</string>
+    <string name="warning_reset_account">Εάν συνεχίσετε, όλες οι συναλλαγές του λογαριασμού αυτού διαγράφονται από τη βάση δεδομένων και δεν μπορούν να αποκατασταθούν.</string>
+    <!-- the placeholder %1$s will hold a currency code in parenthesis, if the user calls the reset command from an aggregate account list -->
+    <string name="warning_reset_account_all">Εάν συνεχίσετε, για όλους τους λογαριασμούς %1$s οι συναλλαγές θα διαγραφούν από τη βάση δεδομένων και δεν θα μπορούν να ανακτηθούν.</string>
+    <string name="warning_reset_account_matched">Αν συνεχίσετε, οι συναλλαγές που αντιστοιχούν στο τρέχον φίλτρο θα διαγραφούν από τη βάση δεδομένων και δεν θα μπορούν να αποκατασταθούν.</string>
+    <string name="warning_restore">Βάση δεδομένων και προτιμήσεις θα ανακτηθούν από τη δημιουργία αντιγράφων %1$s. Τα τρέχοντα δεδομένα θα διαγραφούν.</string>
+    <string name="warning_splitpartcategory_context">Μεταφορές που αποτελούν μέρος διαχωρισμού μπορούν να τύχουν επεξεργασίας μόνο στο πλαίσιο της διαίρεσης.</string>
+    <string name="validation_error_number_out_of_range" tools:ignore="PluralsCandidate">Παρακαλώ να ορίσετε έναν αριθμό μεταξύ %1$d και %2$d</string>
+    <string name="warning_change_fraction_digits_1">Τα ποσά στην βάση δεδομένων πρέπει να ενημερωθούν ώστε να ταιριάζουν με το νέο αριθμό δεκαδικών ψηφίων.</string>
+    <string name="warning_change_fraction_digits_2_multiplied" tools:ignore="PluralsCandidate">Εάν δεν γίνει ενημέρωση ποσών, θα εμφανίζονται πολλαπλασιασμένα με %d μετά την αλλαγή.</string>
+    <string name="warning_change_fraction_digits_2_divided" tools:ignore="PluralsCandidate">Εάν δεν γίνει ενημέρωση ποσών, θα εμφανίζονται διαιρεμένα με %d μετά την αλλαγή.</string>
+    <string name="warning_change_fraction_digits_3">Εάν γίνει ενημέρωση ποσών, θα χαθεί πληροφορία για το δεκαδικό μέρος.</string>
+    <string name="warning_change_fraction_digits_checkbox_label">Ενημέρωση ποσών στην βάση δεδομένων</string>
+    <string name="import_categories_success">%1$d κατηγορίες που εισάγονται με επιτυχία.</string>
+    <string name="import_parties_success">%1$d μέρη που εισάγονται με επιτυχία.</string>
+    <string name="import_accounts_success">%1$d λογαριασμοί εισάχθηκαν με επιτυχία.</string>
+    <string name="import_transactions_success" tools:ignore="PluralsCandidate">%1$d συναλλαγές εισήχθηκαν με επιτυχία στον λογαριασμό %2$s</string>
+    <string name="import_accounts_none">Δεν έχουν εισαχθεί λογαριασμοί</string>
+    <string name="import_categories_none">Δεν έχουν εισαχθεί κατηγορίες</string>
+    <string name="import_parties_none">Δεν έχουν εισαχθεί μέρη</string>
+    <string name="import_transactions_none">Δεν έχουν εισαχθεί συναλλαγές στον λογαριασμό %1$s</string>
+    <string name="import_source_select_error">Παρακαλείσθε να παράσχετε ένα αρχείο τύπου %1$s</string>
+    <string name="menu_categories_setup_default">Εργοστασιακές ρυθμίσεις κατηγοριών</string>
+    <string name="widget_title_accounts">Οι λογαριασμοί μου</string>
+    <string name="widget_title_templates">Τα πρότυπά μου</string>
+    <string name="app_dir_not_accessible">Ο τρέχων επιλεγμένος φάκελος για αντίγραφα ασφαλείας και εξαγωγές (%1$s) δεν είναι προσβάσιμος. παρακαλώ επιλέξτε έναν άλλο.</string>
+    <string name="app_dir_not_compatible_with_nougat">Το τρέχον ρυθμισμένο URI για αντίγραφα ασφαλείας και εξαγωγές (%1$s) δεν υποστηρίζεται στο Android Nougat. Επιλέξτε ξανά ένα φάκελο.</string>
+    <string name="search_amount">Αναζήτηση για ποσό</string>
+    <string name="search_category">Αναζήτηση για κατηγορία</string>
+    <string name="search_comment">Αναζήτηση για σημειώσεις</string>
+    <string name="search_date">Αναζήτηση για ημερομηνία</string>
+    <string name="search_status">Αναζήτηση για κατάσταση</string>
+    <string name="search_payee">Αναζήτηση για δικαιούχο/πληρωτή</string>
+    <string name="search_method">Αναζήτηση για μέθοδο</string>
+    <string name="search_tag">Αναζήτηση ετικέτας</string>
+    <string name="and">και</string>
+    <string name="between_and">μεταξύ %1$s και %2$s</string>
+    <string name="before">πριν από %s</string>
+    <string name="after">μετά από %s</string>
+    <string name="comparison_operator_equal">ίσο με</string>
+    <string name="comparison_operator_greater_than">μεγαλύτερο από</string>
+    <string name="comparison_operator_lesser_than">μικρότερο από</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions between two specified dates. -->
+    <string name="comparison_operator_between">μεταξύ</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions before a specified date.  -->
+    <string name="comparison_operator_date_before">πριν από</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions after a specified date. -->
+    <string name="comparison_operator_date_after">μετά από</string>
+    <string name="premium_failed_or_canceled" tools:ignore="UnusedResources">Η αγορά απέτυχε ή ακυρώθηκε.</string>
+    <string name="hint_auto_fill">Θα πρέπει τα δεδομένα να συμπληρώνονται αυτόματα από την τελευταία συναλλαγή για τον ίδιο δικαιούχο/πληρωτή; Μπορείτε πάντα να αλλάξετε αυτήν τη συμπεριφορά από τις ρυθμίσεις.</string>
+    <string name="change_fraction_digits_result" tools:ignore="PluralsCandidate">%1$d λογαριασμοί με νόμισμα %2$s έχουν ενημερωθεί.</string>
+    <string name="import_source_file">Αρχείο</string>
+    <!-- Stale refers to pictures left over from deleted transactions  -->
+    <string name="pref_manage_stale_images_title">Παλαιές εικόνες</string>
+    <string name="pref_manage_stale_images_summary">Διαχείριση εικόνων που έχουν απομείνει από διαγραμμένες συναλλαγές</string>
+    <string name="transaction_deleted">Η συναλλαγή έχει διαγραφεί</string>
+    <string name="dialog_export_applied_to_filter">Μόνο συναλλαγές που ταιριάζουν με το τρέχων φίλτρο θα ληφθούν υπόψη.</string>
+    <string name="export_handle_deleted_create_helper">Δημιουργία βοηθητικής συναλλαγής</string>
+    <string name="export_handle_deleted_update_balance">Ενημέρωση αρχικού υπολοίπου</string>
+    <string name="file_name">Όνομα αρχείου</string>
+    <string name="folder_name">Όνομα φακέλου</string>
+    <string name="mark_void_instead_of_delete">Μην διαγράψεις την συναλλαγή, αντ \'αυτού επισημανέ την ως άκυρη.</string>
+    <string name="menu_undelete_transaction">Αναίρεση διαγραφής</string>
+    <string name="slash_forbidden_in_filename">/ χαρακτήρας δεν επιτρέπετε σε όνομα αρχείων</string>
+    <string name="io_error_unable_to_create_file">Δεν είναι δυνατή η δημιουργία του αρχείου %1$s στο φάκελο %2$s</string>
+    <string name="export_to_format">Εξαγωγή σε %s</string>
+    <string name="pref_csv_import_delimiter">Οριοθέτης</string>
+    <string name="menu_parse">Ανάλυση</string>
+    <string name="csv_import_field_mapped_more_than_once">%s έχει αντιστοιχιστεί πάνω από μία φορά.</string>
+    <string name="csv_import_records_discarded" tools:ignore="PluralsCandidate">%d εγγραφές απορρίφθηκαν.</string>
+    <string name="csv_import_subcategory_requires_category">Εάν αντιστοιχίσετε την υποκατηγορία, πρέπει επίσης να αντιστοιχίσετε την κατηγορία.</string>
+    <string name="cvs_import_set_first_line_as_header">Θα έπρεπε η πρώτη γραμμή να αντιμετωπίζεται ως επικεφαλίδα;</string>
+    <string name="csv_import_no_mapping_found_for_amount">Παρακαλούμε αντιστοιχίστε μία στήλη είτε στο ποσό, στα έσοδα ή έξοδα.</string>
+    <string name="menu_show_transactions">Εμφάνιση συναλλαγών</string>
+    <string name="pref_custom_decimal_format_title">Μορφή αριθμού</string>
+    <string name="pref_custom_decimal_format_summary">Εάν δεν είστε ικανοποιημένοι με την προεπιλεγμένη μορφή για την τοποθεσία σας, προσαρμόστε τη στις ανάγκες σας. Αφήστε το κενό για να επαναφέρετε την προεπιλεγμένη μορφή.</string>
+    <string name="pref_auto_backup_title">Ενεργοποίηση της αυτόματης δημιουργίας αντιγράφων ασφαλείας</string>
+    <string name="pref_auto_backup_summary">Δημιουργία αντιγράφων ασφαλείας της βάσης δεδομένων καθημερινά την καθορισμένη ώρα (μόνο αν τα δεδομένα έχουν αλλάξει).</string>
+    <string name="pref_auto_backup_time_title">Χρόνος αυτόματης δημιουργίας του αντιγράφου ασφαλείας</string>
+    <string name="calendar_permission_required"><i>{app_name}</i> χρειάζεται άδεια για πρόσβαση στο ημερολόγιό σας, προκειμένου να δημιουργήσει σχέδια για μελλοντικές και επαναλαμβανόμενες συναλλαγές.</string>
+    <string name="button_request_calendar_access" tools:ignore="UnusedResources">Παραχώρηση πρόσβασης</string>
+    <string name="menu_move">Μετακίνηση</string>
+    <string name="dialog_title_select_target">Επιλέξτε στόχο</string>
+    <string name="transform_subcategory_to_main">Μεταμόρφωση στην κύρια κατηγορία</string>
+    <string name="preferences_week_start_day_title">Έναρξη εβδομάδας</string>
+    <string name="preferences_month_start_date_title">Έναρξη μήνα</string>
+    <!-- this is the title of the section in the preferences, where user can set start day for weekly and monthly groups -->
+    <string name="pref_grouping_periods">Περίοδοι ομαδοποίησης</string>
+    <string name="exchange_rate">Ισοτιμία</string>
+    <string name="date_format_hour">Ώρα</string>
+    <string name="date_format_minute">Λεπτό</string>
+    <string name="pref_sort_order_last_used">Τελευταία χρήση</string>
+    <string name="pref_sort_order_custom">Προσαρμοσμένο</string>
+    <string name="content_description_calculator">Αριθμομηχανή</string>
+    <!-- describes the state of a plan instance that has not yet been applied, i.e. no transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_open">ανοιχτό</string>
+    <!-- describes the state of a plan instance that has been cancelled, i.e. it has been flagged it to be skipped. Used as content description for icon in list. -->
+    <string name="plan_instance_state_cancelled">ακυρωμένο</string>
+    <!-- describes the state of a plan instance that has been applied, i.e. a transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_applied">εφαρμοσμένο</string>
+    <string name="progress_dialog_updating_split_parts">Ενημέρωση διεσπασμένων μερών</string>
+    <string name="warning_cannot_move_split_transaction">Αυτή η διασπασμένη συναλλαγή δεν μπορεί να μετακινηθεί στον λογαριασμό %1$s επειδή υπάρχουν τμήματα μεταφοράς που αναφέρονται σε αυτόν το λογαριασμό.</string>
+    <string name="content_description_calculator_delete_button">Διαγραφή τελευταίου ψηφίου</string>
+    <string name="paypal_callback_info">Η συναλλαγή σας έχει ολοκληρωθεί, και μια απόδειξη για την αγορά σας έχει αποσταλεί με email. Μπορείτε να συνδεθείτε στο λογαριασμό σας στο www.paypal.com για να δείτε τις λεπτομέρειες της συναλλαγής.</string>
+    <string name="search_transfer">Αναζήτηση για μεταφορά</string>
+    <!-- Sort plans (recurring transactions) by the next instance  -->
+    <string name="pref_sort_order_next_instance">Επόμενο στιγμιότυπο</string>
+    <string name="crash_dialog_title">Το {app_name} έχει κολλήσει</string>
+    <string name="crash_dialog_text">Παρουσιάστηκε ένα μη αναμενόμενο σφάλμα που ανάγκασε την εφαρμογή να σταματήσει. Παρακαλούμε να μας βοηθήσετε να διορθώσουμε αυτό στέλνοντάς μας τα δεδομένα σφάλματος, το μόνο που έχετε να κάνετε είναι να κάντε κλικ στο Εντάξει.</string>
+    <string name="crash_dialog_comment_prompt">Μπορείτε να προσθέσετε τα σχόλιά σας για το πρόβλημα παρακάτω:</string>
+    <string name="synchronization">Συγχρονισμός</string>
+    <string name="synchronization_none">Χωρίς συγχρονισμό</string>
+    <string name="hint_url">URL</string>
+    <string name="description_webdav_url">Παρακαλώ εισάγετε τη διεύθυνση URL σε ένα ειδικό φάκελο στο WebDAV διακομιστή σας. Το {app_name} θα αποθηκεύσει τα δεδομένα του μέσα σε αυτό το φάκελο, δεν θα αγγίξει τίποτα έξω από αυτό.</string>
+    <string name="description_webdav_trust_certificate">Η ιστοσελίδα χρησιμοποιεί ένα πιστοποιητικό, το οποίο δεν είναι έμπιστο από το Android.</string>
+    <string name="label_trust_certificate">Εμπιστευθείτε αυτό το πιστοποιητικό</string>
+    <string name="validate_error_not_empty">Δεν πρέπει να είναι κενό</string>
+    <string name="validate_error_webdav_invalid_certificate">Το πιστοποιητικό δεν μπορεί να επαληθευτεί. Φαίνεται άκυρο.</string>
+    <string name="validate_error_webdav_not_compliant">Η διεύθυνση URL δεν κατευθύνει σε έναν πόρο WebDAV.</string>
+    <string name="validate_error_webdav_404">Το URL δεν υπάρχει στον εξυπηρετητή.</string>
+    <string name="url_not_valid">Η διεύθυνση URL δεν είναι έγκυρη</string>
+    <string name="menu_sync_unlink">Διακοπή συγχρονισμού</string>
+    <string name="menu_sync_link">Έναρξη συγχρονισμού</string>
+    <string name="menu_sync_download">Λήψη και συγχρονισμός</string>
+    <string name="pref_sync_frequency_summary">Πόσο συχνά πρέπει να συγχρονίζονται τα δεδομένα (σε ώρες).</string>
+    <string name="dialog_confirm_sync_unlink">Αν αποσυνδέσετε αυτόν τον λογαριασμό από το %s, η κατάσταση συγχρονισμού θα χαθεί. Η σύνδεσή τους ξανά αργότερα, απαιτεί ένα πλήρη συγχρονισμό να εκτελεστεί ξανά.</string>
+    <string name="dialog_command_sync_link_remote">Λήψη από απομακρυσμένο</string>
+    <string name="dialog_command_sync_link_local">Μεταφόρτωση από τοπικό</string>
+    <string name="dialog_confirm_sync_link_local">Τα απομακρυσμένα δεδομένα για αυτόν το λογαριασμό θα διαγραφούν. Βεβαιωθείτε ότι δεν υπάρχουν άλλες συσκευές που συνδέονται με αυτά.</string>
+    <string name="dialog_confirm_sync_link_remote">Τα τοπικά δεδομένα για αυτόν το λογαριασμό θα διαγραφούν.</string>
+    <string name="warning_trial_limit_reached">Η δοκιμαστική περίοδος για τον έλεγχο της λειτουργία %s έχει λήξει.</string>
+    <string name="warning_synchronization_folder_usage">Αυτός ο φάκελος χρησιμοποιείται για το συγχρονισμό δεδομένων μεταξύ εγκαταστάσεων του {app_name} σε διαφορετικές συσκευές. Παρακαλώ μην τροποποιήσετε οτιδήποτε από τα περιεχόμενά του χειροκίνητα.</string>
+    <string name="link_account_failure_3">Η διένεξη μπορεί να επιλυθεί χειροκίνητα από το μενού περιβάλλοντος της καταχώρησης.</string>
+    <string name="template">Πρότυπο</string>
+    <string name="contrib_feature_synchronization_label">Συγχρονισμός σύννεφου</string>
+    <string name="all_contrib_key_features">Όλα οι δυνατότητες ενός Contrib κλειδιού</string>
+    <string name="all_extended_key_features">Όλες οι δυνατότητες του Εκτεταμένου Κλειδιού</string>
+    <string name="number_of_fraction_digits">Αριθμός κλασματικών ψηφίων</string>
+    <string name="warning_auto_backup_deactivated">Η αυτόματη δημιουργία αντιγράφων ασφαλείας έχει απενεργοποιηθεί. Μπορείτε να το ενεργοποιήσετε ξανά από τις ρυθμίσεις μετά την επίλυση του προβλήματος (π.χ. επιλέγοντας διαφορετικό φάκελο για αντίγραφα ασφαλείας).</string>
+    <string name="pref_tracking_summary">Επιτρέψτε μας να συλλέγουμε ανώνυμα δεδομένα σχετικά με μοτίβα χρήσης που μας βοηθούν να σχεδιάζουμε βελτιώσεις.</string>
+    <string name="pref_tracking_title">Συλλογή δεδομένων χρήσης</string>
+    <string name="sync_database_error">Παρουσιάστηκε σφάλμα στη βάση δεδομένων κατά τον συγχρονισμό.</string>
+    <string name="sync_error_will_try_again_later">Θα προσπαθήσω ξανά αργότερα.</string>
+    <string name="sync_io_exception_reset_account_data">Παρουσιάστηκε σφάλμα κατά την επαναφορά του απομακρυσμένου λογαριασμού.</string>
+    <string name="sync_success_reset_account_data">Τα απομακρυσμένα δεδομένα για το λογαριασμό %s έχουν διαγραφεί.</string>
+    <string name="sync_io_exception_setup_remote_account">Παρουσιάστηκε σφάλμα κατά τη ρύθμιση του απομακρυσμένου λογαριασμού.</string>
+    <string name="sync_io_exception_syncing">Παρουσιάστηκε σφάλμα κατά το συγχρονισμό αλλαγών με το διακομιστή.</string>
+    <string name="synchronization_start">Εκκίνηση συγχρονισμού για το λογαριασμό %s.</string>
+    <string name="synchronization_end_success_none">Δεν υπάρχουν αλλαγές για συγχρονισμό.</string>
+    <string name="pref_webdav_timeout_title">Χρονικό όριο WebDAV (σε δευτερόλεπτα)</string>
+    <string name="sync_state_restored">Έγινε επαναφορά της κατάστασης συγχρονισμού για %d λογαριασμούς.</string>
+    <string name="sync_state_could_not_be_restored">Δεν ήταν δυνατή η επαναφορά της κατάστασης συγχρονισμού για %d λογαριασμούς.</string>
+    <string name="onboarding_data_title">Αφήστε μας να δημιουργήσουμε τον πρώτο σας λογαριασμό</string>
+    <string name="onboarding_restore_from_cloud">Επαναφορά από συγχρονισμό με το σύννεφο</string>
+    <string name="onboarding_restore_from_local">Επαναφορά τοπικού αντιγράφου ασφαλείας</string>
+    <string name="pref_sync_notification_summary">Ειδοποίηση σχετικά με την πρόοδο του συγχρονισμού</string>
+    <string name="pref_debug_logging_summary">Εγγραφή πληροφοριών εντοπισμού σφαλμάτων στο αρχείο καταγραφής συστήματος</string>
+    <string name="plan_custom_recurrence_info">Αποθηκεύστε πρώτα το πρότυπο. Στη συνέχεια, το σχέδιο θα ανοίξει στην εφαρμογή ημερολογίου, όπου μπορείτε να ορίσετε μια προσαρμοσμένη περιοδικότητα.</string>
+    <string name="menu_create_template_for_split">Νέο πρότυπο διαχωρισμού</string>
+    <string name="progress_validating_licence">Επικύρωση Άδειας</string>
+    <string name="licence_validation_error_expired">Η άδεια έληξε</string>
+    <string name="licence_validation_error_device_limit_exceeded">Έγινε υπέρβαση του ορίου συσκευών. Καταργήστε την άδεια χρήσης από κάποια άλλη συσκευή.</string>
+    <string name="button_validate">Επικύρωση</string>
+    <string name="licence_key">Κλειδί άδειας χρήσης</string>
+    <string name="licence_removal_information">Εάν δεν χρειάζεστε πλέον την αναβαθμισμένη λειτουργικότητα σε αυτήν τη συσκευή, μπορείτε να καταργήσετε το κλειδί άδειας χρήσης. Αυτό ελευθερώνει το κλειδί για ενεργοποίηση σε μία άλλη συσκευή. Το κλειδί μπορεί να ενεργοποιηθεί σε έως και %d συσκευές.</string>
+    <string name="progress_removing_licence">Κατάργηση άδειας χρήσης</string>
+    <string name="licence_removal_success">Το κλειδί άδειας χρήσης απελευθερώθηκε με επιτυχία από αυτήν τη συσκευή.</string>
+    <string name="professional_key">Επαγγελματικό κλειδί</string>
+    <string name="n_months">%d μήνες</string>
+    <string name="eu_vat_info">Για τους κατοίκους της Ευρωπαϊκής Ένωσης οι τιμές που εμφανίζονται δεν περιλαμβάνουν ΦΠΑ.</string>
+    <string name="valid_until">Μέχρι %s</string>
+    <!-- %1$s date, %2$s price  -->
+    <string name="extend_until">Επέκταση μέχρι %1$s για %2$s</string>
+    <string name="extended_upgrade_goodie_github">Επιπλέον %d μήνες χορηγούνται για μια φορά σε χρήστες που κατέχουν ήδη την Εκτεταμένη Άδεια</string>
+    <string name="switch_to_yearly" tools:ignore="UnusedResources">Μετάβαση σε ετήσια συνδρομή</string>
+    <string name="switch_to_monthly" tools:ignore="UnusedResources">Μετάβαση σε μηνιαία συνδρομή</string>
+    <string name="extend_validity">Επέκταση ισχύος</string>
+    <string name="progress_dialog_fetching_data_from_sync_backend">Λήψη δεδομένων από απομακρυσμένο σύστημα υποστήριξης. Αυτό μπορεί να διαρκέσει λίγο.</string>
+    <string name="donate_button_invoice">Τιμολόγιο</string>
+    <string name="auto_fill_account_from_aggregate_only">Μόνο όταν ξεκινούν από συνολικό λογαριασμό.</string>
+    <string name="sync_auth_exception">Η εξουσιοδότηση απέτυχε.</string>
+    <string name="sync_login_again">Συνδεθείτε ξανά.</string>
+    <plurals name="delete_success">
+        <item quantity="one">Ένα αντικείμενο διαγράφηκε με επιτυχία.</item>
+        <item quantity="other">%d αντικείμενα διαγράφηκαν με επιτυχία.</item>
+    </plurals>
+    <string name="feature_deprecated">Καταργήθηκε</string>
+    <string name="pref_protection_device_lock_screen_title">Οθόνη κλειδώματος συσκευής</string>
+    <string name="pref_warning_only_one_protection">Για να μπορέσετε να χρησιμοποιήσετε την προστασία από %1$s, πρέπει να απενεργοποιήσετε την προστασία από %2$s.</string>
+    <string name="warning_device_lock_screen_not_set_up_1">Η ασφαλής οθόνη κλειδώματος συσκευής δεν έχει ρυθμιστεί.</string>
+    <string name="warning_device_lock_screen_not_set_up_2">Μεταβείτε στην ενότητα %s για να ρυθμίσετε την οθόνη κλειδώματος.</string>
+    <string name="menu_history_show_balance">Εμφάνιση υπολοίπου</string>
+    <string name="menu_history_transfers">Συμπερίληψη μεταφορών</string>
+    <string name="menu_history">Ιστορικό</string>
+    <!-- A label indicating the color for the sum of expenses -->
+    <string name="history_chart_out_label">Δαπάνες</string>
+    <!-- A label indicating the color for the sum of income -->
+    <string name="history_chart_in_label">Έσοδα</string>
+    <string name="menu_history_totals">Εμφάνιση συνόλων</string>
+    <string name="pref_home_currency_title">Εγχώριο νόμισμα</string>
+    <string name="grand_total">Γενικό σύνολο</string>
+    <string name="menu_original_amount">Αρχικό ποσό</string>
+    <string name="menu_equivalent_amount">Ισοδύναμο ποσό</string>
+    <string name="warning_split_transactions">Οι επιλεγμένες συναλλαγές θα ομαδοποιηθούν σε μία διαιρεμένη συναλλαγή. Οι πληροφορίες ημερομηνίας τους θα χαθούν, δηλαδή θα αντικατασταθούν από τον μέσο όρο τους.</string>
+    <string name="warning_ungroup_split_transactions">Οι επιλεγμένες διαιρεμένες συναλλαγές θα απομαδοποιηθούν, δηλαδή τα διαχωρισμένα τμήματα θα γίνουν κανονικές συναλλαγές.</string>
+    <!-- This is the label for the action that breaks up a split transaction into its parts. -->
+    <string name="menu_ungroup_split_transaction">Κατάργηση διαίρεσης</string>
+    <string name="ungroup_split_transaction_success">Η διαιρεμένη συναλλαγή καταργήθηκε με επιτυχία.</string>
+    <string name="pref_transaction_time_summary">Να επιτρέπεται ο ορισμός του ακριβούς χρόνου συναλλαγής.</string>
+    <string name="pref_value_date_summary">Να επιτρέπεται ο ορισμός ημερομηνίας αξίας εκτός από την ημερομηνία δέσμευσης. Ο χρόνος συναλλαγής θα είναι κρυφός. Αυτή η ρύθμιση δεν εφαρμόζεται σε λογαριασμούς μετρητών.</string>
+    <!-- the date on which the transaction took place, aka transaction date, as opposed to value date -->
+    <string name="booking_date">Ημερομηνία Δέσμευσης</string>
+    <!-- the date when the entry to an account is considered effective in accounting (https://en.wikipedia.org/wiki/Value_date) as opposed to booking date -->
+    <string name="value_date">Ημερομηνία αξίας</string>
+    <string name="gdpr_consent_button_no">Πληρωμή για την έκδοση χωρίς διαφημίσεις</string>
+    <string name="sort_order">Σειρά ταξινόμησης</string>
+    <string name="navigation_drawer_accounts_title">Διαχείριση λογαριασμών</string>
+    <string name="pref_sync_wifi_only_summary">Συγχρονισμός μόνο σε Wi-Fi</string>
+    <!-- title of an entry on the Settings screen that shows information on how to contribute to the My Expenses Translations Project -->
+    <string name="pref_translation_title">Μετάφραση</string>
+    <!-- Short label for the amount input where user can set either saving goal or credit limit -->
+    <string name="goal_or_limit">Στόχος / Όριο</string>
+    <string name="saving_goal">Στόχος Αποταμίευσης</string>
+    <string name="credit_limit">Πιστωτικό όριο</string>
+    <string name="clear_all_filters">Απαλοιφή όλων των φίλτρων</string>
+    <string name="menu_budget">Προϋπολογισμός</string>
+    <string name="dialog_title_edit_budget">Επεξεργασία προϋπολογισμού</string>
+    <string name="budget_table_header_budgeted">Προϋπολογισμένο</string>
+    <string name="budget_table_header_allocated">Κατανεμημένο</string>
+    <string name="budget_table_header_spent">Ξοδεύτηκε</string>
+    <string name="budget_allocated_amount">Κατανεμημένο ποσό</string>
+    <!-- Description for button that allows to clear the selected method -->
+    <string name="content_description_clear_method">Απαλοιφή μεθόδου</string>
+    <!-- Description for button that allows to clear the selected category -->
+    <string name="content_description_clear_category">Απαλοιφή κατηγορίας</string>
+    <string name="currency_code">Κώδικας</string>
+    <string name="dialog_title_new_currency">Νέο νόμισμα</string>
+    <string name="currency_still_used">Το νόμισμα χρησιμοποιείται, δεν μπορεί να διαγραφεί.</string>
+    <string name="pref_security_export_passphrase_title">Φράση πρόσβασης για αντίγραφα ασφαλείας</string>
+    <string name="input_label_passphrase">Φράση Πρόσβασης</string>
+    <string name="button_label_no_encryption">Χωρίς κρυπτογράφηση</string>
+    <!-- this resource is used to join a series of alternatives between which user can choose, like "A or B or C" -->
+    <string name="joining_or">ή</string>
+    <!-- Action of closing an account. A closed account does not allow any modifications on its data. -->
+    <string name="menu_close">Κλείσιμο</string>
+    <!-- Action of re-opening an account that had previously been closed. A closed account does not allow any modifications on its data. -->
+    <string name="menu_reopen">Άνοιγμα ξανά</string>
+    <!-- Menu entry for opening a list of all hidden accounts. -->
+    <string name="menu_hidden_accounts">Κρυφοί λογαριασμοί</string>
+    <!-- Content description for icon that indicates that an account has been closed. A closed account does not allow any modifications on its data. -->
+    <string name="content_description_closed">Κλειστός</string>
+    <string name="translated_by">Μεταφράστηκε από</string>
+    <string name="content_description_dates_are_linked">Η ημερομηνία δέσμευσης και η ημερομηνία αξίας ενημερώνονται μαζί</string>
+    <string name="content_description_dates_are_not_linked">Η ημερομηνία δέσμευσης και η ημερομηνία αξίας δεν ενημερώνονται μαζί</string>
+    <string name="pref_category_exchange_rates">Συναλλαγματικές ισοτιμίες</string>
+    <string name="budget_filter_all_categories">Όλες οι κατηγορίες</string>
+    <string name="budget_filter_all_methods">Όλοι οι μέθοδοι</string>
+    <string name="budget_filter_all_tags">Όλες οι ετικέτες</string>
+    <string name="menu_edit_budget">Επεξεργασία προϋπολογισμού</string>
+    <string name="tags_create_or_select">Δημιουργία ή επιλογή ετικετών</string>
+    <string name="pref_manage_tags_summary">Προσθήκη, επεξεργασία, διαγραφή ετικετών.</string>
+    <string name="dialog_title_warning_delete_tag">Διαγραφή ετικέτας;</string>
+    <string name="menu_edit_tag">Επεξεργασία ετικέτας</string>
+    <!-- This appears in menu and on buttons and represent the action "to tag" as put a tag on a transaction -->
+    <string name="menu_tag">Ετικέτα</string>
+    <!-- Option for a preference that allows to decide how the time will be set for a new instance of a recurring transaction -->
+    <string name="pref_planner_manual_time_noon">12 μ.μ. (μεσημέρι)</string>
+    <!-- Title in Settings screen, and title of dynamically loaded feature module -->
+    <string name="title_scan_receipt_feature">Σάρωση απόδειξης</string>
+    <!-- If this mode is active, the action button will open the camera for scanning a receipt  -->
+    <string name="menu_scan_mode">Λειτουργία σάρωσης</string>
+    <!-- Button that triggers the scan operation -->
+    <string name="button_scan">Σάρωση</string>
+    <string name="pref_ocr_date_formats_title">Μορφές ημερομηνίας</string>
+    <string name="pref_ocr_time_formats_title">Μορφές ώρας</string>
+    <!-- Title of a section on the Settings screen where each entry corresponds to a subsection dedicated to one feature (functionality)  -->
+    <string name="pref_category_title_features">Χαρακτηριστικά</string>
+    <!-- Title of a preference where user can select between Ml Kit and Tesseract as Engine for Optical character recognition -->
+    <string name="pref_ocr_engine_title">Μηχανή αναγνώρισης κειμένου</string>
+    <!-- Title of a preference where user can select language for text recognition with Tesseract -->
+    <string name="pref_tesseract_language_title">Γλώσσα για το Tesseract</string>
+    <!-- %s is replaced with language -->
+    <string name="tesseract_download_confirmation">Θέλετε να κάνετε λήψη δεδομένων αναγνώρισης κειμένου για το %s;</string>
+    <!-- %s is replaced with language -->
+    <string name="download_completed">Η λήψη (%s) ολοκληρώθηκε.</string>
+    <!-- %s is replaced with information on the engine or application used for running text recognition -->
+    <string name="ocr_recognition_info">Εκτέλεση αναγνώρισης κειμένου με %s</string>
+    <string name="ocr_download_info">Η δυνατότητα αναγνώρισης κειμένου παρέχεται από μια εξωτερική εφαρμογή.</string>
+    <!-- %s is replaced with the title of the preference for setting a passphrase for backups (pref_security_export_passphrase_title) -->
+    <string name="warning_unencrypted_backup">Ενώ τα δεδομένα σας προστατεύονται από μη εξουσιοδοτημένη πρόσβαση σε αυτήν τη συσκευή, τα αντίγραφα ασφαλείας δημιουργούνται χωρίς κρυπτογράφηση, εκτός εάν ρυθμίσετε τις παραμέτρους του %s.</string>
+    <string name="crash_reports_user_info">\"{app_name}\" θα διαβιβάζουν εκθέσεις σχετικά με τα λάθη εφαρμογής αυτόματα στους προγραμματιστές, που τους επιτρέπει να διορθώσουν προβλήματα πιο γρήγορα.</string>
+    <string name="pref_category_title_crash_reports">Αναφορές σφαλμάτων</string>
+    <string name="pref_enable_acra">Επιτρέπεται η αυτόματη αποστολή των αναφορές σφαλμάτων</string>
+    <string name="pref_acra_user_email">Διεύθυνση ηλεκτρονικού ταχυδρομείου του χρήστη που θα συμπεριληφθεί στην αναφορά σφαλμάτων</string>
+    <string name="pref_acra_user_email_summary">Παρακαλούμε εισάγετε τη Διεύθυνση ηλεκτρονικού ταχυδρομείου σας, αν είστε πρόθυμοι να βοηθήσετε στον εντοπισμό σφαλμάτων και να μας επιτρέψετε να επικοινωνήσουμε μαζί σας.</string>
+    <string name="bug_fixes">Διορθώσεις σφαλμάτων</string>
+    <string name="new_version">Νέα έκδοση</string>
+    <string name="pref_news_title">Νέα</string>
+    <string name="debt_managment">Διαχείριση χρέους</string>
+    <string name="warning_party_delete_debt">Κατά τη διαγραφή αυτού του συμβαλλόμενου μέρους, θα διαγραφούν και οι οφειλές που έχουν οριστεί γι\' αυτό.</string>
+    <string name="pref_feature_uninstall_title">Ζητήστε απεγκατάσταση λειτουργιών και γλωσσών</string>
+    <string name="pref_feature_uninstall_summary">Το Play Store προσπαθεί να αφαιρέσει αυτές τις ενότητες στο παρασκήνιο.</string>
+    <string name="account_deleted">Ο λογαριασμός έχει διαγραφεί</string>
+    <string name="licence_has_expired_n_days">Το επαγγελματικό σας κλειδί έχει λήξει πριν από %d ημέρες.</string>
+    <string name="synchronization_postponed">Ο συγχρονισμός αναβάλλεται.</string>
+    <string name="budget_exceeded_error_2">Αυξήστε το προϋπολογισμένο ποσό ή καταργήστε χρήματα από άλλες κατηγορίες.</string>
+    <string name="menu_new_debt">Νέο χρέος</string>
+    <plurals name="debt_mapped_transactions">
+        <item quantity="one">Το χρέος %1$s έχει %2$d αντιστοιχισμένη συναλλαγή.</item>
+        <item quantity="other">Το χρέος %1$s έχει %2$d αντιστοιχισμένες συναλλαγές.</item>
+    </plurals>
+    <string name="cb_label_merge_accounts">Συγχώνευση λογαριασμών</string>
+    <string name="scan_result_no_amount">Δεν βρέθηκε ποσό</string>
+    <string name="scan_result_no_date">Δεν βρέθηκε ημερομηνία</string>
+    <string name="scan_result_no_payee">Δεν βρέθηκε δικαιούχος πληρωμής</string>
+    <string name="debt_owes_me">%s μου χρωστάει</string>
+    <string name="warning_plan_instance_delete">Η συναλλαγή που δημιουργήθηκε για την επιλεγμένη ημερομηνία θα διαγραφεί.</string>
+    <string name="object_sealed_debt">Το αντικείμενο αναφέρεται σε κλειστό χρέος.</string>
+    <string name="debt_I_owe">Χρωστάω %s</string>
+    <string name="debts">Χρέη</string>
+    <string name="warning_delete_category_with_budget">Για τουλάχιστον μία επιλεγμένη κατηγορία, υπάρχουν πιστώσεις προϋπολογισμού, οι οποίες θα διαγραφούν επίσης.</string>
+    <string name="onboarding_ui_title">Το {app_name} προσαρμόζεται στις προτιμήσεις σας</string>
+    <string name="split_transaction_not_possible">Μόνο οι συναλλαγές που έχουν τον ίδιο λογαριασμό, δικαιούχο πληρωμής και κατάσταση μπορούν να ομαδοποιηθούν σε μία συναλλαγή διαίρεσης.</string>
+    <string name="licence_expires_tomorrow">Το επαγγελματικό κλειδί σας θα λήξει αύριο.</string>
+    <string name="licence_expires_today">Το επαγγελματικό σας κλειδί λήγει σήμερα.</string>
+    <string name="budget_exceeded_error_1_1">Όλα εκτός από %s του προϋπολογισμού σας έχουν διατεθεί σε άλλες κατηγορίες.</string>
+    <plurals name="import_categories_icons_updated">
+        <item quantity="one">Μια κατηγορία ενημερώθηκε με το εικονίδιο.</item>
+        <item quantity="other">%1$d κατηγορίες ενημερώθηκαν με τα εικονίδια.</item>
+    </plurals>
+    <string name="contributed_by">Συνεισφορά από %s</string>
+    <string name="ui_refinement">Βελτίωση του περιβάλλοντος εργασίας χρήστη</string>
+    <string name="performance_enhancement" tools:ignore="UnusedResources">Βελτίωση απόδοσης</string>
+    <string name="stability_improvements" tools:ignore="UnusedResources">Βελτιώσεις σταθερότητας</string>
+    <string name="backup_save_to_sync_backend">Αποθήκευση στο %s</string>
+    <string name="split_transaction_group_success">%1$d οι συναλλαγές ομαδοποιήθηκαν με επιτυχία σε μία συναλλαγή διαίρεσης.</string>
+    <string name="licence_expires_n_days">Το επαγγελματικό σας κλειδί θα λήξει σε %d ημέρες.</string>
+    <string name="licence_expired_yesterday">Το επαγγελματικό σας κλειδί έληξε χθες.</string>
+    <string name="select_package">Επιλέξτε πακέτο άδειας.</string>
+    <string name="debt">Χρέος</string>
+    <string name="title_activity_debt_overview">Επισκόπηση χρέους</string>
+    <string name="budget_exceeded_error_1_2">Όλος ο προϋπολογισμός σας έχει διατεθεί σε άλλες κατηγορίες.</string>
+    <string name="dialog_title_purge_backups">Εκκαθάριση παλιών αντιγράφων ασφαλείας</string>
+    <string name="menu_reconfigure">Επαναδιαμόρφωση</string>
+    <string name="dialog_contrib_trial_info">Η τρέχουσα κατάσταση άδειας χρήσης (%1$s) σάς επιτρέπει να δοκιμάσετε το %2$s για %3$d ημέρες (μέχρι τις %4$s).</string>
+    <string name="dialog_contrib_trial_info_play">Αυτή η δωρεάν δοκιμή ποτέ δεν θα μετατραπεί σε κανένα είδος συνδρομής.</string>
+    <string name="dialog_contrib_subscription_info_play">Αυτή η συνδρομή τίθεται σε άμεση ισχύ, χρεώνεται μηνιαία ή ετήσια και μπορεί να ακυρωθεί ανά πάσα στιγμή.</string>
+    <string name="sub_budget_exceeded_error_1_2">Όλο το ποσό που διατίθεται στην κύρια κατηγορία έχει διατεθεί σε άλλες υποκατηγορίες.</string>
+    <string name="sub_budget_exceeded_error_1_1">Όλα εκτός από %s του ποσού που διατίθεται στην κύρια κατηγορία έχουν διατεθεί σε άλλες υποκατηγορίες.</string>
+    <string name="dialog_confirm_sync_remove_backend">Το απομακρυσμένο backend %s θα αφαιρεθεί. Αυτό δεν θα επηρεάσει δεδομένα που αποθηκεύονται τοπικά ή απομακρυσμένα, αλλά η κατάσταση συγχρονισμού χάνεται.</string>
+    <string name="pref_security_export_passphrase_summary">Τα αντίγραφα ασφαλείας θα κρυπτογραφούνται με αυτήν τη φράση πρόσβασης</string>
+    <string name="pref_ocr_total_indicators_title">Δείκτες για το συνολικό ποσό</string>
+    <string name="budget_date_end_after_start">Η ημερομηνία λήξης του προϋπολογισμού πρέπει να είναι μετά την ημερομηνία έναρξης.</string>
+    <string name="dialog_multi_tag_clear">Όλες οι ετικέτες θα καταργηθούν από τις επιλεγμένες συναλλαγές.</string>
+    <string name="exchange_rate_not_supported">Ο διαμορφωμένος πάροχος συναλλαγματικής ισοτιμίας δεν παρέχει την τιμή %1$s: %2$s. Μπορείτε να προσπαθήσετε να επιλέξετε διαφορετικό από τις ρυθμίσεις.</string>
+    <string name="dialog_title_warning_delete_budget">Διαγραφή προϋπολογισμού;</string>
+    <string name="no_budgets">Ορίστε τον πρώτο σας προϋπολογισμό πατώντας το κουμπί +.</string>
+    <string name="sync_backend_is_not_encrypted">Το απομακρυσμένο backend δεν είναι κρυπτογραφημένο.</string>
+    <string name="request_for_invoice">Αίτηση τιμολογίου</string>
+    <string name="pref_criterion_future_current">Τρέχουσα ώρα</string>
+    <string name="discover_feature_fab_long_press" tools:ignore="UnusedResources">Πατήστε παρατεταμένα το κυνούμενο κουμπί για να ανοίξετε απευθείας τη φόρμα για μεταφορές, διαχωρισμένες συναλλαγές ή έσοδα.</string>
+    <string name="pref_clone_with_current_date_summary_off">Οι κλωνοποιημένες συναλλαγές διατηρούν την αρχική ημερομηνία</string>
+    <string name="confirmation_load_template_discard_data">Τα υπάρχοντα δεδομένα φόρμας θα απορριφθούν.</string>
+    <string name="unmapped_filter_only_single">Το φίλτρο \"Χωρίς χαρτογράφηση\" δεν μπορεί να συμπεριληφθεί σε πολλαπλές επιλογές</string>
+    <string name="plan_automatic_without_amount_hint">Το σχέδιο χωρίς ποσό δεν πρέπει να αποθηκεύεται με αυτόματη εκτέλεση προγράμματος</string>
+    <string name="no_sync_backends">Χωρίς backend συγχρονισμού</string>
+    <string name="passphrase_for_synchronization">Εισαγάγετε μια φράση πρόσβασης, εάν θέλετε τα δεδομένα συγχρονισμού σε αυτό το backend να είναι κρυπτογραφημένα.</string>
+    <string name="object_sealed">Το αντικείμενο αναφέρεται σε κλειστό λογαριασμό.</string>
+    <string name="content_description_edit_plan">Επεξεργασία προγράμματος στην εφαρμογή ημερολογίου</string>
+    <string name="budget_under_allocated_error">%s έχουν ήδη κατανεμηθεί σε κατηγορίες. Εάν δεν αφαιρέσετε χρήματα από αυτά, πρέπει τουλάχιστον να προϋπολογισμό αυτό το ποσό.</string>
+    <string name="roadmap_vote">Ψηφοφορία χάρτη πορείας</string>
+    <string name="menu_create_budget">Νέος προϋπολογισμός</string>
+    <string name="sync_io_exception_unlocking">Σφάλμα κατά την κατάργηση κλειδώματος από το απομακρυσμένο backend.</string>
+    <string name="dialog_multi_tag_append">Προσθέστε νέες ετικέτες σε υπάρχουσες ετικέτες</string>
+    <string name="remapping_result">Οι επιλεγμένες συναλλαγές αναδιατυπώθηκαν.</string>
+    <string name="pref_group_header_show_details_summary">Εμφάνιση αθροισμάτων λεπτομερειών στην κεφαλίδα της ομάδας</string>
+    <string name="warning_link_transfer">Οι δύο επιλεγμένες συναλλαγές θα συνδεθούν ως μεταφορά. Οι πληροφορίες δικαιούχου/πληρωτή και κατηγορίας θα διαγραφούν.</string>
+    <string name="pref_exchange_rate_provider_summary">Επιλέξτε πάροχο για λήψη των συναλλαγματικών ισοτιμιών</string>
+    <string name="dialog_multi_tag">Όλες οι επιλεγμένες συναλλαγές θα επισημαίνονται με %s.</string>
+    <string name="remap_category">Όλες οι επιλεγμένες συναλλαγές θα αντιστοιχιστούν στην κατηγορία %s.</string>
+    <string name="pref_sync_changes_immediately_summary">Γράψτε τοπικές αλλαγές αμέσως στο backend</string>
+    <string name="warning_account_for_transaction_is_closed">Δεν είναι δυνατή η επεξεργασία τουλάχιστον μιας από τις επιλεγμένες συναλλαγές:</string>
+    <string name="currency_code_already_definded">Ο κωδικός νομίσματος έχει ήδη οριστεί.</string>
+    <string name="pref_backup_cloud_summary">Εκτός από την τοπική αποθήκευση στη συσκευή, το αρχείο αντιγράφου ασφαλείας μπορεί να αντιγραφεί σε ένα απομακρυσμένο backend.</string>
+    <string name="menu_create_sync_backend">Νέο backend συγχρονισμού</string>
+    <string name="title_webui">Διεπαφή χρήστη Ιστού</string>
+    <string name="sync_io_exception_locking">Το απομακρυσμένο backend είναι κλειδωμένο ή δεν μπορεί να κλειδωθεί.</string>
+    <string name="link_account_failure_2">Υπάρχει ήδη ένας λογαριασμός με το ίδιο uuid στο απομακρυσμένο backend.</string>
+    <string name="budget_filter_all_parties">Όλα τα μέρη</string>
+    <string name="warning_no_account">Τουλάχιστον ένας λογαριασμός πρέπει να είναι ορατός και ανοιχτός για τη δημιουργία νέων συναλλαγών.</string>
+    <string name="auto_fill_focus">Ορίστε την εστίαση στον δικαιούχο πληρωμής</string>
+    <string name="budget_onetime">Μια φορά</string>
+    <string name="warning_synced_account_cannot_be_closed">Δεν είναι δυνατό να κλείσει ένας λογαριασμός που συνδέεται με ένα backend συγχρονισμού</string>
+    <string name="recurrence_last_day_of_month">Τελευταία μέρα</string>
+    <string name="warning_synchronization_select_parent" tools:ignore="UnusedResources">Ο φάκελος που έχετε επιλέξει αντιστοιχεί σε έναν λογαριασμό υπάρχοντος συστήματος υποστήριξης. Πρέπει να επιλέξετε τον γονικό φάκελο για να επαναχρησιμοποιήσετε αυτό το backend.</string>
+    <string name="remap_account">Όλες οι επιλεγμένες συναλλαγές θα αντιστοιχιστούν στο λογαριασμό %s.</string>
+    <string name="pref_ocr_total_indicators_summary">Μια λίστα συμβολοσειρών, οι οποίες προσδιορίζουν τη συνολική αξία σε μια απόδειξη. Βάλτε κάθε τιμή σε μια νέα γραμμή. Αφήστε κενό για να επαναφέρετε την προεπιλεγμένη τιμή.</string>
+    <string name="pref_clone_with_current_date_summary_on">Οι κλωνοποιημένες συναλλαγές έχουν τρέχουσα ημερομηνία</string>
+    <string name="warning_delete_budget">Ο προϋπολογισμός \"%1$s\" θα διαγραφεί.</string>
+    <string name="onboarding_privacy_title">Τα δεδομένα σας παραμένουν στα χέρια σας</string>
+    <string name="dialog_multi_tag_replace">Αντικαταστήστε τις υπάρχουσες ετικέτες με νέες ετικέτες</string>
+    <string name="account_widget_configuration_sum">Τύπος εμφανιζόμενου αθροίσματος</string>
+    <string name="active_tags">Ενεργές ετικέτες</string>
+    <string name="menu_budget_allocated_only">Εμφάνιση μόνο κατηγοριών με κατανομή</string>
+    <string name="pref_criterion_future_end_of_day">Τέλος της ημέρας</string>
+    <string name="remap_method">Όλες οι επιλεγμένες συναλλαγές θα αντιστοιχιστούν στη μέθοδο %s.</string>
+    <string name="pref_clone_with_current_date_title">Ημερομηνία κλωνοποιημένων συναλλαγών</string>
+    <plurals name="warning_delete_tag">
+        <item quantity="one">Η ετικέτα %1$s αντιστοιχίζεται σε μία συναλλαγή. Πρέπει να διαγραφεί;</item>
+        <item quantity="other">Η ετικέτα %1$s αντιστοιχίζεται σε %2$d συναλλαγές. Πρέπει να διαγραφεί;</item>
+    </plurals>
+    <string name="synchronization_end_success">%1$d Απομακρυσμένες αλλαγές γράφτηκαν στην τοπική βάση δεδομένων. %2$d οι τοπικές αλλαγές γράφτηκαν σε απομακρυσμένο backend.</string>
+    <string name="button_label_clone_and_remap">Κλώνος και αναδιατύπωση</string>
+    <string name="auto_backup_cloud_success">Το αρχείο αντιγράφου ασφαλείας %1$s αποθηκεύτηκε με επιτυχία στο backend %2$s.</string>
+    <string name="pref_planner_manual_time_title">Ώρα για μη αυτόματη προγραμματισμένη συναλλαγή</string>
+    <string name="sync_backend_wrong_passphrase">Το απομακρυσμένο backend φαίνεται κρυπτογραφημένο με διαφορετική φράση πρόσβασης.</string>
+    <string name="new_tag_hint">Εισάγετε τη νέα ετικέτα</string>
+    <string name="template_default_action_without_amount_hint">Το πρότυπο χωρίς ποσό πρέπει να αποθηκευτεί με την προεπιλεγμένη ενέργεια \"Επεξεργασία\"</string>
+    <string name="language_download_requested">Ζητούνται μεταφράσεις για τη γλώσσα %s από το Play Store</string>
+    <string name="sub_budget_under_allocated_error">%s έχουν ήδη διατεθεί σε υποκατηγορίες. Εάν δεν αφαιρέσετε χρήματα από αυτά, πρέπει τουλάχιστον να διαθέσετε αυτό το ποσό στην κύρια κατηγορία.</string>
+    <string name="content_description_download_exchange_rate">Λήψη συναλλαγματικής ισοτιμίας</string>
+    <string name="advance_exexcution_in_days">Εκ των προτέρων εκτέλεση (σε ημέρες)</string>
+    <string name="budget_filter_all_accounts">Όλοι οι λογαριασμοί</string>
+    <string name="sync_backend_is_encrypted">Το απομακρυσμένο backend είναι κρυπτογραφημένο. Πρέπει να καθορίσετε μια φράση πρόσβασης.</string>
+    <string name="account_widget_configuration">Διαμόρφωση widget λογαριασμού</string>
+    <string name="progress_dialog_checking_sync_backend">Επαλήθευση συστήματος υποστήριξης</string>
+    <string name="app_restart_required">Η νέα διαμόρφωση απαιτεί την επανεκκίνηση της εφαρμογής για να τεθεί σε ισχύ.</string>
+    <string name="warning_backup_protected">Το αρχείο θα προστατεύεται από τη φράση πρόσβασης.</string>
+    <string name="pref_manage_sync_backends_summary">Προσθέστε backend για συγχρονισμό λογαριασμών (%s).</string>
+    <string name="backup_wrong_password">Το αντίγραφο ασφαλείας φαίνεται κρυπτογραφημένο με διαφορετική φράση πρόσβασης.</string>
+    <string name="unmapped">Χωρίς χαρτογράφηση</string>
+    <string name="budget_filter_all_states">Όλη η κατάσταση</string>
+    <string name="menu_save_and_new_content_description">Αποθηκεύστε τα δεδομένα, αφήστε τη φόρμα ανοιχτή για τη δημιουργία μιας νέας συναλλαγής με τα ίδια δεδομένα.</string>
+    <string name="warning_balance_account_delete">Εάν προχωρήσετε, όλες οι συμφωνημένες συναλλαγές αυτού του λογαριασμού θα διαγραφούν από τη βάση δεδομένων και δεν θα μπορείτε να τις επαναφέρετε.</string>
+    <string name="synchronization_select_folder_dialog_title">Επιλέξτε έναν υπάρχοντα φάκελο ή δημιουργήστε έναν νέο</string>
+    <string name="sync_io_error_cannot_connect">Δεν είναι δυνατή η σύνδεση στο backend συγχρονισμού.</string>
+    <string name="clone_and_remap_result">Οι επιλεγμένες συναλλαγές κλωνοποιήθηκαν και αναδιατυπώθηκαν.</string>
+    <string name="menu_remap">Αναδιατύπωση</string>
+    <string name="pref_plan_executor_time_title">Ώρα ειδοποίησης προγραμματιστή</string>
+    <string name="pref_criterion_futur_title">Κριτήριο για μελλοντικές συναλλαγές</string>
+    <string name="discover_feature_expense_income_switch" tools:ignore="UnusedResources">Χρησιμοποιήστε αυτό το κουμπί εναλλαγής για να καταγράψετε έσοδα.</string>
+    <string name="dialog_synced_to_other">Ένας λογαριασμός με το uuid %s υπάρχει ήδη στην τοπική βάση δεδομένων και συνδέεται με διαφορετικό απομακρυσμένο backend.</string>
+    <string name="single_feature_info">Εναλλακτικά μπορείτε να αγοράσετε απεριόριστη πρόσβαση μόνο σε αυτήν τη δυνατότητα.</string>
+    <string name="pref_planner_manual_time_current">Ώρα εφαρμογής</string>
+    <string name="merge_parties_select">Επιλέξτε όνομα συγχωνευμένου συμβαλλόμενου μέρους</string>
+    <string name="scan_result_multiple_candidates_dialog_title">Βρέθηκαν πολλοί υποψήφιοι. Παρακαλώ επιλέξτε:</string>
+    <string name="backup_is_encrypted">Το αντίγραφο ασφαλείας είναι κρυπτογραφημένο. Για να το αποκρυπτογραφήσετε, πρέπει να καθορίσετε τη φράση πρόσβασης.</string>
+    <string name="onboarding_privacy_intro">Τα οικονομικά σας δεδομένα δεν αποστέλλονται σε κανέναν διακομιστή, ούτε χειρίζονται ούτε εμάς ούτε τρίτοι.</string>
+    <string name="remap_payee">Όλες οι επιλεγμένες συναλλαγές θα αντιστοιχιστούν στον πληρωτή / δικαιούχο πληρωμής %s.</string>
+    <string name="dialog_sync_link">Ένας λογαριασμός με το uuid %s υπάρχει τόσο στην τοπική βάση δεδομένων όσο και στο απομακρυσμένο backend. Όταν συνδέετε και τα δύο, πρέπει να αποφασίσετε, εάν, αρχικά, θέλετε να ανεβάσετε τοπικά δεδομένα στο απομακρυσμένο backend ή να κατεβάσετε απομακρυσμένα δεδομένα στην τοπική βάση δεδομένων.</string>
+    <string name="feature_download_requested">Ζητείται η δυνατότητα %s από το Play Store.</string>
+    <string name="dialog_title_confirm_remap">Αλλαγή χαρτογράφησης (%s);</string>
+    <string name="remap_empty_list">Δεν βρέθηκε κανένα στοιχείο, το οποίο μπορεί να αντιστοιχιστεί σε όλες τις επιλεγμένες συναλλαγές.</string>
+    <string name="feature_downloaded">Το χαρακτηριστικό %s έχει εγκατασταθεί.</string>
+    <string name="split_transaction_one_success">Η συναλλαγή μετατράπηκε επιτυχώς σε διαχωρισμό.</string>
+    <string name="pref_exchange_rate_provider_title">Πάροχος συναλλαγματικής ισοτιμίας</string>
+    <string name="sub_budget_exceeded_error_2">Αυξήστε το ποσό που διατίθεται στην κύρια κατηγορία ή αφαιρέστε χρήματα από άλλες υποκατηγορίες.</string>
+    <string name="account_widget_configuration_sum_total">Συμπεριλάβετε μελλοντικές συναλλαγές</string>
+    <string name="new_balance">Νέα ισορροπία</string>
+    <string name="pref_unmapped_transaction_as_transfer_title">Μη κατανεμημένες συναλλαγές</string>
+    <string name="github_sponsors">Κλειδιά άδειας χρήσης παρέχονται επίσης στο &lt;a href=%s&gt;Github Sponsors&lt;/a&gt;.</string>
+    <string name="select_template">Επιλέξτε πρότυπο</string>
+    <string name="budget_only_current_period">Ορισμός μόνο για %s</string>
+    <string name="button_relink_keep_date">Επανασύνδεση, αλλά διατήρηση ημερομηνίας</string>
+    <string name="remove_from_group">Αφαίρεση από την ομάδα</string>
+    <string name="pref_exchange_rates_api_key_summary">Παρακαλείστε να εγγραφείτε με έναν δωρεάν λογαριασμό στο %s και να δώσετε το App ID σας</string>
+    <string name="orphaned_transaction_relink">Η συναλλαγή μπορεί να επανασυνδεθεί με το συμβάν στις %s.</string>
+    <string name="menu_aggregate_neutral_categories">Συγκέντρωση ουδέτερων κατηγοριών</string>
+    <string name="setup_completed">Η ρύθμιση ολοκληρώθηκε</string>
+    <string name="pref_backup_file_prefix_title">Πρόθεμα αρχείου</string>
+    <string name="menu_parent_category_selection">Επιλέξτε γονική κατηγορία με σύντομο πάτημα</string>
+    <string name="notifications_permission_required_auto_backup">Χορηγώντας την άδεια αποστολής ειδοποιήσεων, θα ενημερώνεστε για την αυτόματη δημιουργία αντιγράφων ασφαλείας.</string>
+    <string name="encrypt_database">Κρυπτογράφηση βάσης δεδομένων</string>
+    <string name="dialog_confirm_rollover_delete">Όλα τα μετακυλιόμενα ποσά για αυτήν την περίοδο θα διαγραφούν.</string>
+    <string name="merge_parties_strategy_delete">Τα διπλότυπα διαγράφονται.</string>
+    <string name="add_shortcut">Προσθήκη συντόμευσης</string>
+    <string name="budget_deleted">Ο προϋπολογισμός έχει διαγραφεί</string>
+    <string name="notifications_channel_required">Παρακαλώ ενεργοποιήστε το κανάλι %s.</string>
+    <string name="debt_paid_off_other">Το χρέος του/της %s εξοφλήθηκε.</string>
+    <string name="pref_unmapped_transaction_as_transfer_summary_on">υπολογίζονται ως μεταφορές</string>
+    <string name="warning_delete_default_transfer_category">Η κατηγορία %s έχει ρυθμιστεί ως προεπιλεγμένη κατηγορία μεταφοράς και δεν πρέπει να διαγραφεί.</string>
+    <string name="notifications_permission_required_webui">Χορηγώντας την άδεια αποστολής ειδοποιήσεων, μπορείτε να ελέγξετε την κατάσταση του διακομιστή ιστού.</string>
+    <string name="pref_attachment_mime_types_title">Επιτρεπόμενοι τύποι MIME για συνημμένα</string>
+    <string name="button_relink_update_date">Επανασύνδεση και ενημέρωση ημερομηνίας</string>
+    <string name="widget_title_budget">Ο προϋπολογισμός μου</string>
+    <string name="pref_mlkit_script_title">Δέσμη ενεργειών για το MlKit</string>
+    <string name="pref_copy_attachments_summary_on">Τα αρχεία αντιγράφονται στο φάκελο της εφαρμογής.</string>
+    <string name="database_is_encrypted">Η βάση δεδομένων είναι κρυπτογραφημένη.</string>
+    <string name="one_time_payment">Εφάπαξ πληρωμή</string>
+    <string name="pref_purge_backup_require_confirmation_summary">Εμφάνιση προτροπής επιβεβαίωσης πριν από την εκκαθάριση των αρχείων</string>
+    <string name="attachments">Συνημμένα</string>
+    <string name="budget_widget_configuration">Επιλέξτε προϋπολογισμό</string>
+    <plurals name="purge_backup_success">
+        <item quantity="one">Ένα παλιό αρχείο αντιγράφου ασφαλείας εκκαθαρίστηκε.</item>
+        <item quantity="other">%d παλιά αρχεία αντιγράφων ασφαλείας εκκαθαρίστηκαν.</item>
+    </plurals>
+    <string name="maximum_size">Μέγιστο μέγεθος</string>
+    <string name="budget_table_header_rollover">Μετακύλιση</string>
+    <string name="redesign">Επανασχεδιασμός</string>
+    <plurals name="purge_backup_failure">
+        <item quantity="one">Δεν ήταν δυνατή η διαγραφή ενός παλιού αρχείου αντιγράφου ασφαλείας.</item>
+        <item quantity="other">Δεν ήταν δυνατή η διαγραφή %d παλιών αρχείων αντιγράφων ασφαλείας.</item>
+    </plurals>
+    <string name="pref_csv_export_split_date_time_summary">Χρήση ξεχωριστών στηλών για ημερομηνία και ώρα</string>
+    <string name="budget_table_header_overspent">Υπέρβαση</string>
+    <string name="pref_copy_attachments_title">Αντιγραφή συνημμένων στο φάκελο της εφαρμογής</string>
+    <string name="read_from_data">Ανάγνωση από δεδομένα</string>
+    <string name="pref_csv_export_split_categories_summary">Χρήση ξεχωριστών στηλών για κάθε επίπεδο ιεραρχίας κατηγοριών</string>
+    <string name="purge_backups">Τα ακόλουθα παλιά αρχεία αντιγράφων ασφαλείας θα διαγραφούν:</string>
+    <string name="image_optimize_quality_summary">Ποιότητα 0 σημαίνει συμπίεση για το μικρότερο μέγεθος. 100 σημαίνει συμπίεση για μέγιστη οπτική ποιότητα.</string>
+    <string name="debt_borrow_additional">Δανείζομαι %s.</string>
+    <string name="notifications_permission_required_sync">Χορηγώντας την άδεια αποστολής ειδοποιήσεων, μπορείτε να παρακολουθείτε την πρόοδο των λειτουργιών συγχρονισμού.</string>
+    <string name="content_description_attachment">Συνημμένο</string>
+    <string name="debt_lend_additional">Δανείζω %s.</string>
+    <string name="default_transfer_category">Προεπιλεγμένη κατηγορία μεταφοράς</string>
+    <string name="rollover_edit_invalid">Το άθροισμα των μετακυλίσεων που αντιστοιχούν σε μια κατηγορία και των μετακυλίσεων που αντιστοιχούν σε υποκατηγορίες δεν μπορεί να υπερβαίνει το υπόλοιπο.</string>
+    <string name="optimize_image_file_size">Βελτιστοποίηση μεγέθους αρχείου εικόνας</string>
+    <string name="orphaned_transaction_info">Μια συναλλαγή συνδέεται με το πρόγραμμα για αυτήν την ημερομηνία, αλλά δεν υπάρχει συμβάν σε αυτή την ημερομηνία.</string>
+    <string name="orphaned_transaction_align_date">Προαιρετικά, η ημερομηνία που είναι αποθηκευμένη για τη συναλλαγή μπορεί επίσης να ευθυγραμμιστεί με την ημερομηνία του συμβάντος.</string>
+    <string name="debt_balance_they_owe">Ο/Η %1$s τώρα χρωστάει %2$s.</string>
+    <string name="pref_debug_logging_share_summary">Κοινή χρήση αρχείων καταγραφής</string>
+    <string name="debt_installment_pay">Πληρώνω μια δόση ύψους %s.</string>
+    <string name="notifications_permission_required_planner">Το <i>{app_name}</i> χρειάζεται άδεια για να σας στέλνει ειδοποιήσεις, όταν θα δημοσιεύονται μελλοντικές συναλλαγές.</string>
+    <string name="dialog_contrib_usage_limit_with_dialog">Με την τρέχουσα κατάσταση της άδειάς σας (%1$s), αυτός ο διάλογος θα εμφανίζεται σε κάθε χρήση.</string>
+    <string name="pref_unmapped_transaction_as_transfer_summary_off">υπολογίζονται ως έξοδα / έσοδα</string>
+    <string name="pref_csv_export_split_amount_summary">Χρήση ξεχωριστών στηλών για έσοδα και έξοδα</string>
+    <string name="debt_balance_i_owe">Τώρα χρωστάω %s.</string>
+    <string name="template_shortcut">Συντόμευση προτύπου</string>
+    <string name="merge_parties_strategy_group">Τα διπλότυπα ομαδοποιούνται ως εξαρτώμενα.</string>
+    <string name="encrypt_database_info">Η βάση δεδομένων θα κρυπτογραφηθεί με μια φράση πρόσβασης που δεν μπορεί να εξαχθεί από αυτήν τη συσκευή. Κατά συνέπεια, δεν θα δημιουργηθεί αντίγραφο ασφαλείας από την υπηρεσία δημιουργίας αντιγράφων ασφαλείας της συσκευής σας.</string>
+    <string name="search_account">Αναζήτηση λογαριασμού</string>
+    <string name="pref_purge_backup_keep_title">Μέγιστος αριθμός των πιο πρόσφατων αρχείων αντιγράφων ασφαλείας προς διατήρηση</string>
+    <string name="pref_copy_attachments_summary_off">Τα αρχεία δεν αντιγράφονται, αποθηκεύεται μόνο μια αναφορά.</string>
+    <string name="webui_warning_move_transaction">Η συναλλαγή θα μεταφερθεί στο λογαριασμό {account}.</string>
+    <string name="contrib_feature_category_tree_label">Αυθαίρετα βαθιά ιεραρχία κατηγοριών</string>
+    <string name="show_duplicates">Εμφάνιση διπλότυπων</string>
+    <string name="debt_paid_off_self">Το χρέος μου εξοφλήθηκε.</string>
+    <string name="select_all_list_too_large">Η εντολή %s δεν είναι διαθέσιμη επειδή η λίστα έχει φορτωθεί μόνο μερικώς. Παρακαλούμε χρησιμοποιήστε τη λειτουργία αναζήτησης για να μειώσετε το μέγεθος της λίστας.</string>
+    <string name="content_description_remove_icon">Αφαίρεση εικονιδίου</string>
+    <string name="icons_for_categories">Εικονίδια για κατηγορίες</string>
+    <string name="debt_installment_receive">Λαμβάνω μια δόση ύψους %s.</string>
+    <string name="archive">Αρχείο</string>
+    <string name="complex_search">Σύνθετη αναζήτηση</string>
+    <string name="quick_search">Γρήγορη αναζήτηση</string>
+    <string name="balance_sheet">Ισολογισμός</string>
+    <string name="balance_sheet_section_assets">Περιουσιακά στοιχεία</string>
+    <string name="balance_sheet_section_liabilities">Υποχρεώσεις</string>
+    <string name="balance_sheet_net_worth">Καθαρή αξία</string>
+    <string name="price_history">Ιστορικό τιμών</string>
+</resources>

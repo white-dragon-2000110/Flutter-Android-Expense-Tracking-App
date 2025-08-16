@@ -1,0 +1,927 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  This file is part of My Expenses.
+  My Expenses is free software: you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+  
+  My Expenses is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+  
+  You should have received a copy of the GNU General Public License
+  along with My Expenses.  If not, see <http://www.gnu.org/licenses/>.
+ --><resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="account">Konto</string>
+    <!-- Label in form for payment method, where user checks for which account types the method is applicable -->
+    <string name="account_types">Typy konta</string>
+    <string name="account_type_asset">Rachunek aktywów</string>
+    <string name="account_type_bank">Konto bankowe</string>
+    <string name="account_type_cash">Rachunek gotówkowy</string>
+    <string name="account_type_ccard">Karta kredytowa</string>
+    <string name="account_type_liability">Rachunek płatności</string>
+    <string name="already_defined">%1$s jest już zdefiniowane</string>
+    <string name="amount">Kwota</string>
+    <string name="app_name">Moje Wydatki</string>
+    <string name="backup_success">Baza danych oraz preferencje zostały zapisane na kartę pamięci pomyślnie (%1$s).</string>
+    <string name="category">Kategoria</string>
+    <string name="contrib_feature_ad_free_label" tools:ignore="UnusedResources">Brak reklam</string>
+    <string name="contrib_feature_accounts_unlimited_label" tools:ignore="UnusedResources">Nieskończona ilość kont</string>
+    <string name="contrib_feature_attach_picture_label" tools:ignore="UnusedResources">Dopinanie obrazów do transakcji</string>
+    <string name="contrib_feature_distribution_label" tools:ignore="UnusedResources">Wykres kołowy (Wydatki na kategorie)</string>
+    <string name="contrib_feature_plans_unlimited_label" tools:ignore="UnusedResources">Nieograniczona ilość planów</string>
+    <string name="contrib_feature_print_label" tools:ignore="UnusedResources">Eksport listy transakcji do PDF</string>
+    <string name="contrib_feature_csv_import_label" tools:ignore="UnusedResources">Import CSV</string>
+    <string name="contrib_feature_split_template_label" tools:ignore="UnusedResources">Nieograniczona liczba podzielonych szablonów</string>
+    <string name="contrib_feature_pro_support_label" tools:ignore="UnusedResources"><b>Wysyłaj pocztę e-mail</b> z reakcją gwarantowaną po upływie 2 dni roboczych</string>
+    <string name="contrib_feature_roadmap_voting_label" tools:ignore="UnusedResources">Głosowanie bezpośrednio na mapie drogowej <b>rozwoju</b></string>
+    <string name="contrib_feature_history_label" tools:ignore="UnusedResources">Wykres historii</string>
+    <string name="licence_status_free">Darmowa</string>
+    <string name="contrib_key">Klucz Contrib</string>
+    <string name="extended_key">Klucz Rozszerzony</string>
+    <!-- Placeholder: 1 will be replace with either My Expenses Contrib Key or My Expenses Extended Key -->
+    <string name="contrib_key_requires">Wymaga: %1$s.</string>
+    <string name="currency">Waluta</string>
+    <string name="current_balance">Bieżący bilans</string>
+    <string name="date">Data</string>
+    <string name="date_format">Format daty</string>
+    <string name="date_format_illegal">Nieprawidłowy format daty</string>
+    <string name="number_format_illegal">Nieprawidłowy format liczb</string>
+    <string name="decimal_separator">Separator dziesiętny</string>
+    <string name="default_account_name">Książka budżetu</string>
+    <string name="description">Opis</string>
+    <string name="dialog_balance_delete">Usuń pojednane transakcje</string>
+    <string name="dialog_confirm_discard_changes">Odrzucić zmiany?</string>
+    <string name="dialog_command_disabled_balance">Brak rozliczonych transakcji do uzgodnienia.</string>
+    <string name="dialog_command_disabled_insert_transfer">Transakcje transferowe wymagają drugiego konta.</string>
+    <string name="dialog_contrib_reminder_remove_limitation">Usuń to ograniczenie i uzyskaj dostęp do dodatkowych funkcji, aktualizując <i>{app_name} </i>.</string>
+    <string name="dialog_contrib_text_1"><i>{app_name}</i> jest oferowany otwartoźródłowo.</string>
+    <string name="dialog_contrib_text_2">Proszę przyczyń się ulepszając <i>{app_name}</i> i uzyskaj nieograniczony dostęp do następujących funkcji:</string>
+    <string name="dialog_contrib_usage_limit_accounts" tools:ignore="PluralsCandidate">Twój aktualny status licencji (%2$s) umożliwia utworzenie %1$d kont.</string>
+    <string name="dialog_contrib_usage_limit_plans" tools:ignore="PluralsCandidate">Aktualny status licencji (%2$s) umożliwia utworzenie %1$d planów.</string>
+    <string name="dialog_contrib_usage_limit_split_templates">Aktualny status licencji (%1$s) pozwala utworzyć 1 szablon.</string>
+    <string name="dialog_export_delete">Usuń wyeksportowane transakcje</string>
+    <string name="dialog_export_not_yet_exported">Transakcje tylko do eksportu nie zostały jeszcze eksportowane</string>
+    <string name="dialog_password_activate_protection">Aktywuj zabezpieczenie hasłem</string>
+    <string name="dialog_password_change_password">Zmień hasło</string>
+    <string name="dialog_password_new_password">Nowe hasło</string>
+    <string name="dialog_password_new_password_confirmation">Nowe hasło (potwierdzenie)</string>
+    <string name="dialog_remind_later">Innym razem</string>
+    <string name="dialog_remind_rate_how_many_stars">Ile gwiazdek dałbyś {app_name}?</string>
+    <string name="dialog_remind_rate_1">Proszę poświęcić chwilę aby ocenić i zrecenzować {app_name}.</string>
+    <string name="dialog_remind_rate_2">Twoje komentarze pozwolą nam nieustannie dodawać ulepszenia oraz rozszerzenia.</string>
+    <string name="dialog_remind_rate_1_suggest_improvement">Poświęć chwilę, aby przesłać nam sugestie dotyczące ulepszeń.</string>
+    <string name="dialog_remind_rate_yes">Oceń teraz</string>
+    <string name="dialog_security_answer">Odpowiedź</string>
+    <string name="dialog_security_question">Pytanie</string>
+    <!-- %1$s is replace with account label -->
+    <string name="dialog_title_balance_account">Saldo %1$s</string>
+    <string name="dialog_title_contrib_feature">Funkcja premium</string>
+    <string name="dialog_title_warning_delete_category">Usunąć kategorię?</string>
+    <string name="dialog_title_warning_delete_template">Usunąć szablon?</string>
+    <string name="dialog_title_warning_delete_transaction">Usunąć transakcję?</string>
+    <string name="expense">Wydatek</string>
+    <!-- 1$s is replaced with path to file, 2$s with error message -->
+    <string name="export_sdcard_failure">Eksport wydatków na kartę pamięci nie powiodło się %1$s: %2$s</string>
+    <!-- 1$s is replaced with path to file -->
+    <string name="export_sdcard_success">Wydatki zostały wyeksportowane do pliku %1$s</string>
+    <string name="feedback">Opinie</string>
+    <string name="ftp_uri_malformed">Nieprawidłowo sformułowany URI %1$s</string>
+    <string name="grisbi_import_categories_loading">Wczytywanie kategorii z %1$s</string>
+    <string name="grisbi_import_parties_loading">Wczytywanie partii z %1$s</string>
+    <string name="grouping_day">Dzień</string>
+    <string name="grouping_last_week">Ostatni tydzień</string>
+    <string name="grouping_month">Miesiąc</string>
+    <string name="grouping_none">Nie zgrupowane</string>
+    <string name="grouping_this_week">Ten tydzień</string>
+    <string name="grouping_week">Tydzień</string>
+    <string name="grouping_year">Rok</string>
+    <string name="help_button_rate">Oceń lub zrecenzuj</string>
+    <string name="help_heading_credits">O programie</string>
+    <string name="help_heading_whats_new">Co nowego</string>
+    <string name="import_select_transactions">Transakcje</string>
+    <string name="income">Dochód</string>
+    <string name="label">Etykieta</string>
+    <string name="licence_validation_failure">Nie można sprawdzić poprawności kluczu licencyjnego.</string>
+    <string name="licence_validation_success">Klucz licencyjny pomyślnie sprawdzony:</string>
+    <string name="licence_validation_premium">Funkcje Premium zostały odblokowane.</string>
+    <string name="menu_aggregates">Suma</string>
+    <!-- Shown in a notification; allows to apply a template (instantiate a new transaction from it) -->
+    <string name="menu_apply_template">Zastosuj</string>
+    <string name="menu_back">Wstecz</string>
+    <string name="menu_backup">Kopia zapasowa</string>
+    <!-- Balance: compare cleared balance in app with balance on statement received from bank -->
+    <string name="menu_balance">Konto salda</string>
+    <!-- Cancelling a plan instance means setting a flag so that this instance will not trigger the creation of a new transaction -->
+    <string name="menu_cancel_plan_instance">Anuluj</string>
+    <string name="menu_clone_transaction">Klonuj</string>
+    <string name="menu_contrib">Wspieraj</string>
+    <string name="menu_create_account">Nowe konto</string>
+    <string name="menu_create_instance_edit">Zatwierdź i edytuj</string>
+    <string name="menu_create_instance_save">Zatwierdź i zapisz</string>
+    <string name="menu_create_main_cat">Nowa główna kategoria</string>
+    <string name="menu_create_method">Nowa metoda płatności</string>
+    <string name="menu_create_party">Dodaj partię</string>
+    <string name="menu_create_split">Nowy podział</string>
+    <string name="menu_create_split_part_category">Nowa część kategorii podziału</string>
+    <string name="menu_create_split_part_transfer">Nowa część przelewu podziału</string>
+    <string name="menu_create_sub_cat">Nowa podkategoria</string>
+    <string name="menu_create_template">Nowy szablon</string>
+    <string name="menu_create_template_from_transaction">Zapisz jako szablon</string>
+    <string name="menu_create_template_for_transaction">Nowy szablon transakcji</string>
+    <string name="menu_create_template_for_transfer">Nowy szablon przelewu</string>
+    <string name="menu_create_transaction">Nowa Transakcja</string>
+    <string name="menu_create_transfer">Nowy Przelew</string>
+    <string name="menu_delete">Usuń</string>
+    <string name="menu_distribution">Rozkład wydatków</string>
+    <string name="menu_edit">Edytuj</string>
+    <string name="menu_edit_account">Edytuj Konto</string>
+    <string name="menu_edit_cat">Edytuj kategorię</string>
+    <string name="menu_edit_method">Edytuj metodę płatności</string>
+    <string name="menu_edit_party">Edytuj partie</string>
+    <string name="menu_edit_plan_instance">Edytuj występowanie pojedynczego planu</string>
+    <string name="menu_edit_split">Edytuj podział</string>
+    <string name="menu_edit_split_part_category">Edytuj część kategorii podziału</string>
+    <string name="menu_edit_split_part_transfer">Edytuj część przelewu podziału</string>
+    <string name="menu_edit_template">Edytuj Szablon</string>
+    <string name="menu_edit_transaction">Edytuj Transakcję</string>
+    <string name="menu_edit_transfer">Edytuj Przelew</string>
+    <string name="menu_exclude_from_totals">Wyklucz z podsumowań</string>
+    <string name="menu_forward">Naprzód</string>
+    <string name="menu_grouping">Grupowanie</string>
+    <string name="menu_help">Pomoc</string>
+    <!-- This command inverts the direction of a transfer -->
+    <string name="menu_invert_transfer">Odwróć</string>
+    <string name="menu_manage_plans">Szablony i plany</string>
+    <string name="menu_reset">Eksportuj i zresetuj</string>
+    <string name="menu_reset_all">Eksportuj i zresetuj wszystko</string>
+    <!-- Resetting a plan instance means deleting a transaction that has been created for this instances, or removing the cancel flag -->
+    <string name="menu_reset_plan_instance">Resetuj</string>
+    <string name="menu_save">Zapisz</string>
+    <string name="menu_save_and_new">Zapisz i utwórz nowy</string>
+    <string name="menu_share">Poleć znajomemu</string>
+    <string name="button_label_close">Zamknij</string>
+    <string name="menu_split_transaction">Zamień w podział</string>
+    <string name="method">Metoda płatności</string>
+    <string name="no_app_handling_email_available">Nie posiadasz aplikacji do obsługi E-mail</string>
+    <string name="no_app_handling_ftp_available">Brak obsługi aplikacji dla FTP. Zainstalować <i>Send With FTP</i>?</string>
+    <string name="no_app_handling_mime_type_available">Brak aplikacji do obsługi %s.</string>
+    <string name="no_categories">Brak kategorii.</string>
+    <string name="no_expenses">Brak wydatków!</string>
+    <string name="no_exportable_expenses">Nie ma transakcji które nie zostały jeszcze wyeksportowane.</string>
+    <string name="no_filemanager_installed">Nie zainstalowano menedżera plików</string>
+    <string name="no_calendar_app_installed">Nie znaleziono aplikacji do edytowania wydarzenia w kalendarzu.</string>
+    <string name="image_capture_not_installed">Nie odnaleziono aplikacji do robienia zdjęć.</string>
+    <string name="no_mapped_transactions">Żadne z transakcji nie zostały zmapowane do kategorii podczas tego okresu.</string>
+    <string name="no_methods">Brak metod płatności.</string>
+    <string name="no_parties">Brak partii.</string>
+    <string name="no_split_parts">Brak części podziałów</string>
+    <string name="no_templates">Brak szablonów.</string>
+    <string name="no_accounts">Brak kont</string>
+    <plurals name="not_deletable_mapped_transactions">
+        <item quantity="one">Wybrany obiekt jest zmapowany do transakcji i nie może zostać usunięty.</item>
+        <item quantity="few">%1$d obiekty są zmapowane do transakcji i nie mogą zostać usunięte.</item>
+        <item quantity="many">%1$d obiektów jest zmapowanych do transakcji i nie mogą zostać usunięte.</item>
+        <item quantity="other">%1$d obiektów jest zmapowanych do transakcji i nie mogą zostać usunięte.</item>
+    </plurals>
+    <plurals name="not_deletable_mapped_templates">
+        <item quantity="one">Wybrany obiekt jest zmapowany do szablonu i nie może być usunięty.</item>
+        <item quantity="few">%1$d obiekty zostały zmapowane do szablonu i nie mogą być usunięte.</item>
+        <item quantity="many">%1$d obiektów jest zmapowanych do szablonu i nie mogą być usunięte.</item>
+        <item quantity="other">%1$d obiektów jest zmapowanych do szablonu i nie mogą być usunięte.</item>
+    </plurals>
+    <string name="numbered">ponumerowane</string>
+    <string name="opening_balance">Bilans otwarcia</string>
+    <string name="parse_error_file_not_found">Nie można znaleźć pliku %1$s</string>
+    <string name="parse_error_grisbi_version_not_supported">Niewspierana wersja pliku Grisbi: %1$s</string>
+    <string name="parse_error_other_exception">Wystąpił błąd: %1$s</string>
+    <string name="parse_error_parse_exception">Nie można zanalizować pliku </string>
+    <string name="password_disabled_reenable">Zabezpieczenie hasłem zostało wyłączone. Możesz je włączyć ponownie w ustawieniach.</string>
+    <string name="password_lost">Zapomniane hasło</string>
+    <string name="password_not_valid">Hasło nieprawidłowe. Spróbuj jeszcze raz!</string>
+    <string name="password_prompt">Wprowadź swoje hasło</string>
+    <string name="password_security_answer_not_valid">Zła odpowiedź. Spróbuj jeszcze raz!</string>
+    <string name="payee">Odbiorca płatności</string>
+    <string name="payer">Płatnik</string>
+    <string name="payer_or_payee">Odbiorca płatności/Płatnik</string>
+    <!-- Plan for future and recurring transactions -->
+    <string name="plan">Plan</string>
+    <!-- Label on the switch, where user decides if a plan should be executed automatically, or manually (i.e. user gets notification where he can cancel the execution or edit the instance -->
+    <string name="plan_automatic">automatycznie</string>
+    <!-- this is the label for the calendar where plans for future and recurrent transactions are stored -->
+    <string name="plan_calendar_name">Planowanie {app_name}</string>
+    <string name="planner_notification_channel_name">Planowanie</string>
+    <string name="plan_event_deleted">Plan skojarzony z tym szablonem został usunięty z kalendarza.</string>
+    <!-- This message is shown, after a user decides to not apply a manual plan -->
+    <string name="plan_execution_canceled">Wykonanie planu anulowane</string>
+    <string name="planner_create_calendar_failure">Nie można utworzyć lokalnego kalendarza planowania</string>
+    <string name="planner_create_calendar_success">Lokalny kalendarz planowania został utworzony pomyślnie</string>
+    <!-- payment methods -->
+    <string name="pm_cheque">Czek</string>
+    <string name="pm_creditcard">Karta kredytowa</string>
+    <string name="pm_deposit">Depozyt</string>
+    <string name="pm_directdebit">Bezpośredni debet</string>
+    <string name="pm_type_credit">Kredyt</string>
+    <string name="pm_type_debit">Debet</string>
+    <string name="pm_type_neutral">Neutralnie</string>
+    <string name="pref_app_dir_title">Folder do kopii zapasowych i eksportów</string>
+    <string name="pref_auto_fill_summary">Uzupełnij danymi z ostatniej transakcji dla tego odbiorcy/płatnika</string>
+    <string name="pref_backup_summary">Utwórz kopię zapasową bazy danych i preferencji na karcie pamięci.</string>
+    <string name="pref_sort_order_usages">Ilość użyć</string>
+    <string name="pref_category_title_export">Eksport</string>
+    <string name="pref_category_title_import">Import</string>
+    <string name="pref_category_title_manage">Zarządzaj</string>
+    <string name="pref_category_title_more_information">Więcej informacji</string>
+    <string name="pref_category_title_ui">Interfejs użytkownika</string>
+    <string name="pref_contrib_purchase_title_upgrade">Klucz aktualizacji</string>
+    <string name="pref_custom_currency_title">Dostosuj waluty</string>
+    <string name="pref_enter_licence_title">Wprowadź klucz</string>
+    <string name="pref_export_format_title">Format daty</string>
+    <string name="pref_import_from_grisbi_summary">Kategorie importu oraz partii Grisbi XML.</string>
+    <string name="pref_import_from_grisbi_title">Import z Grisbi</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_summary">Importuj transakcje, kategorie i partie z pliku %s</string>
+    <!-- %s is replaced with QIF or CSV -->
+    <string name="pref_import_title">Import %s</string>
+    <string name="pref_manage_accounts_title">Konta</string>
+    <string name="pref_manage_categories_summary">Utwórz, edytuj, usuń kategorie.</string>
+    <string name="pref_manage_categories_title">Kategorie</string>
+    <string name="pref_manage_methods_summary">Utwórz oraz edytuj metody płatności i skojarz z nimi rodzaje kont.</string>
+    <string name="pref_manage_methods_title">Metody płatności</string>
+    <string name="pref_manage_parties_summary">Dodaj, edytuj, usuń partie (płatnicy i odbiorcy płatności).</string>
+    <string name="pref_manage_parties_title">Partie</string>
+    <string name="pref_manage_sync_backends_title">Serwery synchronizacji</string>
+    <!-- %s will be replaced with list of backends -->
+    <string name="pref_manage_sync_backends_summary">Dodaj serwery do synchronizacji kont (%s).</string>
+    <string name="pref_more_info_dialog_title">Licencja &amp; O programie</string>
+    <string name="pref_password_not_equal">Hasła nie zgadzają się ze sobą</string>
+    <string name="pref_perform_share_title">Udostępnij eksporty i kopie zapasowe</string>
+    <!-- This entry is added to the list of available calendars, if no local calendar has been set up yet -->
+    <string name="pref_planning_calendar_create_local">Utwórz nowy lokalny kalendarz planowania</string>
+    <string name="pref_planning_calendar_summary">Wybierz kalendarz gdzie będą przechowywane przyszłe plany oraz cykliczne transakcje</string>
+    <string name="pref_protection_delay_seconds_summary">Ilość sekund przed zablokowaniem aplikacji przez hasło.</string>
+    <string name="pref_protection_delay_seconds_title">Okres przed zabezpieczeniem</string>
+    <string name="pref_protection_enable_data_entry_from_widget_title">Wprowadzanie danych z widżetów i skrótów</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_on">Hasło nie jest wymagane.</string>
+    <string name="pref_protection_enable_data_entry_from_widget_summary_off">Hasło jest wymagane.</string>
+    <string name="pref_qif_export_file_encoding_title">Kodowanie znaków</string>
+    <string name="pref_restore_summary">Wybierz kopię zapasową do przywrócenia bazy danych i ustawień.</string>
+    <string name="pref_restore_title">Przywróć</string>
+    <string name="pref_security_question_summary">Pozwala na odblokowanie aplikacji, jeżeli zapomniałeś swojego hasła.</string>
+    <string name="pref_security_question_title">Pytanie bezpieczeństwa</string>
+    <string name="pref_send_feedback_title">Wyślij opinie</string>
+    <string name="pref_share_target_summary">Pozostaw puste pole jeżeli chcesz wybierać pomiędzy stosownymi aplikacjami (E-mail, Dropbox, Dokumenty Google, …), lub podaj URL w jednym z obsługiwanym schemacie</string>
+    <string name="pref_share_target_title">Wyślij URL</string>
+    <string name="pref_shortcut_added">Skrót został dodany na Ekran Główny</string>
+    <string name="pref_shortcut_not_added">Brak dostępnego Ekranu Startowego który akceptuje skróty.</string>
+    <string name="pref_shortcut_summary">Dodaj skrót na Ekran Główny.</string>
+    <string name="pref_ui_home_screen_shortcuts">Skróty</string>
+    <!-- Title of the preference for selecting the UI language -->
+    <string name="pref_ui_language_title">Język</string>
+    <string name="pref_ui_theme_dark">Ciemny</string>
+    <string name="pref_ui_theme_light">Jasny</string>
+    <string name="pref_ui_theme_title">Motyw</string>
+    <string name="pref_visit_website_summary">Dziennik zmian i Często zadawane pytania</string>
+    <string name="pref_visit_website_title">Odwiedź stronę internetową</string>
+    <string name="progress_dialog_deleting">Usuwanie obiektów</string>
+    <string name="progress_dialog_printing">Generowanie pliku %s</string>
+    <string name="qif_parse_result">Zanalizowano: %1$s kont; %2$s kategorii oraz %3$s partii</string>
+    <string name="qif_parse_failure_found_multiple_accounts">Znaleziono wiele kont w pliku %s.</string>
+    <string name="qif_parse_failure_found_multiple_accounts_cannot_merge">Nie można importu do istniejącego konta.</string>
+    <string name="reference_number">Numer Odniesienia</string>
+    <string name="restore_db_failure">Przywracanie bazy danych nie powiodło się.</string>
+    <string name="restore_db_success">Baza danych została przywrócona z kopii zapasowej.</string>
+    <string name="restore_preferences_failure">Przywracanie preferencji nie powiodło się</string>
+    <string name="restore_backup_file_not_found">Brak pliku %1$s w archiwum \"%2$s\"</string>
+    <string name="restore_preferences_success">Preferencje zostały przywrócone z kopii zapasowej.</string>
+    <string name="restore_calendar_success" tools:ignore="PluralsCandidate">%dplanów zostały przywrócone z kopii zapasowej</string>
+    <string name="save_transaction_and_new_success">Zapisano pomyślnie</string>
+    <string name="save_transaction_error">Nie można zapisać nowej transakcji z szablonu.</string>
+    <plurals name="save_transaction_from_template_success">
+        <item quantity="one">Nowa transakcja została pomyślnie zapisana z szablonu.</item>
+        <item quantity="few">%1$d nowe transakcje zostały pomyślnie zapisane z szablonu.</item>
+        <item quantity="many">%1$d nowych transakcji zostało pomyślnie zapisanych z szablonu.</item>
+        <item quantity="other">%1$d nowych transakcji zostało pomyślnie zapisanych z szablonu.</item>
+    </plurals>
+    <string name="save_transaction_template_deleted">Szablon został usunięty</string>
+    <string name="select">Wybierz</string>
+    <string name="select_category">Wybierz kategorię</string>
+    <string name="share_scheme_not_supported">Schemat %1$s nie jest wspierany</string>
+    <string name="share_sending">Wyślij plik eksportu</string>
+    <string name="split_parts_heading">Części podziału</string>
+    <string name="split_transaction">Podział transakcji</string>
+    <string name="status">Stan</string>
+    <string name="status_cleared">oczyszczone</string>
+    <string name="status_reconciled">uzgodnione</string>
+    <string name="status_unreconciled">nieuzgodnione</string>
+    <string name="status_void">anulowano</string>
+    <string name="subcategory">Podkategoria</string>
+    <string name="sum_expenses">Wydatki</string>
+    <string name="sum_income">Dochód</string>
+    <string name="sum_transfer">Przelewy</string>
+    <!-- platform is replaced with Android or Blackberry -->
+    <string name="tell_a_friend_message">{app_name}, Personalny menadżer finansów dla systemu {platform}, {website}</string>
+    <string name="thank_you">Dziękujemy za Twoje wsparcie!</string>
+    <string name="time">Czas</string>
+    <string name="title">Tytuł</string>
+    <string name="total_cleared">Wyczyszczono w sumie</string>
+    <string name="total_reconciled">Pojednano w sumie</string>
+    <string name="transaction">Transakcja</string>
+    <string name="transfer">Przelew</string>
+    <string name="transfer_from_account">Z</string>
+    <string name="transfer_to_account">Do</string>
+    <!-- Type refers to the type of an account, eg. Cash account, bank account -->
+    <string name="type">Typ</string>
+    <string name="unsplit_amount">Wycofaj rozdzielenie kwoty</string>
+    <string name="unsplit_amount_greater_than_zero">Pewna kwota została nierozdzielona.</string>
+    <string name="warning_backup">Baza danych oraz preferencje zostaną zapisane na kartę pamięci (%1$s).</string>
+    <string name="continue_confirmation">Czy chcesz kontynuować?</string>
+    <string name="warning_delete_account">Konto \"%1$s\" zostanie usunięte razem ze wszystkimi jego transakcjami.</string>
+    <plurals name="warning_delete_main_category">
+        <item quantity="one">Jedna wybrana kategoria posiada podkategorie, które zostaną też usunięte.</item>
+        <item quantity="few">%1$d wybrane kategorie posiadają podkategorie, które zostaną też usunięte.</item>
+        <item quantity="many">%1$d wybranych kategorii posiadają podkategorie, które zostaną też usunięte.</item>
+        <item quantity="other">%1$d wybranych kategorii posiadają podkategorie, które zostaną też usunięte.</item>
+    </plurals>
+    <plurals name="warning_delete_template">
+        <item quantity="one">Wybrany szablon zostanie usunięty.</item>
+        <item quantity="few">%1$d wybrane szablony zostanią usunięte.</item>
+        <item quantity="many">%1$d wybranych szablonów zostanie usuniętych.</item>
+        <item quantity="other">%1$d wybranych szablonów zostanie usuniętych.</item>
+    </plurals>
+    <plurals name="warning_delete_transaction">
+        <item quantity="one">Wybrana transakcja zostanie usunięta.</item>
+        <item quantity="few">%1$d wybrane transakcje zostaną usunięte.</item>
+        <item quantity="many">%1$d wybranych transakcji zostanie usuniętych.</item>
+        <item quantity="other">%1$d wybranych transakcji zostanie usuniętych.</item>
+    </plurals>
+    <string name="move_category_success">Kategoria została pomyślnie przeniesiona.</string>
+    <string name="warning_delete_reconciled">Usunięcie pojednanych transakcji spowoduje powstanie różnicy twoich rekordów z wyciągiem z konta bankowego.</string>
+    <string name="warning_balance_account">Porównaj rozliczoną sumę z saldem końcowym na wyciągu bankowym. Jeśli kontynuujesz, wyczyszczone transakcje zostaną oznaczone jako uzgodnione.</string>
+    <string name="warning_password_protected">Aplikacja jest chroniona hasłem.</string>
+    <string name="warning_widget_disabled">Musisz włączyć ten widżet w ustawieniach aplikacji.</string>
+    <string name="warning_instantiate_template_from_widget_password_protected">Szybka tworzenie instancji szablonów z tego widżetu działa tylko jeżeli zezwolisz na wprowadzanie danych z widżetu bez hasła w ustawieniach aplikacji.</string>
+    <string name="warning_password_contrib">Ustawienie pytania bezpieczeństwa pozwala Tobie na odblokowanie aplikacji, w razie zapomnienia swojego hasła.</string>
+    <string name="warning_reset_account">Jeżeli kontynuujesz, wszystkie transakcje tego konta zostaną usunięte z bazy danych i nie będą mogły zostać przywrócone.</string>
+    <!-- the placeholder %1$s will hold a currency code in parenthesis, if the user calls the reset command from an aggregate account list -->
+    <string name="warning_reset_account_all">Jeżeli będziesz kontynuować, dla wszystkich kont %1$s, transakcje zostaną usunięte z bazy danych i nie będą mogły być przywrócone.</string>
+    <string name="warning_reset_account_matched">Jeśli kontynuujesz, transakcje dopasowane do bieżącego filtru zostaną usunięte z bazy danych i nie będzie można ich przywrócić.</string>
+    <string name="warning_restore">Baza danych oraz preferencje zostaną przywrócone z kopii zapasowej (%1$s). Bieżące dane zostaną usunięte.</string>
+    <string name="warning_splitpartcategory_context">Przelewy które są częścią podziału mogą być tylko edytowane w kontekście podziału.</string>
+    <string name="validation_error_number_out_of_range" tools:ignore="PluralsCandidate">Ustaw liczbę pomiędzy %1$d i %2$d</string>
+    <string name="warning_change_fraction_digits_1">Kwoty w bazie danych należy zaktualizować, aby pasowały do ​​nowej liczby cyfr ułamkowych.</string>
+    <string name="warning_change_fraction_digits_2_multiplied" tools:ignore="PluralsCandidate">Jeśli kwoty nie zostaną zaktualizowane, będą wyświetlane jako pomnożone przez %d po zmianie.</string>
+    <string name="warning_change_fraction_digits_2_divided" tools:ignore="PluralsCandidate">Jeśli kwoty nie zostaną zaktualizowane, po zmianie będą wyświetlane jako podzielone przez %d.</string>
+    <string name="warning_change_fraction_digits_3">Jeśli kwoty zostaną zaktualizowane, utracisz informacje o ich ułamkowej części.</string>
+    <string name="warning_change_fraction_digits_checkbox_label">Zaktualizuj kwoty w bazie danych</string>
+    <string name="import_categories_success">Kategorie %1$d zostały zaimportowane pomyślnie.</string>
+    <string name="import_parties_success">Partie %1$d zostały zaimportowane pomyślnie.</string>
+    <string name="import_accounts_success">%1$d kont pomyślnie zaimportowano.</string>
+    <string name="import_transactions_success" tools:ignore="PluralsCandidate">%1$d transakcji pomyślnie zaimportowano do konta %2$s</string>
+    <string name="import_accounts_none">Nie zaimportowano żadnych kont</string>
+    <string name="import_categories_none">Nie zaimportowano żadnych kategorii</string>
+    <string name="import_parties_none">Brak zaimportowanych partii</string>
+    <string name="import_transactions_none">Brak transakcji zaimportowanych na konto %1$s</string>
+    <string name="import_source_select_error">Proszę wskazać plik w formacie %1$s</string>
+    <string name="menu_categories_setup_default">Ustaw domyślne kategorie</string>
+    <string name="widget_title_accounts">Moje konta</string>
+    <string name="widget_title_templates">Moje szablony</string>
+    <string name="app_dir_not_accessible">Aktualnie wybrany folder na kopie zapasowe i eksport (%1$s) jest niedostępny. Proszę wybrać inny.</string>
+    <string name="app_dir_not_compatible_with_nougat">Aktualnie skonfigurowany identyfikator URI dla kopii zapasowych i eksportowych (%1$s) nie jest obsługiwany w systemie Android Nougat. Proszę wybrać folder ponownie.</string>
+    <string name="search_amount">Szukaj kwoty</string>
+    <string name="search_category">Szukaj kategorii</string>
+    <string name="search_comment">Szukaj notatek</string>
+    <string name="search_date">Szukaj daty</string>
+    <string name="search_status">Szukaj statusu</string>
+    <string name="search_payee">Wyszukaj odbiorcę/płatnika</string>
+    <string name="search_method">Szukaj metody</string>
+    <string name="search_tag">Szukaj tagu</string>
+    <string name="and">i</string>
+    <string name="between_and">pomiędzy %1$s a %2$s</string>
+    <string name="before">przed %s</string>
+    <string name="after">po %s</string>
+    <string name="comparison_operator_equal">równe</string>
+    <string name="comparison_operator_greater_than">większe niż</string>
+    <string name="comparison_operator_lesser_than">mniej niż</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions between two specified dates. -->
+    <string name="comparison_operator_between">pomiędzy</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions before a specified date.  -->
+    <string name="comparison_operator_date_before">przed</string>
+    <!-- Used in dialogue where user can filter transactions based on their date. This is one of three possible values populating a dropdown. Allows to select transactions after a specified date. -->
+    <string name="comparison_operator_date_after">po</string>
+    <string name="premium_failed_or_canceled" tools:ignore="UnusedResources">Zakup nie udał się lub został anulowany.</string>
+    <string name="change_fraction_digits_result" tools:ignore="PluralsCandidate">%1$dkonta z walutą %2$s zostały zaktualizowane. </string>
+    <string name="import_source_file">Plik</string>
+    <!-- Stale refers to pictures left over from deleted transactions  -->
+    <string name="pref_manage_stale_images_title">Stale obrazy</string>
+    <string name="pref_manage_stale_images_summary">Zarządzaj zdjęciami pozostałymi po usuniętych transakcjach</string>
+    <string name="transaction_deleted">Transakcja została usunięta</string>
+    <string name="account_deleted">Konto zostało usunięte</string>
+    <string name="dialog_export_applied_to_filter">Tylko transakcje dopasowane do obecnego filtra będą brane pod uwagę.</string>
+    <string name="export_handle_deleted_create_helper">Stwórz transakcję pomocniczą</string>
+    <string name="export_handle_deleted_update_balance">Zaktualizuj kwoty w bazie danych</string>
+    <string name="file_name">Nazwa pliku</string>
+    <string name="folder_name">Nazwa folderu</string>
+    <string name="mark_void_instead_of_delete">Nie usuwaj transakcji, zamiast tego anuluj ją.</string>
+    <string name="menu_undelete_transaction">Cofnij usunięcie</string>
+    <string name="slash_forbidden_in_filename">Znak / nie jest dozwolony w nazwach plików</string>
+    <string name="io_error_unable_to_create_file">Nie znaleziono pliku %1$s w folderze \"%2$s\"</string>
+    <string name="export_to_format">Eksport do %s</string>
+    <string name="pref_csv_import_delimiter">Delimiter</string>
+    <string name="menu_parse">Analia</string>
+    <string name="csv_import_field_mapped_more_than_once">%s jest mapowany więcej niż jeden raz. </string>
+    <string name="csv_import_records_discarded" tools:ignore="PluralsCandidate">%drekordy zostały odrzucone. </string>
+    <string name="csv_import_subcategory_requires_category">Jeśli zmapujesz podkategorię, musisz także odwzorować kategorię.</string>
+    <string name="cvs_import_set_first_line_as_header">Czy pierwszy wiersz powinien być traktowany jako linia nagłówka?</string>
+    <string name="csv_import_no_mapping_found_for_amount">Proszę odwzorować jedną kolumnę na kwotę, dochód lub wydatek.</string>
+    <string name="menu_show_transactions">Pokaż transakcje</string>
+    <string name="pref_custom_decimal_format_title">Format liczb</string>
+    <string name="pref_custom_decimal_format_summary">Jeśli nie jesteś zadowolony z domyślnego formatu lokalizacji, dostosuj ją do swoich potrzeb. Pozostaw puste, aby przywrócić domyślny format.</string>
+    <string name="pref_auto_backup_title">Włącz automatyczną kopię zapasową</string>
+    <string name="pref_auto_backup_summary">Wykonaj kopię zapasowa bazy danych codziennie o określonej godzinie (tylko wtedy, gdy dane nie zmieniły)</string>
+    <string name="pref_auto_backup_time_title">Godzina automatycznej kopii zapasowej</string>
+    <string name="calendar_permission_required"><i>{app_name}</i> potrzebuje uprawnień dostępu do Twojego kalendarza, aby tworzyć plany dla przyszłych i cyklicznych transakcji.</string>
+    <string name="button_request_calendar_access" tools:ignore="UnusedResources">Udziel dostęp</string>
+    <string name="menu_move">Przenieś</string>
+    <string name="dialog_title_select_target">Wybierz cel</string>
+    <string name="transform_subcategory_to_main">Przekształć w główną kategorię</string>
+    <string name="preferences_week_start_day_title">Pierwszy dzień tygodnia</string>
+    <string name="preferences_month_start_date_title">Miesiąc zaczyna się</string>
+    <!-- this is the title of the section in the preferences, where user can set start day for weekly and monthly groups -->
+    <string name="pref_grouping_periods">Okresy grupowania</string>
+    <string name="exchange_rate">Kurs wymiany</string>
+    <string name="date_format_hour">Godzina</string>
+    <string name="date_format_minute">Minuta</string>
+    <string name="pref_sort_order_last_used">Ostatnio używane</string>
+    <string name="pref_sort_order_custom">Spersonalizowany </string>
+    <string name="content_description_calculator">Kalkulator</string>
+    <!-- describes the state of a plan instance that has not yet been applied, i.e. no transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_open">otwarty</string>
+    <!-- describes the state of a plan instance that has been cancelled, i.e. it has been flagged it to be skipped. Used as content description for icon in list. -->
+    <string name="plan_instance_state_cancelled">anulowany</string>
+    <!-- describes the state of a plan instance that has been applied, i.e. a transaction has been entered into the database for it. Used as content description for icon in list. -->
+    <string name="plan_instance_state_applied">stosowany</string>
+    <string name="progress_dialog_updating_split_parts">Aktualizacja części podzielonych</string>
+    <string name="warning_cannot_move_split_transaction">Ta dzielona transakcja nie może zostać przeniesiona na konto %1$s, ponieważ istnieją części transferu, które odnoszą się do tego konta.</string>
+    <string name="content_description_calculator_delete_button">Usuń ostatnią cyfrę</string>
+    <string name="paypal_callback_info">Twoja transakcja została zakończona i otrzymałeś wiadomość e-mail z potwierdzeniem zakupu. Możesz zalogować się na swoje konto na stronie www.paypal.com, aby wyświetlić szczegóły tej transakcji.</string>
+    <string name="search_transfer">Wyszukaj przelew</string>
+    <!-- Sort plans (recurring transactions) by the next instance  -->
+    <string name="pref_sort_order_next_instance">Następny przykład</string>
+    <string name="crash_dialog_title">{app_name} uległy awarii</string>
+    <string name="crash_dialog_text">Wystąpił nieoczekiwany błąd wymuszający zatrzymanie aplikacji. Pomóż nam to naprawić, przesyłając nam dane o błędach. Wystarczy, że klikniesz OK.</string>
+    <string name="crash_dialog_comment_prompt">Możesz dodać swoje komentarze na temat problemu poniżej:</string>
+    <string name="synchronization">Synchronizacja</string>
+    <string name="synchronization_none">Brak synchronizacji</string>
+    <string name="hint_url">URL</string>
+    <string name="description_webdav_url">Wprowadź adres URL do specjalnego folderu na serwerze WebDAV. {app_name} będzie przechowywać swoje dane w tym folderze, nie dotknie niczego poza nim.</string>
+    <string name="description_webdav_trust_certificate">Witryna korzysta z certyfikatu, który nie jest zaufany przez Androida.</string>
+    <string name="label_trust_certificate">Zaufaj temu certyfikatowi</string>
+    <string name="no_sync_backends">Brak serwerów synchronizacji</string>
+    <string name="menu_create_sync_backend">Nowy serwer synchronizacji</string>
+    <string name="validate_error_not_empty">Nie może być pusty</string>
+    <string name="validate_error_webdav_invalid_certificate">Certyfikatowi nie można zaufać. Wydaje się nieważny.</string>
+    <string name="validate_error_webdav_not_compliant">Adres URL nie wskazuje na zasób WebDAV.</string>
+    <string name="validate_error_webdav_404">Adres URL nie istnieje na serwerze.</string>
+    <string name="url_not_valid">URL jest nieprawidłowy</string>
+    <string name="menu_sync_unlink">Zatrzymaj synchronizację</string>
+    <string name="menu_sync_link">Uruchom synchronizację</string>
+    <string name="menu_sync_download">Pobierz i synchronizuj</string>
+    <string name="pref_sync_frequency_summary">Jak często dane powinny być synchronizowane (w godzinach).</string>
+    <string name="dialog_confirm_sync_unlink">Jeśli odłączysz to konto od %s, status synchronizacji zostanie utracony. Ponowne połączenie ich później wymaga ponownego wykonania pełnej synchronizacji.</string>
+    <string name="dialog_sync_link">Konto z uuid %s istnieje zarówno w lokalnej bazie danych, jak i na zdalnym zapleczu. Po połączeniu obydwu musisz zdecydować, czy na początku chcesz przesłać dane lokalne do zdalnego serwera lub pobrać zdalne dane do lokalnej bazy danych.</string>
+    <string name="dialog_command_sync_link_remote">Pobierz zdalnie</string>
+    <string name="dialog_command_sync_link_local">Prześlij z lokalnego</string>
+    <string name="dialog_synced_to_other">Konto z uuid %s już istnieje w lokalnej bazie danych i jest połączone z innym zdalnym zapleczem.</string>
+    <string name="dialog_confirm_sync_remove_backend">Zdalny serwer %s zostanie usunięty. Nie wpłynie to na dane przechowywane lokalnie lub zdalnie, ale status synchronizacji zostanie utracony.</string>
+    <string name="dialog_confirm_sync_link_local">Zdalne dane dla tego konta zostaną usunięte. Upewnij się, że żadne inne urządzenia nie są z nim połączone.</string>
+    <string name="dialog_confirm_sync_link_remote">Dane lokalne dla tego konta zostaną usunięte.</string>
+    <string name="warning_trial_limit_reached">Okres próbny do testowania funkcji %s został zakończony.</string>
+    <string name="warning_synchronization_folder_usage">Ten folder służy do synchronizowania danych między instalacjami {app_name} na różnych urządzeniach. Nie modyfikuj żadnej jego zawartości ręcznie.</string>
+    <string name="warning_synchronization_select_parent" tools:ignore="UnusedResources">Wybrany folder odpowiada jednemu kontu istniejącego serwera. Musisz wybrać folder nadrzędny, aby ponownie użyć ten serwer.</string>
+    <string name="link_account_failure_2">Konto o tym samym UUID już istnieje na zdalnym serwerze.</string>
+    <string name="link_account_failure_3">Konflikt można rozwiązać ręcznie z menu kontekstowego wpisu.</string>
+    <string name="progress_dialog_checking_sync_backend">Weryfikacja serwera</string>
+    <string name="template">Szablon</string>
+    <string name="contrib_feature_synchronization_label" tools:ignore="UnusedResources">Synchronizacja w chmurze</string>
+    <string name="all_contrib_key_features">Wszystkie funkcje Contrib Key</string>
+    <string name="all_extended_key_features">Wszystkie funkcje Extended Key</string>
+    <string name="pref_backup_cloud_summary">Oprócz przechowywania lokalnego na urządzeniu, plik kopii zapasowej można skopiować do zdalnego serwera.</string>
+    <string name="number_of_fraction_digits">Liczba cyfr ułamkowych</string>
+    <string name="warning_auto_backup_deactivated">Automatyczne tworzenie kopii zapasowej zostało dezaktywowane. Możesz go ponownie włączyć z poziomu ustawień po rozwiązaniu problemu (np. wybierając inny folder dla kopii zapasowych).</string>
+    <string name="pref_tracking_summary">Pozwól nam zbierać anonimowe dane na temat wzorców użytkowania, które pomagają nam planować ulepszenia.</string>
+    <string name="pref_tracking_title">Zbieranie danych użytkowania</string>
+    <string name="sync_database_error">Wystąpił błąd bazy danych podczas synchronizacji.</string>
+    <string name="sync_io_error_cannot_connect">Nie można połączyć się z serwerem synchronizacji.</string>
+    <string name="sync_error_will_try_again_later">Spróbuję jeszcze raz później.</string>
+    <string name="sync_io_exception_reset_account_data">Błąd podczas resetowania zdalnego konta.</string>
+    <string name="sync_io_exception_setup_remote_account">Błąd podczas konfigurowania zdalnego konta.</string>
+    <string name="sync_io_exception_syncing">Błąd podczas synchronizowania zmian z serwerem.</string>
+    <string name="sync_io_exception_unlocking">Błąd podczas usuwania blokady z zdalnego serwera.</string>
+    <string name="sync_io_exception_locking">Zdalny serwer jest zablokowany lub nie można go zablokować.</string>
+    <string name="synchronization_start">Rozpoczęcie synchronizacji dla konta %s.</string>
+    <string name="synchronization_end_success">%1$d zdalne zmiany zostały zapisane w lokalnej bazie danych. %2$d zmian lokalnych zostało zapisanych do zdalnego zaplecza.</string>
+    <string name="synchronization_end_success_none">Brak zmian w synchronizacji.</string>
+    <string name="pref_webdav_timeout_title">Limit czasu WebDAV (w sekundach)</string>
+    <string name="sync_state_restored">Stan synchronizacji został przywrócony dla %d kont.</string>
+    <string name="sync_state_could_not_be_restored">Nie można przywrócić stanu synchronizacji dla %d kont.</string>
+    <string name="onboarding_ui_title">{app_name} dostosowuje się do Twoich preferencji</string>
+    <string name="onboarding_data_title">Załóżmy swoje pierwsze konto</string>
+    <string name="onboarding_restore_from_cloud">Przywróć z synchronizowanej chmury</string>
+    <string name="onboarding_restore_from_local">Przywróć lokalną kopię</string>
+    <string name="contributed_by">Wniesione przez %s</string>
+    <string name="pref_sync_notification_summary">Powiadamiaj o postępie synchronizacji</string>
+    <string name="pref_debug_logging_summary">Zapisuj informacje debugowania w dzienniku systemowym</string>
+    <string name="plan_custom_recurrence_info">Najpierw zapisz szablon. Plan zostanie otwarty w aplikacji kalendarza, w której możesz ustawić niestandardową powtarzalność.</string>
+    <string name="menu_create_template_for_split">Nowy podzielony szablon</string>
+    <string name="progress_validating_licence">Sprawdzanie poprawności licencji</string>
+    <string name="licence_validation_error_expired">Licencja wygasła</string>
+    <string name="licence_validation_error_device_limit_exceeded">Przekroczono limit urządzeń. Usuń licencję z innego urządzenia.</string>
+    <string name="button_validate">Sprawdzanie poprawności licencji</string>
+    <string name="licence_key">Klucz licencji</string>
+    <string name="licence_removal_information">Jeśli nie potrzebujesz już funkcji premium na tym urządzeniu, możesz usunąć klucz licencyjny. To uwalnia klucz do aktywacji na jeszcze jednym urządzeniu. Klucz można aktywować na %durządzeniach.</string>
+    <string name="progress_removing_licence">Usuwanie licencji</string>
+    <string name="licence_removal_success">Klucz licencyjny został pomyślnie uwolniony z tego urządzenia.</string>
+    <string name="professional_key">Profesjonalny Klucz</string>
+    <string name="n_months">%d miesięcy</string>
+    <string name="eu_vat_info">Dla mieszkańców Unii Europejskiej wyświetlane ceny nie zawierają podatku VAT.</string>
+    <string name="valid_until">Aż do %s</string>
+    <!-- %1$s date, %2$s price  -->
+    <string name="extend_until">Wydłuż do %1$s dla %2$s</string>
+    <string name="extended_upgrade_goodie_github">Dodatkowe %d miesięcy przyznawane jest jednokrotnie użytkownikom, którzy już posiadają licencję rozszerzoną</string>
+    <string name="switch_to_yearly" tools:ignore="UnusedResources">Przełącz na roczną subskrypcję</string>
+    <string name="switch_to_monthly" tools:ignore="UnusedResources">Przełącz na abonament miesięczny</string>
+    <string name="extend_validity">Przedłuż ważność</string>
+    <string name="progress_dialog_fetching_data_from_sync_backend">Pobieranie danych z odległego serwera. To może zająć trochę czasu.</string>
+    <string name="donate_button_invoice">Faktura</string>
+    <string name="sync_auth_exception">Autoryzacja się nie powiodła.</string>
+    <string name="sync_login_again">Zaloguj się proszę ponowie.</string>
+    <plurals name="delete_success">
+        <item quantity="one">Z powodzeniem usunięto jeden obiekt.</item>
+        <item quantity="few">Z powodzeniem usunięto %d obiektów.</item>
+        <item quantity="many">Z powodzeniem usunięto %d obiektów.</item>
+        <item quantity="other">Z powodzeniem usunięto %d obiektów.</item>
+    </plurals>
+    <string name="feature_deprecated">Wycofano</string>
+    <string name="pref_protection_device_lock_screen_title">Ekran blokady</string>
+    <string name="warning_device_lock_screen_not_set_up_1">Ekran bezpiecznej blokady dla urządzenia nie został ustawiony.</string>
+    <string name="warning_device_lock_screen_not_set_up_2">Udaj się do %s w celu ustawienia blokady ekranu.</string>
+    <string name="menu_history_show_balance">Pokaż bilans</string>
+    <string name="menu_history_transfers">Uwzględnij transfery</string>
+    <string name="menu_history">Historia</string>
+    <!-- A label indicating the color for the sum of expenses -->
+    <string name="history_chart_out_label">Wydatki</string>
+    <!-- A label indicating the color for the sum of income -->
+    <string name="history_chart_in_label">Przychody</string>
+    <string name="menu_history_totals">Pokaż sumy</string>
+    <string name="pref_home_currency_title">Waluta rodzima</string>
+    <string name="grand_total">Suma całkowita</string>
+    <string name="menu_original_amount">Pierwotna kwota</string>
+    <string name="menu_equivalent_amount">Kwota równoważna</string>
+    <string name="warning_split_transactions">Wybrane transakcje zostaną zgrupowane w jedną transakcję podzieloną. Ich informacje o datach zostaną stracone, tj. zastąpione zostaną wartością uśrednioną.</string>
+    <string name="warning_ungroup_split_transactions">Zaznaczone podzielone transakcje zostaną rozgrupowane, tj. ich podzielone części staną się zwykłymi transakcjami.</string>
+    <!-- This is the label for the action that breaks up a split transaction into its parts. -->
+    <string name="menu_ungroup_split_transaction">Rozgrupuj podział</string>
+    <string name="split_transaction_one_success">Transakcja z powodzeniem zamieniona w podział.</string>
+    <string name="pref_transaction_time_summary">Pozwól na ustawienie dokładnego czasu transakcji.</string>
+    <string name="pref_value_date_summary">Pozwól na ustawienie nie tylko daty księgowania ale i daty wartości. Czas transakcji zostanie ukryty. To ustawienie nie tyczy się kont gotówkowych.</string>
+    <!-- the date on which the transaction took place, aka transaction date, as opposed to value date -->
+    <string name="booking_date">Data księgowania</string>
+    <string name="licence_expires_n_days">Twój klucz profesjonalny wygaśnie za %d dni.</string>
+    <string name="licence_expires_tomorrow">Twój klucz profesjonalny wygasa jutro.</string>
+    <string name="licence_expires_today">Twój klucz profesjonalny wygasa dzisiaj.</string>
+    <string name="licence_expired_yesterday">Twój klucz profesjonalny wygasł wczoraj.</string>
+    <string name="licence_has_expired_n_days">Twój klucz profesjonalny wygasł %d dni temu.</string>
+    <string name="gdpr_consent_button_no">Zapłać za wersję bez reklam</string>
+    <string name="sort_order">Kolejność sortowania</string>
+    <string name="navigation_drawer_accounts_title">Zarządzaj kontami</string>
+    <string name="pref_sync_wifi_only_summary">Synchronizuj tylko poprzez Wi-Fi</string>
+    <string name="synchronization_postponed">Synchronizacja odłożona w czasie.</string>
+    <!-- title of an entry on the Settings screen that shows information on how to contribute to the My Expenses Translations Project -->
+    <string name="pref_translation_title">Tłumaczenie</string>
+    <!-- Short label for the amount input where user can set either saving goal or credit limit -->
+    <string name="goal_or_limit">Cel / Limit</string>
+    <string name="saving_goal">Cel oszczędzania</string>
+    <string name="credit_limit">Limit kredytu</string>
+    <string name="clear_all_filters">Wyczyść wszystkie filtry</string>
+    <string name="menu_budget">Przydzielanie budżetu</string>
+    <string name="dialog_title_edit_budget">Edycja budżetu</string>
+    <string name="budget_table_header_budgeted">Rozdzielono</string>
+    <string name="budget_table_header_allocated">Zaalokowano</string>
+    <string name="budget_table_header_spent">Wydano</string>
+    <string name="budget_allocated_amount">Kwota przydzielona</string>
+    <string name="budget_exceeded_error_1_2">Cały Twój budżet został przydzielony do pozostałych kategorii.</string>
+    <string name="budget_exceeded_error_2">Zwiększ rozmiar budżetu lub usuń pieniądze z pozostałych kategorii.</string>
+    <!-- Description for button that allows to clear the selected method -->
+    <string name="content_description_clear_method">Zdejmij metodę</string>
+    <!-- Description for button that allows to clear the selected category -->
+    <string name="content_description_clear_category">Zdejmij kategorię</string>
+    <string name="currency_code">Kod</string>
+    <string name="dialog_title_new_currency">Nowa waluta</string>
+    <string name="currency_code_already_definded">Kod waluty już jest zdefiniowany.</string>
+    <string name="currency_still_used">Waluta jest w użyciu, nie można jej usunąć.</string>
+    <string name="unmapped">Bez mapowania</string>
+    <!-- In the filters for categories, payees and methods, there is a special "Unmapped" item allowing
+    to search for transactions without category, payee or method. The UI allows selection of multiple items,
+    but we warn the user if he includes this special item in the selection.   -->
+    <string name="unmapped_filter_only_single">Filtr \'Bez mapowania\' nie może być użyty przy wielokrotnym wyborze.</string>
+    <string name="button_label_no_encryption">Bez szyfrowania</string>
+    <!-- this resource is used to join a series of alternatives between which user can choose, like "A or B or C" -->
+    <string name="joining_or">lub</string>
+    <!-- Action of closing an account. A closed account does not allow any modifications on its data. -->
+    <string name="menu_close">Zamknij</string>
+    <!-- Menu entry for opening a list of all hidden accounts. -->
+    <string name="menu_hidden_accounts">Ukryte konta</string>
+    <string name="translated_by">Tłumaczenie</string>
+    <string name="warning_no_account">Przynajmniej jedno konto musi zostać założone, aby móc dodać pierwszą transakcję.</string>
+    <string name="pref_category_exchange_rates">Kursy wymiany</string>
+    <string name="menu_create_budget">Nowy budżet</string>
+    <string name="budget_filter_all_categories">Wszystkie kategorie</string>
+    <string name="menu_edit_budget">Edycja budżetu</string>
+    <!-- Title of a section on the Settings screen where each entry corresponds to a subsection dedicated to one feature (functionality)  -->
+    <string name="pref_category_title_features">Funkcje</string>
+    <string name="menu_save_and_new_content_description">Zapisuje dane, zostawia formularz włączony dla tworzenia nowej transakcji z tymi samymi danymi.</string>
+    <!-- This refers to a plan that recurs every last day of the month. It is shown next to a checkbox allowing user to select this type of recurrence. -->
+    <string name="recurrence_last_day_of_month">Ostatni dzień</string>
+    <!-- This is the title of an entry on the configuration screen for the account widget. It allows to decide which number should be displayed for each account: the current balance or the total (which included future transactions) -->
+    <string name="account_widget_configuration_sum">Typ wyświetlanej sumy</string>
+    <!-- Title of dialogue that allows to configure account widget -->
+    <string name="account_widget_configuration">Konfiguracja widżetu konta</string>
+    <!-- This is the label for a field for accounts. Active tags are automatically added to new transactions when an account is selected. -->
+    <string name="active_tags">Aktywne tagi</string>
+    <string name="crash_reports_user_info">Aplikacja {app_name} będzie wysyłać raporty o awariach automatycznie do jego twórców, które pozwolą im szybciej naprawić problem.</string>
+    <string name="pref_category_title_crash_reports">Raporty o awariach</string>
+    <string name="pref_enable_acra">Pozwól na automatyczne wysyłanie raportów o awariach.</string>
+    <string name="pref_acra_user_email">Adres E-mail użytkownika dołączany do raportu o awarii.</string>
+    <string name="pref_acra_user_email_summary">Proszę wprowadzić swój adres E-mail jeżeli jesteś chętny w pomocy naprawienia błędu i pozwoli nam na kontakt z tobą.</string>
+    <string name="bug_fixes">Poprawki błędów</string>
+    <string name="new_version">Nowa wersja</string>
+    <string name="pref_news_title">Aktualności</string>
+    <string name="title_scan_receipt_feature">Zeskanuj paragon</string>
+    <string name="debt_managment">Zarządzanie długiem</string>
+    <string name="ui_refinement">Udoskonalenie interfejsu użytkownika</string>
+    <string name="dialog_title_purge_backups">Wyczyść stare kopie zapasowe</string>
+    <plurals name="dialog_title_warning_delete_account">
+        <item quantity="one">Usunąć konto\?</item>
+        <item quantity="few">Usunąć %1$d konta\?</item>
+        <item quantity="many">Usunąć %1$d kont\?</item>
+        <item quantity="other">Usunąć %1$d kont\?</item>
+    </plurals>
+    <string name="menu_reconfigure">Rekonfiguracja</string>
+    <string name="add_shortcut">Dodaj subskrypcję</string>
+    <string name="dialog_contrib_trial_info">Aktualny stan licencji (%1$s) pozwala na wypróbowanie %2$s przez %3$d dni (do %4$s).</string>
+    <string name="one_time_payment">Płatność jednorazowa</string>
+    <string name="dialog_contrib_trial_info_play">Ta bezpłatna wersja próbna nigdy nie zostanie przekształcona w żaden rodzaj subskrypcji.</string>
+    <string name="dialog_contrib_subscription_info_play">Ta subskrypcja zaczyna obowiązywać natychmiast, jest rozliczana miesięcznie lub rocznie i można ją anulować w dowolnym momencie.</string>
+    <string name="menu_edit_tag">Edytuj tag</string>
+    <string name="sub_budget_exceeded_error_1_2">Całość kwoty przeznaczonej na kategorię główną została przeznaczona na pozostałe podkategorie.</string>
+    <string name="pref_unmapped_transaction_as_transfer_title">Niezmapowane transakcje</string>
+    <string name="warning_party_delete_debt">W przypadku usunięcia tej strony usunięte zostaną również zdefiniowane dla niej długi.</string>
+    <string name="sub_budget_exceeded_error_1_1">Całość kwoty przydzielonej do kategorii głównej z wyjątkiem %s została przydzielona do innych podkategorii.</string>
+    <string name="pref_security_export_passphrase_summary">Kopie zapasowe będą szyfrowane za pomocą tego hasła</string>
+    <string name="github_sponsors">Klucze licencyjne są również dostarczane do &lt;a href=%s&gt;Github Sponsors&lt;/a&gt;.</string>
+    <string name="pref_ocr_total_indicators_title">Wskaźniki dla kwoty całkowitej</string>
+    <string name="budget_date_end_after_start">Data końcowa budżetu musi przypadać po dacie jego rozpoczęcia.</string>
+    <string name="dialog_multi_tag_clear">Wszystkie tagi zostaną usunięte z wybranych transakcji.</string>
+    <string name="budget_filter_all_methods">Wszystkie metody</string>
+    <string name="exchange_rate_not_supported">Skonfigurowany dostawca kursów wymiany nie udostępnia %1$s kursu : %2$s. Możesz spróbować wybrać innego w ustawieniach.</string>
+    <string name="dialog_title_warning_delete_budget">Usunąć budżet?</string>
+    <plurals name="debt_mapped_transactions">
+        <item quantity="one">Dłużna %1$s ma %2$d zmapowaną transakcję.</item>
+        <item quantity="few"/>
+        <item quantity="many">Dług %1$s ma %2$d zmapowanych transakcji.</item>
+        <item quantity="other">Dług %1$s ma %2$d zmapowanych transakcji.</item>
+    </plurals>
+    <string name="input_label_passphrase">Hasło dostępu</string>
+    <string name="no_budgets">Zdefiniuj swój pierwszy budżet, dotykając przycisku +.</string>
+    <string name="sync_backend_is_not_encrypted">Zdalny backend nie jest szyfrowany.</string>
+    <string name="request_for_invoice">Wniosek o wystawienie faktury</string>
+    <string name="select_template">Wybierz szablon</string>
+    <string name="budget_only_current_period">Ustaw tylko dla %s</string>
+    <string name="scan_result_no_amount">Nie znaleziono kwoty</string>
+    <string name="select_payee">Wybierz płatnika/odbiorcę płatności</string>
+    <string name="title_activity_debt_overview">Przegląd zadłużenia</string>
+    <string name="button_relink_keep_date">Połącz ponownie, ale zachowaj datę</string>
+    <string name="pref_criterion_future_current">Aktualny czas</string>
+    <string name="budget_filter_all_tags">Wszystkie tagi</string>
+    <string name="remove_from_group">Usuń z grupy</string>
+    <string name="warning_plan_instance_delete">Transakcja utworzona dla wybranej daty zostanie usunięta.</string>
+    <string name="discover_feature_fab_long_press" tools:ignore="UnusedResources">Dotknij i przytrzymaj pływający przycisk akcji, aby bezpośrednio otworzyć formularz przelewów, podzielonych transakcji lub dochodu.</string>
+    <string name="pref_clone_with_current_date_summary_off">Sklonowane transakcje zachowują oryginalną datę</string>
+    <string name="pref_exchange_rates_api_key_summary">Zarejestruj bezpłatne konto na %s i podaj swój identyfikator aplikacji</string>
+    <string name="confirmation_load_template_discard_data">Istniejące dane formularza zostaną odrzucone.</string>
+    <string name="orphaned_transaction_relink">Transakcję można ponownie połączyć z instancją zdarzenia w systemie %s.</string>
+    <string name="plan_automatic_without_amount_hint">Plan bez kwoty nie powinien być zapisywany przy automatycznym wykonaniu planu</string>
+    <string name="menu_aggregate_neutral_categories">Zagregowane kategorie neutralne</string>
+    <string name="passphrase_for_synchronization">Wprowadź hasło, jeśli chcesz, aby dane synchronizacji na tym zapleczu były szyfrowane.</string>
+    <string name="setup_completed">Konfiguracja zakończona</string>
+    <string name="pref_backup_file_prefix_title">Prefiks pliku</string>
+    <string name="menu_parent_category_selection">Wybierz kategorię nadrzędną po krótkim dotknięciu</string>
+    <string name="object_sealed">Obiekt odnosi się do zamkniętego konta.</string>
+    <string name="content_description_edit_plan">Edytuj plan w aplikacji kalendarza</string>
+    <string name="budget_under_allocated_error">%s zostały już przydzielone do kategorii. O ile nie usuniesz z nich pieniędzy, musisz przynajmniej zaplanować tę kwotę w budżecie.</string>
+    <string name="notifications_permission_required_auto_backup">Przyznając uprawnienia do wysyłania powiadomień, będziesz informowany o automatycznych kopiach zapasowych.</string>
+    <string name="roadmap_vote">Głosowanie na plan działania</string>
+    <string name="encrypt_database">Zaszyfruj bazę danych</string>
+    <string name="pref_warning_only_one_protection">Zanim będziesz mógł skorzystać z ochrony %1$s, musisz wyłączyć ochronę %2$s.</string>
+    <string name="dialog_confirm_rollover_delete">Wszystkie kwoty rolowania za ten okres zostaną usunięte.</string>
+    <string name="merge_parties_strategy_delete">Duplikaty są usuwane.</string>
+    <string name="dialog_multi_tag_append">Dodawanie nowych tagów do istniejących tagów</string>
+    <string name="remapping_result">Wybrane transakcje zostały ponownie zmapowane.</string>
+    <string name="pref_group_header_show_details_summary">Pokaż sumy szczegółów w nagłówku grupy</string>
+    <string name="pref_security_export_passphrase_title">Hasło do kopii zapasowych</string>
+    <string name="budget_deleted">Budżet został usunięty</string>
+    <string name="debt_owes_me">%s jest mi winien</string>
+    <string name="pref_manage_tags_summary">Dodawaj, edytuj, usuwaj tagi.</string>
+    <string name="warning_link_transfer">Dwie wybrane transakcje zostaną połączone jako transfer. Informacje o odbiorcy/płatniku i kategorii zostaną usunięte.</string>
+    <string name="object_sealed_debt">Przedmiot odnosi się do zamkniętego długu.</string>
+    <string name="pref_ocr_time_formats_title">Formaty czasu</string>
+    <string name="notifications_channel_required">Proszę włączyć kanał %s.</string>
+    <string name="debt_paid_off_other">Dług %szostaje spłacony.</string>
+    <string name="pref_unmapped_transaction_as_transfer_summary_on">są liczone jako transfer</string>
+    <string name="warning_delete_default_transfer_category">Kategoria %s jest skonfigurowana jako domyślna kategoria transferu i nie powinna być usuwana.</string>
+    <string name="pref_exchange_rate_provider_summary">Wybierz dostawcę, aby pobrać kursy wymiany walut</string>
+    <string name="notifications_permission_required_webui">Przyznając uprawnienie do wysyłania powiadomień, możesz kontrolować stan serwera WWW.</string>
+    <string name="dialog_multi_tag">Wszystkie wybrane transakcje zostaną oznaczone tagiem %s.</string>
+    <string name="download_completed">Pobieranie (%s) zostało zakończone.</string>
+    <string name="pref_attachment_mime_types_title">Dozwolone typy MIME dla załączników</string>
+    <string name="ocr_download_info">Możliwość rozpoznawania tekstu jest zapewniana przez zewnętrzną aplikację.</string>
+    <string name="remap_category">Wszystkie wybrane transakcje zostaną zmapowane do kategorii %s.</string>
+    <string name="pref_sync_changes_immediately_summary">Zapisuj lokalne zmiany natychmiast w zapleczu</string>
+    <string name="scan_result_no_date">Nie znaleziono daty</string>
+    <string name="button_relink_update_date">Data ponownego połączenia i aktualizacji</string>
+    <string name="warning_account_for_transaction_is_closed">Nie można edytować co najmniej jednej z wybranych transakcji:</string>
+    <string name="content_description_dates_are_not_linked">Data rezerwacji i data wartości nie są aktualizowane razem</string>
+    <string name="auto_fill_account_from_aggregate_only">Tylko w przypadku uruchomienia z konta zbiorczego.</string>
+    <string name="widget_title_budget">Mój budżet</string>
+    <string name="split_transaction_not_possible">Tylko transakcje z tym samym kontem, odbiorcą i statusem mogą zostać zgrupowane w jedną podzieloną transakcję.</string>
+    <string name="pref_ocr_engine_title">Silnik rozpoznawania tekstu</string>
+    <string name="pref_mlkit_script_title">Skrypt dla MlKita</string>
+    <string name="pref_feature_uninstall_summary">Sklep Play próbuje ostatecznie usunąć te moduły w tle.</string>
+    <string name="title_webui">Sieciowy interfejs użytkownika</string>
+    <string name="content_description_dates_are_linked">Data rezerwacji i data wartości są aktualizowane razem</string>
+    <string name="pref_copy_attachments_summary_on">Pliki zostaną skopiowane do folderu aplikacji.</string>
+    <string name="database_is_encrypted">Baza danych jest szyfrowana.</string>
+    <string name="budget_filter_all_parties">Wszystkie strony</string>
+    <string name="pref_purge_backup_require_confirmation_summary">Pokaż monit o potwierdzenie przed usunięciem plików</string>
+    <string name="auto_fill_focus">Skoncentruj się na odbiorcy płatności</string>
+    <string name="debt">Zadłużenie</string>
+    <string name="budget_onetime">Jeden raz</string>
+    <string name="attachments">Załączniki</string>
+    <string name="warning_synced_account_cannot_be_closed">Nie można zamknąć konta połączonego z zapleczem synchronizacji</string>
+    <string name="budget_widget_configuration">Wybierz budżet</string>
+    <string name="select_package">Wybierz pakiet licencji.</string>
+    <plurals name="purge_backup_success">
+        <item quantity="one">Jeden stary plik kopii zapasowej został wyczyszczony.</item>
+        <item quantity="few"/>
+        <item quantity="many">%d stare pliki kopii zapasowych zostały usunięte.</item>
+        <item quantity="other">%d stare pliki kopii zapasowych zostały usunięte.</item>
+    </plurals>
+    <string name="remap_account">Wszystkie wybrane transakcje zostaną zmapowane na %skonta.</string>
+    <string name="maximum_size">Maksymalna wielkość</string>
+    <string name="pref_ocr_total_indicators_summary">Lista ciągów, które identyfikują łączną wartość na paragonie. Umieść każdą wartość w nowym wierszu. Pozostaw puste, aby przywrócić wartość domyślną.</string>
+    <string name="menu_reopen">Otwórz ponownie</string>
+    <string name="pref_clone_with_current_date_summary_on">Sklonowane transakcje mają bieżącą datę</string>
+    <string name="content_description_closed">Zamknięte</string>
+    <string name="tags_create_or_select">Tworzenie lub wybieranie tagów</string>
+    <string name="budget_table_header_rollover">Przerzucanie</string>
+    <string name="warning_delete_budget">Budżet \"%1$s\" zostanie usunięty.</string>
+    <string name="menu_scan_mode">Tryb skanowania</string>
+    <string name="onboarding_privacy_title">Twoje dane pozostają w Twoich rękach</string>
+    <string name="warning_unencrypted_backup">Chociaż Twoje dane są chronione na tym urządzeniu przed nieautoryzowanym dostępem, kopie zapasowe są tworzone bez szyfrowania, chyba że skonfigurujesz %s.</string>
+    <string name="redesign">Przeprojektuj</string>
+    <string name="dialog_multi_tag_replace">Zastępowanie istniejących tagów nowymi tagami</string>
+    <plurals name="purge_backup_failure">
+        <item quantity="one">Nie można usunąć jednego starego pliku kopii zapasowej.</item>
+        <item quantity="few"/>
+        <item quantity="many">Nie można usunąć %d starych plików kopii zapasowych.</item>
+        <item quantity="other">Nie można usunąć %d starych plików kopii zapasowych.</item>
+    </plurals>
+    <string name="menu_budget_allocated_only">Pokaż tylko kategorie z alokacją</string>
+    <string name="pref_criterion_future_end_of_day">Koniec dnia</string>
+    <string name="pref_csv_export_split_date_time_summary">Używanie oddzielnych kolumn dla daty i godziny</string>
+    <string name="budget_table_header_overspent">Przekroczenie wydatków</string>
+    <string name="remap_method">Wszystkie wybrane transakcje zostaną zmapowane do metody %s.</string>
+    <string name="pref_clone_with_current_date_title">Data sklonowanych transakcji</string>
+    <plurals name="warning_delete_tag">
+        <item quantity="one">Tag %1$s jest mapowany na jedną transakcję. Czy należy go usunąć?</item>
+        <item quantity="few"/>
+        <item quantity="many">Tag %1$s jest mapowany na %2$d transakcje. Czy należy go usunąć?</item>
+        <item quantity="other">Tag %1$s jest mapowany na %2$d transakcje. Czy należy go usunąć?</item>
+    </plurals>
+    <string name="scan_result_no_payee">Nie znaleziono odbiorcy płatności</string>
+    <string name="pref_copy_attachments_title">Kopiowanie załączników do folderu aplikacji</string>
+    <string name="button_label_clone_and_remap">Klonowanie i ponowne mapowanie</string>
+    <string name="sync_success_reset_account_data">Dane zdalne dla %s konta zostały usunięte.</string>
+    <string name="read_from_data">Odczyt z danych</string>
+    <string name="auto_backup_cloud_success">Plik kopii zapasowej %1$s został pomyślnie zapisany na serwerze %2$s.</string>
+    <string name="pref_planner_manual_time_title">Czas na ręcznie zaplanowaną transakcję</string>
+    <string name="sync_backend_wrong_passphrase">Zdalny backend wydaje się być zaszyfrowany przy użyciu innego hasła.</string>
+    <string name="new_tag_hint">Wprowadź nowy tag</string>
+    <string name="ocr_recognition_info">Uruchamianie rozpoznawania tekstu za pomocą %s</string>
+    <string name="pref_csv_export_split_categories_summary">Używanie oddzielnych kolumn dla każdego poziomu hierarchii kategorii</string>
+    <string name="purge_backups">Następujące stare pliki kopii zapasowych zostaną usunięte:</string>
+    <string name="pref_feature_uninstall_title">Poproś o odinstalowanie funkcji i języków</string>
+    <string name="image_optimize_quality_summary">Jakość 0 oznacza kompres dla najmniejszego rozmiaru. 100 oznacza kompresję, aby uzyskać maksymalną jakość wizualną.</string>
+    <string name="template_default_action_without_amount_hint">Szablon bez kwoty należy zapisać z domyślną akcją „Edytuj”</string>
+    <string name="debt_borrow_additional">Pożyczam %s.</string>
+    <string name="language_download_requested">Tłumaczenia dla języka %s są wymagane w Sklepie Play</string>
+    <string name="notifications_permission_required_sync">Udzielając zgody na wysyłanie powiadomień, możesz monitorować postęp operacji synchronizacji.</string>
+    <string name="content_description_attachment">Załącznik</string>
+    <string name="debt_lend_additional">Udzielam pożyczki %s.</string>
+    <string name="sub_budget_under_allocated_error">%s zostało już przydzielonych do podkategorii. Jeśli nie usuniesz od nich pieniędzy, musisz przynajmniej przeznaczyć tę kwotę na kategorię główną.</string>
+    <string name="default_transfer_category">Domyślna kategoria transferu</string>
+    <string name="rollover_edit_invalid">Suma kumulacji przypisanej do kategorii i kumulacji przypisanych do podkategorii nie może przekroczyć pozostałej kwoty.</string>
+    <string name="content_description_download_exchange_rate">Pobierz kurs wymiany</string>
+    <string name="advance_exexcution_in_days">Realizacja z wyprzedzeniem (w dniach)</string>
+    <string name="pref_ocr_date_formats_title">Formaty daty</string>
+    <string name="budget_filter_all_accounts">Wszystkie konta</string>
+    <string name="optimize_image_file_size">Zoptymalizuj rozmiar pliku obrazu</string>
+    <string name="orphaned_transaction_info">Transakcja jest połączona z planem na tę datę, ale w tej dacie nie istnieje żadna instancja zdarzenia.</string>
+    <string name="sync_backend_is_encrypted">Zdalny backend jest szyfrowany. Konieczne jest podanie hasła.</string>
+    <string name="orphaned_transaction_align_date">Opcjonalnie data przechowywana w transakcji może być również wyrównana z datą wystąpienia.</string>
+    <string name="stability_improvements" tools:ignore="UnusedResources">Poprawa stabilności</string>
+    <string name="debt_balance_they_owe">%1$s teraz jest winien %2$s.</string>
+    <string name="pref_debug_logging_share_summary">Udostępnianie plików dziennika</string>
+    <string name="debts">Długi</string>
+    <string name="app_restart_required">Nowa konfiguracja wymaga ponownego uruchomienia aplikacji, aby zaczęła obowiązywać.</string>
+    <string name="warning_backup_protected">Archiwum będzie chronione Twoim hasłem.</string>
+    <string name="debt_installment_pay">Płacę ratę w wysokości %s.</string>
+    <string name="notifications_permission_required_planner"><i>{app_name}</i> potrzebuje uprawnień do wysyłania powiadomień o księgowaniu przyszłych transakcji.</string>
+    <string name="backup_wrong_password">Plik kopii zapasowej wydaje się zaszyfrowany przy użyciu innego hasła.</string>
+    <string name="menu_tag">Tag</string>
+    <string name="warning_delete_category_with_budget">Dla co najmniej jednej wybranej kategorii istnieją przydziały budżetowe, które również zostaną usunięte.</string>
+    <string name="backup_save_to_sync_backend">Zapisz w %s</string>
+    <string name="budget_filter_all_states">Wszystkie statusy</string>
+    <string name="dialog_contrib_usage_limit_with_dialog">Przy aktualnym stanie licencji (%1$s) to okno dialogowe będzie wyświetlane przy każdym użyciu.</string>
+    <string name="dialog_title_warning_delete_tag">Usunąć tag?</string>
+    <string name="pref_unmapped_transaction_as_transfer_summary_off">są liczone jako wydatek/przychód</string>
+    <string name="warning_balance_account_delete">Jeśli będziesz kontynuować, wszystkie uzgodnione transakcje tego konta zostaną usunięte z bazy danych i nie będzie można ich przywrócić.</string>
+    <string name="synchronization_select_folder_dialog_title">Wybierz istniejący folder lub utwórz nowy</string>
+    <string name="pref_csv_export_split_amount_summary">Użyj oddzielnych kolumn dla przychodów i wydatków</string>
+    <string name="split_transaction_group_success">%1$d transakcje zostały pomyślnie pogrupowane w jedną podzieloną transakcję.</string>
+    <string name="value_date">Data ustalenia wartości</string>
+    <string name="clone_and_remap_result">Wybrane transakcje zostały sklonowane i ponownie zmapowane.</string>
+    <string name="debt_balance_i_owe">Jestem teraz %swinien.</string>
+    <string name="menu_remap">Ponowne mapowanie</string>
+    <string name="template_shortcut">Skrót do szablonu</string>
+    <string name="cb_label_merge_accounts">Scalanie kont</string>
+    <string name="pref_plan_executor_time_title">Czas powiadamiania terminarza</string>
+    <string name="pref_criterion_futur_title">Kryterium dla przyszłych transakcji</string>
+    <string name="merge_parties_strategy_group">Duplikaty są grupowane jako zależne.</string>
+    <string name="pref_tesseract_language_title">Język dla Tesseract</string>
+    <string name="encrypt_database_info">Baza danych zostanie zaszyfrowana hasłem, którego nie można wyodrębnić z tego urządzenia. W związku z tym nie zostanie utworzona kopia zapasowa przez usługę tworzenia kopii zapasowych urządzenia.</string>
+    <string name="discover_feature_expense_income_switch" tools:ignore="UnusedResources">Użyj tego przycisku przełącznika, aby zarejestrować dochód.</string>
+    <string name="debt_I_owe">Jestem winien %s</string>
+    <string name="search_account">Wyszukiwanie konta</string>
+    <string name="single_feature_info">Alternatywnie możesz kupić nieograniczony dostęp tylko do tej funkcji.</string>
+    <string name="pref_planner_manual_time_current">Godzina złożenia wniosku</string>
+    <string name="pref_purge_backup_keep_title">Maksymalna liczba najnowszych plików kopii zapasowych do zachowania</string>
+    <string name="pref_copy_attachments_summary_off">Pliki nie są kopiowane, przechowywane jest tylko odniesienie.</string>
+    <string name="webui_warning_move_transaction">Transakcja zostanie przeniesiona na konto {account}.</string>
+    <string name="contrib_feature_category_tree_label">Dowolnie głęboka hierarchia kategorii</string>
+    <string name="show_duplicates">Pokaż duplikaty</string>
+    <string name="debt_paid_off_self">Mój dług został spłacony.</string>
+    <string name="merge_parties_select">Wybierz nazwę scalonej strony</string>
+    <string name="tesseract_download_confirmation">Czy chcesz pobrać dane rozpoznawania tekstu dla %s ?</string>
+    <string name="scan_result_multiple_candidates_dialog_title">Znaleziono wielu kandydatów. Proszę wybrać:</string>
+    <string name="ungroup_split_transaction_success">Podzielona transakcja została pomyślnie rozgrupowana.</string>
+    <string name="backup_is_encrypted">Plik kopii zapasowej jest zaszyfrowany. Aby go odszyfrować, musisz podać jego hasło.</string>
+    <string name="performance_enhancement" tools:ignore="UnusedResources">Zwiększenie wydajności</string>
+    <string name="onboarding_privacy_intro">Twoje dane finansowe nie są przesyłane na żaden serwer, ani obsługiwany przez nas, ani przez żadną stronę trzecią.</string>
+    <string name="remap_payee">Wszystkie wybrane transakcje zostaną zmapowane na płatnika/odbiorcę %s.</string>
+    <string name="feature_download_requested">Funkcja %s jest wymagana ze Sklepu Play.</string>
+    <string name="dialog_title_confirm_remap">Zmienić mapowanie (%s) ?</string>
+    <string name="budget_exceeded_error_1_1">Całość budżetu z wyjątkiem %s została przydzielona do innych kategorii.</string>
+    <string name="remap_empty_list">Nie znaleziono pozycji, którą można przypisać do wszystkich wybranych transakcji.</string>
+    <string name="menu_new_debt">Nowe zadłużenie</string>
+    <string name="move_category_failure">Jedna kategoria nie została przeniesiona, ponieważ ta sama etykieta już istnieje w miejscu docelowym.</string>
+    <plurals name="import_categories_icons_updated">
+        <item quantity="one">Jedna kategoria została zaktualizowana o ikonę.</item>
+        <item quantity="few"/>
+        <item quantity="many">%1$d kategorie zostały zaktualizowane o ikony.</item>
+        <item quantity="other">%1$d kategorie zostały zaktualizowane o ikony.</item>
+    </plurals>
+    <string name="hint_auto_fill">Czy dane powinny być wypełniane automatycznie od ostatniej transakcji dla tego samego odbiorcy/płatnika? Zawsze możesz zmienić to zachowanie w ustawieniach.</string>
+    <string name="feature_downloaded">Funkcja %s została zainstalowana.</string>
+    <string name="select_all_list_too_large">Polecenie %s jest niedostępne, ponieważ lista jest tylko częściowo załadowana. Użyj funkcji wyszukiwania, aby zmniejszyć rozmiar listy.</string>
+    <string name="button_scan">Skanowanie</string>
+    <string name="pref_exchange_rate_provider_title">Dostawca kursów wymiany walut</string>
+    <string name="content_description_remove_icon">Usuń ikonę</string>
+    <string name="sub_budget_exceeded_error_2">Zwiększ kwotę przeznaczoną na kategorię główną lub usuń pieniądze z innych podkategorii.</string>
+    <string name="account_widget_configuration_sum_total">Uwzględnij przyszłe transakcje</string>
+    <string name="new_balance">Nowa równowaga</string>
+    <string name="icons_for_categories">Ikony dla kategorii</string>
+    <string name="pref_planner_manual_time_noon">12:00 (południe)</string>
+    <string name="debt_installment_receive">Otrzymuję ratę w wysokości %s.</string>
+    <string name="archive">Archiwum</string>
+    <string name="quick_search">Szybkie wyszukiwanie</string>
+    <string name="complex_search">Złożone wyszukiwanie</string>
+    <string name="balance_sheet">Bilans</string>
+    <string name="balance_sheet_section_assets">Aktywa</string>
+    <string name="balance_sheet_section_liabilities">Pasywa</string>
+    <string name="balance_sheet_net_worth">Wartość netto</string>
+    <string name="price_history">Historia cen</string>
+</resources>

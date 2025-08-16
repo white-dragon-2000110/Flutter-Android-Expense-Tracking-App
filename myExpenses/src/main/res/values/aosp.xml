@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2011 Google Inc.
+     Licensed to The Android Open Source Project.
+-->
+<resources>
+    <!-- packages/apps/DocumentsUI/res/values/strings.xml -->
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+    <string name="sort_direction_ascending">Ascending</string>
+    <string name="sort_direction_descending">Descending</string>
+    <plurals name="delete_files_confirmation_message">
+        <item quantity="one">Delete %1$d file?</item>
+        <item quantity="other">Delete %1$d files?</item>
+    </plurals>
+    <string name="files_label">Files</string>
+
+    <!-- packages/apps/Settings/res/values/strings.xml wifi_add_app_single_network_saving_summary -->
+    <string name="saving">Saving…</string>
+    <string name="license_title">License</string>
+    <!-- name="lockpattern_continue_button_text" -->
+    <string name="button_label_continue">Continue</string>
+    <string name="permissions_label">Permissions</string>
+    <!-- name = time_format_category_title -->
+    <string name="time_format">Time format</string>
+    <!-- name = encryption_settings_title  -->
+    <string name="encryption">Encryption</string>
+    <!-- name = experimental_category_title -->
+    <string name="experimental">Experimental</string>
+    <string name="learn_more">Learn more</string>
+    <!-- name = lockpassword_confirm_label -->
+    <string name="confirm">Confirm</string>
+    <!-- name = search_settings -->
+    <string name="menu_search">Search</string>
+    <!-- name = customize_button_title -->
+    <string name="customize">Customize</string>
+    <!-- name = subscription_available -->
+    <string name="available">Available</string>
+    <!-- 943294133671632976 -->
+    <string name="settings_label">"Settings"</string>
+    <!-- 6710768415432791970 -->
+    <string name="security_settings_title">Security</string>
+    <!-- name= unlock_set_unlock_launch_picker_title -->
+    <string name="screen_lock">Screen lock</string>
+    <!--https://android.googlesource.com/platform/packages/apps/UnifiedEmail  prefDialogTitle_removal_action -->
+    <string name="default_action">"Default action"</string>
+    <string name="add_file_attachment">"Attach file"</string>
+    <!-- packages/apps/Dialer/java/com/android/contacts/common /res/values/strings.xml -->
+    <string name="full_name">Name</string>
+    <string name="postal_country">Country</string>
+    <!-- packages/apps/Contacts/res/values/strings.xml -->
+    <string name="toast_text_copied">Text copied</string>
+    <string name="copy_text">Copy to clipboard</string>
+    <string name="menu_export">Export</string>
+    <string name="menu_import">"Import"</string>
+    <string name="display_options_sort_list_by">Sort by</string>
+    <string name="take_photo">Take photo</string>
+    <!--  packages/apps/DeskClock/res/values/strings.xml name="timer_stop" -->
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <!-- name="clock_style" -->
+    <string name="style">Style</string>
+    <!-- name="loading_widget" -->
+    <string name="loading">"Loading…"</string>
+    <!-- AndroidSDK/platforms/android-30/data/res autofill_this_form -->
+    <string name="autofill">Autofill</string>
+    <!--  packages/apps/Gallery/res/values/strings.xml crop_discard_text-->
+    <string name="discard">Discard</string>
+    <!--  packages/apps/Camera2/res/values/strings.xml-->
+    <string name="dialog_dismiss">Dismiss</string>
+    <string name="details">Details</string>
+    <!--  packages/apps/Calendar/res/values/strings.xml-->
+    <string name="response_yes">Yes</string>
+    <string name="response_no">No</string>
+    <!-- edit_event_show_all -->
+    <string name="show_all">Show all</string>
+    <!-- platform_frameworks_base/core/res/res/values/strings.xml name="keyguard_accessibility_add_widget"-->
+    <string name="add_widget">Add widget</string>
+    <!-- platform_packages_providers_calendarprovider/res/values/string.xml name="provider_label"-->
+    <string name="calendar">Calendar</string>
+    <!-- MusicFX -->
+    <string name="setup">"Setup"</string>
+    <!-- inputmethods/LatinIME/java/res/values/string.xml name="subtype_generic_compact" -->
+    <string name="compact">Compact</string>
+    <!-- providers/MediaProvider/res/values/strings.xml -->
+    <string name="storage_description">Local storage</string>
+    <!-- AndroidSDK/platforms/android-33/data -->
+    <string name="write_fail_reason_cannot_write">Error writing content</string>
+    <!-- modules/Bluetooth/android/app/res/ -->
+    <string name="not_exist_file_desc">The file doesn\'t exist</string>
+    <!-- packages/apps/TV dvr_date_*  -->
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <!-- AndroidSDK/platforms/android-34/data/res serviceClassData -->
+    <string name="data">Data</string>
+    <!-- packages/apps/EmergencyInfo user_nickname -->
+    <string name="nickname">Nickname</string>
+    <!-- /opt/extra/AOSP/packages/apps/Gallery2 grep -ri folder_screenshot res/values*  | sed 's/folder_//' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper  -->
+    <string name="screenshot">Screenshot</string>
+    <!-- /opt/extra/AOSP/packages/apps/Contacts$ grep -ri menu_add_contacts res/values* | sed 's/_contacts//' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="menu_add">"Add"</string>
+    <!-- /opt/extra/AOSP/packages/apps/TvSettings/Settings$ grep -ri about_ads res/values* | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="about_ads">Ads</string>
+    <!-- /opt/extra/AOSP/packages/apps/Dialer/java/com/android/incallui/incall/impl$ grep -ri incall_label_merge res/values* | sed 's/incall_label/menu/' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper  -->
+    <string name="menu_merge">Merge</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings grep -ri keyboard_layout_default_label res/values* | sed 's/keyboard_layout_default_label/checkbox_is_default/' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="checkbox_is_default">Default</string>
+    <!-- /opt/extra/AOSP/packages/apps/Messaging$ grep -ri action_download res/values* | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="action_download">Download</string>
+    <!-- /opt/extra/AOSP/packages/apps/QuickAccessWallet$ grep -ri accessibility_menu | sed 's/accessibility_//' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="menu">"Menu"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri  action_drag_label_move_down | sed 's/drag_label_//' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="action_move_down">"Move down"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri  action_drag_label_move_up | sed 's/drag_label_//' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="action_move_up">"Move up"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri  action_drag_label_move_bottom | sed 's/drag_label_//' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="action_move_bottom">"Move to bottom"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri  action_drag_label_move_top | sed 's/drag_label_//' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="action_move_top">"Move to top"</string>
+    <!-- /opt/extra/lineage/packages/apps/Etar/app/src/main$ grep -ri preferences_calendar_delete_delete | sed 's/preferences_calendar_delete_delete/calendar_delete/' | aosp_helper -->
+    <string name="calendar_delete">Delete calendar</string>
+    <!-- /opt/extra/lineage/packages/apps/Etar/app/src/main grep -ri preferences_calendar_delete_message | aosp_helper -->
+    <string name="preferences_calendar_delete_message">Do you really want to delete this calendar?</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri default_camera_app_title |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper  -->
+    <string name="default_camera_app_title">Camera app</string>
+    <!-- /opt/extra/AOSP/packages/inputmethods/LatinIME/java grep -ri help_and_feedback |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="help_and_feedback">Help &amp; feedback</string>
+    <!-- /opt/extra/AOSP/packages/modules/AdServices/adservices/apk grep -ri topic10208 | sed 's/ msgid="[[:digit:]]*"//' | sed 's/topic10208/currencies_exchange/' | aosp_helper -->
+    <string name="currencies_exchange">Currencies &amp; Foreign Exchange</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings grep -ri sync_menu_sync_now | sed 's/sync_menu/menu/' |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="menu_sync_now">"Sync now"</string>
+    <!--/opt/extra/AOSP/packages/apps/Dialer/java/com/android/incallui/video/impl$ grep -ri do_not_show_again | aosp_helper -->
+    <string name="do_not_show_again">Do not show again</string>
+    <!-- /opt/extra/AOSP/packages/apps/ThemePicker$ grep -ri preview_name_color | sed 's/ msgid="[[:digit:]]*"//' | sed 's/preview_name_//' | aosp_helper -->
+    <string name="color">Color</string>
+    <!-- /opt/extra/AOSP/packages/apps/Contacts$ grep -ri label_notes | sed 's/ msgid="[[:digit:]]*"//' | sed 's/label_//' | aosp_helper -->
+    <string name="notes">"Notes"</string>
+    <!-- grep -ri delete_message_confirmation_dialog_text | sed 's/ msgid="[[:digit:]]*"//' | sed 's/delete_message_confirmation_dialog_text/cannot_be_undone/' | aosp_helper -->
+    <string name="cannot_be_undone">"This action cannot be undone."</string>
+    <!-- LibreOffice sw/messages.po DB3VN -->
+    <string name="header_footer">"Header and Footer"</string>
+    <!-- LibreOffice cui/messages.po G5a9F -->
+    <string name="top_left">"Top Left"</string>
+    <!-- LibreOffice cui/messages.po PubBY -->
+    <string name="top_center">"Top Center"</string>
+    <!-- LibreOffice cui/messages.po jDChg -->
+    <string name="top_right">"Top Right"</string>
+    <!-- LibreOffice cui/messages.po 2Ds63 -->
+    <string name="bottom_left">"Bottom Left"</string>
+    <!-- LibreOffice cui/messages.po G34X6 -->
+    <string name="bottom_center">"Bottom Center"</string>
+    <!-- LibreOffice cui/messages.po D5Uwp -->
+    <string name="bottom_right">"Bottom Right"</string>
+    <!-- LibreOffice cui/messages.po u8DFb -->
+    <string name="paper_format">"Paper format"</string>
+    <!--/opt/extra/AOSP/packages/apps/TvSettings/Settings$  grep -ri system_accessibility_config | sed 's/ msgid="[[:digit:]]*"//' | sed 's/system_accessibility_config/configuration/' | aosp_helper -->
+    <string name="configuration">"Configuration"</string>
+    <!-- /opt/extra/AOSP/packages/apps/DocumentsUI grep -ri menu_open\" | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="menu_open">"Open"</string>
+    <!-- /opt/extra/AOSP/packages/apps/UnifiedEmail$ grep -ri "\"print\"" | sed 's/ msgid="[[:digit:]]*"//' |sed 's/print/menu_print/' | aosp_helper -->
+    <string name="menu_print">"Print"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Gallery2$ grep -ri "\"share\"" | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="share">"Share"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri "\"vpn_username\"" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/vpn_//' | aosp_helper -->
+    <string name="username">"Username"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri "\"vpn_password\"" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/vpn_//' | aosp_helper -->
+    <string name="password">"Password"</string>
+    <!-- LibreOffice vcl/message.po z2hxz -->
+    <string name="pixels">"pixels"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri "\"running_frequency\"" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/running_//' | aosp_helper -->
+    <string name="frequency">"Frequency"</string>
+    <!-- LibreOffice extensions/message.po JFffE -->
+    <string name="required">"Required"</string>
+    <!-- LibreOffice helpcontent2/source/text/swriter/01.po WEPwT -->
+    <string name="file_format">File Format</string>
+    <!-- LibreOffice sd/messages.po PUgsP -->
+    <string name="quality">"Quality"</string>
+    <!-- LibreOffice helpcontent2/source/text/sdatabase.po -->
+    <string name="buttons">"Buttons"</string>
+    <!-- /opt/extra/AOSP/packages/modules/HealthFitness/apk$ grep -ri "\"no_data\"" | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="no_data">"No data"</string>
+    <!-- /opt/extra/AOSP/packages/apps/ThemePicker$ grep -ri "\"color_component_title\"" | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="color_component_title">"Choose color"</string>
+    <!-- LibreOffice cui/messages.po shiKT -->
+    <string name="backups">"Backups"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Launcher3$ grep -ri "\"developer_options_filter_hint\"" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/developer_options_filter_hint/filter/' | aosp_helper -->
+    <string name="filter">Filter</string>
+    <!-- /opt/extra/AOSP/packages/apps/Gallery2$ grep -ri "\"tags\"" | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="tags">"Tags"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri "\"languages_settings\"" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/_settings//' | aosp_helper -->
+    <string name="languages">"Languages"</string>
+    <!-- LibreOffice svx/messages.po gYFV6 -->
+    <string name="chart">"Chart"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri "\"accessibility_magnification_area_settings_full_screen_summary\"" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/accessibility_magnification_area_settings_full_screen_summary/full_screen/' | aosp_helper -->
+    <string name="full_screen">"Full screen"</string>
+
+    <!-- /opt/extra/AOSP/packages/apps/Calendar$ grep -ri "\"accessibility_pick_start_date\"" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/accessibility_pick_//' | aosp_helper -->
+    <string name="start_date">"Start date"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Calendar$ grep -ri "\"accessibility_pick_end_date\"" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/accessibility_pick_//' | aosp_helper -->
+    <string name="end_date">"End date"</string>
+    <!-- /opt/extra/AOSP/packages/modules/AdServices/adservices/apk$ grep -ri topic10290 | sed 's/ msgid="[[:digit:]]*"//' | sed 's/topic10290/cloud_storage/' | aosp_helper -->
+    <string name="cloud_storage">"Cloud storage"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri "\"privacy_header\"" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/vpn_//' | aosp_helper -->
+    <string name="privacy_header">"Privacy"</string>
+    <!-- LibreOffice wizards/source/resources.po kvzxk-->
+    <string name="orientation">"Orientation"</string>
+    <!-- LibreOffice wizards/source/resources.po b3YDa-->
+    <string name="portrait">"Portrait"</string>
+    <!-- LibreOffice wizards/source/resources.po b3YDa-->
+    <string name="landscape">"Landscape"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri "\"title_font_size\"" | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="title_font_size">"Font size"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri preference_of_system_locale_summary  | sed 's/ msgid="[[:digit:]]*"//' | sed 's/preference_of_system_locale_summary/system_default/' | aosp_helper -->
+    <string name="system_default">"System default"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri screensaver_settings_summary_never | sed 's/ msgid="[[:digit:]]*"//' | sed 's/screensaver_settings_summary_never/never/' | aosp_helper -->
+    <string name="never">"Never"</string>
+    <!-- /opt/extra/AOSP/packages/apps/TvSettings/Settings$ grep -ri system_hdcp_checking_always | sed 's/ msgid="[[:digit:]]*"//' | sed 's/system_hdcp_checking_always/always/' | aosp_helper -->
+    <string name="always">"Always"</string>
+    <!-- opt/extra/AOSP/packages/modules/AdServices/adservices/apk$ grep -ri notificationUI_right_control_button_ga_text_eu\" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/notificationUI_right_control_button_ga_text_eu/button_try/' | aosp_helper -->
+    <string name="button_try">"Try"</string>
+    <!-- /opt/extra/AOSP/packages/apps/ThemePicker$ grep -ri preview_name_icon | sed 's/ msgid="[[:digit:]]*"//' | sed 's/preview_name_//' | aosp_helper -->
+    <string name="icon">"Symbol"</string>
+    <!--  /opt/extra/AOSP/packages/apps/Settings$ grep -ri "modifier_keys_reset_title" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/modifier_keys_reset_title/reset_all/' | aosp_helper-->
+    <string name="reset_all">"Reset all"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -r "\"remove\"" | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="remove">"Remove"</string>
+    <!-- LibreOffice extensions/messages.po FG24h-->
+    <string name="currency_symbol">"Currency symbol"</string>
+    <!-- /opt/extra/AOSP/packages/modules/HealthFitness/apk$ grep -r "onboarding_get_started_button_text" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/button_text//'  | aosp_helper -->
+    <string name="onboarding_get_started">"Get started"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Contacts$ grep -ri "collapse_fields_description" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/_fields_description//' | aosp_helper -->
+    <string name="collapse">"Collapse"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Contacts$ grep -ri "expand_fields_description" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/_fields_description//' | aosp_helper -->
+    <string name="expand">"Expand"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -r "encrypted_summary" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/_summary//'  | aosp_helper -->
+    <string name="encrypted">"Encrypted"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -r "condition_expand_hide" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/condition_expand_//'  | aosp_helper -->
+    <string name="hide">"Hide"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -r "condition_expand_show" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/condition_expand_//'  | aosp_helper -->
+    <string name="show">"Show"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Messaging$ grep -r "action_debug_options" | sed 's/ msgid="[[:digit:]]*"//' | sed 's/action_debug_options/debug/'  | aosp_helper -->
+    <string name="debug">"Debug"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -r lost_internet_access_title | sed 's/ msgid="[[:digit:]]*"//' | sed 's/lost_internet_access_title/wifi_not_connected/'  | aosp_helper -->
+    <string name="wifi_not_connected">"Wi\u2011Fi is not connected to the internet"</string>
+    <!-- /opt/extra/AOSP/packages/apps/UnifiedEmail$ grep -r "\"archive\"" res | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="action_archive">"Archive"</string>
+    <!-- /opt/extra/AOSP/packages/modules/HealthFitness/apk$ grep -r "percent_long" res | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="percent_long" description="Percentage value with unit. [ICU SYNTAX][CHAR LIMIT=160]">{value, plural, =1 {1 percent} other {# percent}}</string>
+    <!-- thunderbird-l10n/*/mail/chrome/messenger/searchTermOverlay.dtd -->
+    <string name="matchAll">Match all of the following</string>
+    <string name="matchAny">"Match any of the following"</string>
+    <!-- thunderbird-l10n/*/mail/chrome/messenger/search-operators.properties-->
+    <string name="filter_is">is</string>
+    <string name="filter_is_not">is not</string>
+    <!--/opt/extra/AOSP/packages/apps/Settings$ grep -r "\"apply\"" res | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper  -->
+    <string name="apply">"Apply"</string>
+    <!-- LibreOffice sc/messages.po VXEdh-->
+    <string name="add_filter">Add filter</string>
+    <!-- LibreOffice sc/messages.po 96Aos -->
+    <string name="contains">contains</string>
+    <!-- LibreOffice sc/messages.po X5K9F -->
+    <string name="does_not_contain">does not contain</string>
+    <!-- thunderbird-l10n/*/mail/chrome/messenger/search.properties -->
+    <string name="no_matches_found">No matches found</string>
+    <!-- /opt/extra/AOSP/packages/modules/Permission/PermissionController$ grep -r safety_center_info_label res | sed 's/ msgid="[[:digit:]]*"//' | sed 's/safety_center_info_label/information/' | sed 's/-v33//' | aosp_helper -->
+    <string name="information">"Information"</string>
+    <string name="menu_create_folder">"New folder"</string>
+    <!-- LibreOffice helpcontent2/source/text/shared/00.po bSbST -->
+    <string name="delimiter_comma">"comma"</string>
+    <!-- LibreOffice helpcontent2/source/text/shared/00.po 4j2Fs -->
+    <string name="delimiter_semicolon">"semicolon"</string>
+    <!-- LibreOffice helpcontent2/source/text/shared/00.po pZvut -->
+    <string name="delimiter_tab">"Tabulator"</string>
+    <!-- /opt/extra/AOSP/packages/apps/TvSettings/Settings$ grep -r "\"enabled\"" res |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="enabled">Enabled</string>
+    <!-- /opt/extra/AOSP/packages/apps/TvSettings/Settings$ grep -r "\"disabled\"" res |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="disabled">Disabled</string>
+    <!-- /opt/extra/AOSP/packages/apps/UnifiedEmail$ grep -r preview_attachment res | sed 's/ msgid="[[:digit:]]*"//' | sed 's/_attachment//' | aosp_helper -->
+    <string name="preview">Preview</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -r "\"wifi_show_password\"" res |  sed 's/ msgid="[[:digit:]]*"//' | sed 's/wifi_//' |  aosp_helper -->
+    <string name="show_password">Show password</string>
+    <!-- /opt/extra/AOSP/packages/apps/TvSettings/Settings$ grep -r "\"text_obfuscation_toggle_caption\"" res |  sed 's/ msgid="[[:digit:]]*"//' | sed 's/text_obfuscation_toggle_caption/hide_password/' | aosp_helper -->
+    <string name="hide_password">Hide password</string>
+    <!-- /opt/extra/AOSP/packages/apps/MusicFX$  grep -r "\"8392147515328861077\"" res |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="user">User</string>
+    <!-- LibreOffice sfx2/messages.po ex26g -->
+    <string name="source">Source</string>
+    <!-- LibreOffice sc/messages.po 6Gdng -->
+    <string name="value">Value</string>
+    <!--  Android/Sdk/platforms/android-35/data grep -r "\"done_label\"" res |  sed 's/ msgid="[[:digit:]]*"//' | aosp_helper-->
+    <string name="done_label">"Done"</string>
+    <!-- LibreOffice /helpcontent2/source/text/scalc/01.po Cy2wm -->
+    <string name="negation">"Negation"</string>
+    <!-- /opt/extra/AOSP/packages/inputmethods/LatinIME/java$ grep -ri keyboard_layout_set |  sed 's/ msgid="[[:digit:]]*"//' | sed 's/keyboard_layout_set/layout/' | aosp_helper -->
+    <string name="layout">"Layout"</string>
+    <!-- LibreOffice cui/messages.po R7VbC -->
+    <string name="top">"Top"</string>
+    <!-- LibreOffice cui/messages.po WU9cc -->
+    <string name="bottom">"Bottom"</string>
+    <!-- LibreOffice cui/messages.po XAgVD -->
+    <string name="left">"Left"</string>
+    <!-- LibreOffice cui/messages.po NNBsv -->
+    <string name="right">"Right"</string>
+    <!-- LibreOffice cui/messages.po Tvwu6 -->
+    <string name="margins">"Margins"</string>
+    <!-- /opt/extra/AOSP/packages/apps/Settings$ grep -ri menu_restore  | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="menu_restore">"Reset to default"</string>
+    <!-- Thunderbird calendar-event-listing-column-start-date calendar-event-listing-column-end-date-->
+    <string name="at_start">Start</string>
+    <string name="at_end">End</string>
+    <!-- /opt/extra/AOSP/packages/apps/Launcher3$ grep -ri widget_button_text | sed 's/widget_button_text/widgets/' | sed 's/ msgid="[[:digit:]]*"//' | aosp_helper -->
+    <string name="widgets">"Widgets"</string>
+    <!-- LibreOffice basctl/messages.po 6ubXB -->
+    <string name="already_exists">"Name already exists"</string>
+</resources>
